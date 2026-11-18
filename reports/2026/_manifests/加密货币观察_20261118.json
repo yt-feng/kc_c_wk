@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-11-18T12:22:04+08:00",
+  "period": "2026-11-11 12:22 至 2026-11-18 12:22（北京时间，最近7天）",
+  "raw_count": 90,
+  "collection_warnings": [
+    "collection stages: discovered=1032, deduplicated=859, body_attempted=169, verified=90; sources={'publisher:CoinDesk': 19, 'publisher:Cointelegraph': 23, 'publisher:Decrypt': 26, 'publisher:CryptoSlate': 10, 'publisher:The Defiant': 33, 'publisher:Ledger Insights': 1, 'publisher:FinanceFeeds': 0, 'Bing News': 103, 'GDELT': 0, 'Google News': 817}",
+    "no candidates for query: Bank of England FCA tokenisation stablecoin consultation digital securities",
+    "no candidates for query: cross chain oracle RWA infrastructure wallet staking rollup interoperability crypto",
+    "no candidates for query: crypto acquisition funding IPO futures CME stablecoin revenue tokenized securities",
+    "no candidates for query: site:blockworks.co (crypto OR bitcoin OR ethereum OR stablecoin OR tokenization OR digital assets)",
+    "no candidates for query: site:info.gov.hk (virtual asset OR crypto OR stablecoin OR tokenisation)"
+  ],
+  "report": {
+    "items": [
+      {
+        "section": "政策风向",
+        "title_cn": "CFTC主席Selig对CNBC表示立法希望消退之际加密行业正拥抱该机构规则",
+        "source_title": "CFTC Chair Selig tells CNBC crypto industry is embracing agency rules as legislation hopes fade",
+        "event_date": "2026-11-13",
+        "key_points": [
+          "CFTC主席Michael Selig表示，该机构已经看到一些加密交易所计划选择加入其新拟议的数字资产规则，同时新进入者也在排队注册。",
+          "CFTC于10月5日发布一份预先通知，就零售加密商品交易框架征求公众意见；此前，参议院于9月15日未能推进《清晰法案》（Clarity Act）。",
+          "据CNBC报道，民主党在2026年中期选举中的收获预计将在2027年带来对加密监管以及总统Donald Trump与加密关联的更严格审视。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）主席Michael Selig表示，该机构已经看到一些加密货币交易所计划选择加入其新拟议的数字资产规则。据CNBC报道，Selig称，多家大型加密交易所与新的市场进入者都对使用该机构的联邦监管框架表现出兴趣。CFTC于10月提出规则，旨在防止加密市场中的滥用行为，并将加密交易规则写入联邦规则手册。Selig在该公告中称，此举是确保美国保持“世界加密之都”地位的“关键一步”。",
+          "据CNBC报道，CFTC于10月5日发布一份预先通知，就零售加密商品交易的框架征求公众意见；此前，参议院于9月15日未能推进《清晰法案》（Clarity Act）。该法案是一项综合性市场结构法案，旨在为数字资产建立监管框架，并于9月在参议院停滞。",
+          "本周在迈阿密海滩举行的年度金融科技会议Cantor Convergence上，Selig在接受CNBC独家采访时表示，许多大型加密交易所已经因为在其平台上提供包括永续期货（perpetual futures）在内的金融衍生品而在CFTC注册；这些交易所现在将能够增加现货交易（spot trading）。",
+          "Selig还表示，该机构正收到新进入者的兴趣。他说：“我们也在收到新进入者的兴趣，他们说，‘看，在50个不同的州制度下注册很难。我们更愿意来一个监管机构，在CFTC拿到牌照’，所以这些新进入者也在排队来我们这里注册。”",
+          "在《清晰法案》于9月停滞之后，CFTC与SEC转而利用各自现有的法定权限建立联邦框架。Selig表示：“我们需要保护我们的市场，保护使用这些市场的客户，所以在《清晰法案》未能在本届国会获得所需票数、从而送交总统之后，我们将继续这样做。”",
+          "Selig称：“我们的法律确实规定了机构有权为希望提供保证金、杠杆或融资加密资产或其他类型商品交易的交易所注册，因此我们正在运用这一权限，让现有交易所开始在受监管框架下提供这些产品。”他补充说，对于目前未提供保证金杠杆融资的交易所而言，该监管是“选择加入”（opt-in）的，而这类融资在现有州制度下不被允许。",
+          "据CNBC报道，民主党在2026年中期选举中的收获预计将在2027年带来对加密监管以及总统Donald Trump与加密关联的更严格审视；CFTC的新规则也可能面临新的审视与监督。Selig对CNBC表示，他希望美国不会出现软件开发人员迁往海外的浪潮，而在拜登政府时期，许多加密企业曾威胁要这样做。",
+          "据CNBC报道，在拜登政府时期，加密企业与华盛顿关系紧张，它们要求明确的运营规则，同时面临由前主席Gary Gensler领导下的SEC提起的诉讼。这一局面在总统Donald Trump于2024年获胜后发生转变。Selig说：“我确实希望我们能与两党合作，保护那些想做正确事情的软件开发人员。”他补充说，那些想要犯罪和从事欺诈的人应被追究责任。",
+          "Selig说：“我真的希望我们在这个领域从过去几年中吸取了教训。”当被问及是否为2027年国会加强审视做好准备时，他表示：“国会会做它的工作，在需要调查的地方进行调查。”他还说：“我很乐意回答国会对我提出的任何问题，就像我今天回答国会的问题一样，我之前已经多次在听证委员会面前这样回答过。”",
+          "CNBC报道称，Selig还因对预测市场（prediction markets）的处理而受到民主党人的压力。2月，23名民主党参议员致信Selig，敦促他撤销该机构对预测市场的放行。随着更多州试图加以约束，Selig一直主张预测平台受联邦监管。CFTC已经起诉多个州，以捍卫该机构所认为的对事件合约（event contracts）的专属管辖权；该机构将事件合约归类为互换（swaps）。Selig说：“如果最终要打到最高法院，我们就一路打上去。我们对法律的看法是，我们对这些市场拥有专属管辖权，我不会允许各州对我们的交易所提起诉讼，声称它们是无牌赌博。”"
+        ],
+        "source_name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/13/cftc-chair-selig-crypto-industry-opting-into-agencys-crypto-rules-.html",
+        "published_at": "2026-11-13T13:15:00+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "德国联邦议院支持赋予海关扣押“来源不明”加密资产的权力",
+        "source_title": "German Lawmakers Back Customs Powers to Seize Crypto of 'Unclear Origin'",
+        "event_date": "2026-11-12",
+        "key_points": [
+          "德国联邦议院通过《海关财政司法法》，允许海关在尚未启动刑事调查时扣押合法来源存疑的资产，并明确包括加密资产。",
+          "该权力针对“重大”资产，通常指价值超过10万欧元（约11.1万美元）的资产，所有者须说明其系合法取得。",
+          "政府预计该法将带来约3.08亿欧元（约3.42亿美元）的额外收入；该法仍需通过联邦参议院（Bundesrat）。"
+        ],
+        "lead_cn": "德国联邦议院通过《海关财政司法法》，允许海关在未启动刑事程序的情况下扣押合法来源存疑的资产，加密资产被明确纳入适用范围。",
+        "body_paragraphs": [
+          "德国联邦议院已通过一项法律，允许海关官员在尚未启动刑事案件的情况下扣押来源存疑的资产，并明确将加密资产纳入其中。据德国政府通报，联邦议院于11月12日（周四）通过了《海关财政司法法》（Zollfinanzgerechtigkeitsgesetz）。根据该法，当资产的合法来源存在“合理怀疑”时，海关可以更容易地实施扣押，政府将这一工具称为“可疑财富令”。",
+          "该权力适用于“重大”资产。根据政府法案，这通常指价值超过10万欧元（约11.1万美元）的资产。政府认为，这类资产的所有者通常能够说明其来源，而国家难以证明其来源非法，因此要求所有者披露相关信息是合理的。法案的解释性说明写道：“几乎所有守法公民都能说明这些资产从何而来。”上述内容由联邦议院新闻服务部门摘要转述。",
+          "德国财政部长Lars Klingbeil表示：“借此，我们向犯罪分子发出明确信号：我们正在变得更严厉。”该表态由政府方面转述。他还表示，海关可以在没有定罪的情况下持有资产最长180天，在此期间所有者须证明资产系合法取得。据《柏林报》（Berliner Zeitung）报道，他说：“保时捷和劳力士暂时就没了。”",
+          "任何永久没收都需要法院裁决。根据执政联盟提出的一项修正案，这一裁决将由财政法院法官组成的合议庭作出，而不是由单一法官作出。该法还重组德国海关管理机构，强化其金融情报中心（Financial Intelligence Unit），并为海关使用人工智能等技术提供法律依据。",
+          "按照该法，海关还将能够更好地监控数字跨境支付路径，并保全加密资产。该法构成德国政府于2026年2月25日通过的一项打击有组织犯罪行动计划的一部分。政府预计这项法律将带来约3.08亿欧元（约3.42亿美元）的额外收入。",
+          "德国此前曾扣押大量加密资产，并迅速出售。2024年，萨克森州当局开始出售从电影盗版网站Movie2K运营者处扣押的近5万枚比特币（BTC），在持续的抛售中一次转移数亿美元规模的资产。区块链分析公司Arkham后来表示，当局未能扣押与该网站相关的另外4.5万枚比特币。新法将为海关提供一种途径，使其无需先将加密资产与具体犯罪挂钩，即可扣押来源不明的加密资产。",
+          "德国当局也打击过洗钱基础设施。德国当局去年与瑞士警方联合关闭了Cryptomixer——一个自2016年以来洗钱超过14亿美元比特币的混币服务。另外，财政部已起草一项自2027年起对加密资产收益征收25%税的方案。",
+          "联邦议院财政委员会于周三支持该法案，票数来自执政的CDU/CSU与SPD，以及极右翼AfD。左翼党（The Left Party）投了反对票，绿党（The Greens）投了弃权票。绿党表示，德国的洗钱问题估计达1000亿欧元，而政府预期仅有3.08亿欧元额外收入，这显示其目标与法律之间的差距。左翼党称，这一没收程序“是为现金运送者设计的，而不是为银行家设计的”。该法仍需通过代表德国各州的联邦参议院（Bundesrat）。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383297/german-lawmakers-back-customs-powers-to-seize-crypto-of-unclear-origin",
+        "published_at": "2026-11-16T18:25:15+08:00",
+        "region": "德国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "香港金管局与证监会合办研讨会推进香港代币化并促进Ensemble项目合作",
+        "source_title": "HKMA and SFC co-host seminar to advance tokenisation in Hong Kong and promote collaborative opportunities within Project Ensemble",
+        "event_date": "2026-11-11",
+        "key_points": [
+          "11月11日，香港金融管理局（HKMA）与证券及期货事务监察委员会（SFC）合办研讨会，聚焦Ensemble项目及获SFC认可的代币化投资产品。",
+          "新闻稿称，约200名业界人士出席，银行及业界先驱分享近期代币化实践经验，以促进进一步合作并推进香港代币化生态圈。",
+          "研讨会紧随HKMA在香港金融科技周2026期间宣布Ensemble TX新篇章；这一进展使代币化存款的24/7银行间结算得以实现，SFC亦批准代币化货币市场基金的全天候二级交易。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "香港金融管理局（HKMA）与证券及期货事务监察委员会（SFC）于11月11日合办研讨会，聚焦Ensemble项目及获SFC认可的代币化投资产品。新闻稿于11月12日发布，标题指出研讨会旨在推进香港代币化，并促进Ensemble项目内的合作机会。",
+          "新闻稿称，约200名业界人士出席活动；银行及业界先驱在会上分享近期在代币化方面的实践经验，以促进进一步合作，并推进香港的代币化生态圈。",
+          "该研讨会紧随HKMA的一项公布。新闻稿称，HKMA在香港金融科技周2026期间宣布Ensemble TX的新篇章，这一进展被视为重要里程碑，使代币化存款的24/7银行间结算得以实现。新闻稿表示，这一发展为业界参与者提供了利用Ensemble TX释放新机遇的适当时机。",
+          "新闻稿还称，SFC批准代币化货币市场基金的全天候二级交易，允许通过整合代币化存款与投资产品进行实时投资与回报优化。新闻稿指出，这些努力因此得到进一步增强。",
+          "新闻稿在“展望”部分表示，Ensemble项目旨在通过引入更多具有影响力的代币化用例来扩大交易规模；这些用例可带来切实利益，并支持可持续的代币化市场。同一部分称，HKMA将继续与SFC及业界紧密合作，拓宽代币化存款的商业应用，以结算各类代币化投资产品。",
+          "HKMA金融基建执行总监周文正表示，香港具备优势把握代币化时代，动力来自其先进的金融市场基建，以及不断扩展的数字货币选项与代币化投资产品。他称，这些能力作为重要的公共事业，可为代币化生态圈提供面向未来的支撑，并支持其持续发展。他还表示，HKMA将继续与SFC紧密合作，培育稳健环境，以促进代币化领域的负责任创新。",
+          "SFC投资产品执行董事Elisa Ng表示，香港的代币化正从实验走向商业化。她称，下一阶段是通过连接代币化投资产品、数字货币与金融基建，在这些数字轨道上产生流量。她并表示，研讨会的踊跃出席与富有启发的讨论令人鼓舞；在规划前路、把这些机遇转化为实际商业应用的过程中，业界见解与合作至关重要。"
+        ],
+        "source_name": "Hong Kong Monetary Authority",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261112-3/",
+        "published_at": "2026-11-12T00:00:00+08:00",
+        "region": "香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "以太坊开发者权衡一项或影响1.5万个应用的扩容升级",
+        "source_title": "Ethereum Devs Weigh a Scaling Upgrade That Could Break 15,000 Apps",
+        "event_date": "2026-11-16",
+        "key_points": [
+          "以太坊基金会（Ethereum Foundation，EF）开发者 Marius van der Wijden 在11月16日的核心开发者电话会议上表示，拟议中的 Glamsterdam 升级可能破坏多达1.5万个智能合约。",
+          "担忧集中在 EIP-8037 与 EIP-8038 两项提案，它们旨在让以太坊从每区块6000万 gas 扩展至最高2亿 gas，约为3.3倍，开发者称这将大幅降低大多数用户的成本，同时控制状态增长。",
+          "安全公司 ChainSecurity 与 Dedaub 展示的AI辅助审计结果显示，合并检索发现约200个不同的受影响合约类别，多数与 gas 成本上升相关；会议未作出决定，该问题将提交周四的执行层会议。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "以太坊拟议中的 Glamsterdam 升级可能破坏多达1.5万个智能合约，开发者在周一举行的核心开发者电话会议上发出了这一警告，会议因此围绕网络为扩容应容忍多大程度的扰乱展开辩论。以太坊基金会（Ethereum Foundation，EF）开发者 Marius van der Wijden 在会上给出了这一数量估计，他此前参与该项扩容工作。",
+          "担忧集中于两项拟议改动，即 EIP-8037 与 EIP-8038。这两项提案旨在让以太坊从每区块6000万 gas 扩展至最高2亿 gas，约为3.3倍的跃升；开发者表示，这将大幅降低大多数用户的成本，同时控制状态增长。问题在于，这些改动会破坏某些不变式（invariants），即部分智能合约在构建时所依赖的假设，而该问题是在开发流程后期才被标记出来的。",
+          "“多个合约依赖于协议中的不变式，而这些不变式被8037和8038修改，”Marius van der Wijden 说。他承认，团队“希望进行大规模的公众沟通”，但由于基金会的重组与预算削减，时间表被推迟。他表示，作为EF仍在职的最后一位扩容负责人，他“负有很大责任”。",
+          "两家安全公司 ChainSecurity 与 Dedaub 展示了AI辅助审计的结果，合并检索共发现约200个不同的受影响合约类别，其中多数与 gas 成本上升相关，而非新机制本身。",
+          "van der Wijden 给出的最高估计是1万至1.5万个合约，属于以太坊约9000万个合约中的“边缘子集”。他粗略估计，在尚未承诺升级的合约当中，受影响的价值在数十万美元的低位区间。",
+          "应用开发者对上述定性提出反驳。构建 Juicebox 协议的 Jango 警告说，这一改动削弱“可组合性（composability）”这一以太坊的核心价值主张，并动摇“开发者构建不可变协议（immutable protocols）的信心”。一位 Uniswap 开发者主张，EIP-8037“绝对应该被重新考虑”。",
+          "以太坊基金会此前已因这些与 gas 相关的安全缺陷，推迟了 Glamsterdam 的测试网分叉（testnet fork）。",
+          "开发者周一强调，目前尚未作出任何决定，该问题将提交至周四的执行层（execution-layer）会议。但多位开发者表示强烈希望按计划推进该分叉，他们主张，移除这些改动可能使 Glamsterdam，以及通往后量子（post-quantum）安全的更广泛路线图，推迟四到六个月；在量子与AI威胁迫近之际，他们认为以太坊耗不起这段时间。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383462/ethereum-devs-scaling-upgrade-could-break-15000-apps",
+        "published_at": "2026-11-18T03:26:02+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "DBS与JPMorgan旗下Kinexys连接区块链美元账户机构客户可全天候转账",
+        "source_title": "JPMorgan and DBS offer 24/7 dollar transfers… without stablecoins",
+        "event_date": "2026-11-16",
+        "key_points": [
+          "DBS与JPMorgan旗下Kinexys连接新加坡和美国的区块链美元账户，机构客户可全天候即时转账，Ant International为首个客户。",
+          "该连接使用Partior协调两家银行许可制网络之间的结算，并落地两家银行2025年11月宣布的互操作性框架。",
+          "Kinexys区块链存款账户网络内转账为24/7/365，但与传统活期存款账户之间转账每周六美东时间15：00至18：00有维护中断；银行未披露费用或Ant International需保留的现金规模。"
+        ],
+        "lead_cn": "DBS与JPMorgan旗下Kinexys连接新加坡与美国区块链美元账户，Ant International为首个客户；网络内转账连续运行，与传统账户之间转账每周六有维护中断。",
+        "body_paragraphs": [
+          "新加坡银行DBS与JPMorgan旗下区块链业务Kinexys已连接其在新加坡和美国的区块链美元账户。根据DBS于11月16日发布的公告，机构客户可全天候即时划转资金，作为稳定币（stablecoin）之外的一种选择。该服务为企业财务主管提供了在传统银行营业时间之外转移银行存款的另一种方式。",
+          "Ant International是这一已具备商业可用性的连接的首个客户。该连接使用Partior协调两家银行许可制网络之间的结算。此次推出使两家银行在2025年11月宣布的互操作性框架背后有了实际服务。DBS的发布材料未披露该服务的费用、所需预融资余额或交易金额。",
+          "银行面临的竞争机会在于让存款更易转移，同时保留与存款绑定的客户关系。稳定币提供了另一种数字化转移美元的方式，但企业偏好哪条路径，取决于资金可被发送到哪里、如何取回现金以及整笔交易的成本。代币化存款（tokenized deposit）代表银行存款；USDC由Circle关联机构发行，并由现金及现金等价物储备支持。将两者中的任一种在区块链上转移，并不会使客户的交易对手或赎回安排变得相同。",
+          "DBS表示，Kinexys区块链存款账户（Blockchain Deposit Account）网络内的转账全年365天、每周7天、每天24小时运行。但在这些账户与传统活期存款账户之间转移资金，每周六美国东部时间15：00至18：00存在维护中断。DBS的说明将该中断限定于Kinexys与传统账户之间的进入和退出环节，而非持续的跨银行路径。",
+          "DBS的推出公告未披露该服务的费用、所需预融资余额、交易金额，也未披露Ant International闲置现金的可测量减少，因此企业无法将其与稳定币转账进行同口径成本比较。",
+          "Circle表示，通过标准银行渠道进行的USDC赎回可以免费，通常最多两个工作日结算；符合条件的Circle Platform与Circle Payments Network客户可获得免费的近实时赎回。Circle将快速赎回归因于预先存放在银行合作伙伴处的现金，这部分现金收益低于美国国债。其Mint产品条款还规定，即时结算以参与银行提供该服务为条件。直接使用Circle Mint的权限仅限于合格机构，个人通过交易所和钱包获得USDC。",
+          "国际清算银行（Bank for International Settlements，BIS）于10月13日发布的工作论文使用2019年1月至2025年6月的美国周度数据。研究人员Rashad Ahmed与Iñaki Aldasoro发现，存款利率上升之后稳定币增长放缓，且这一关系对USDC比USDT更强。论文将存款重新定价上升一个标准差与十周内稳定币增长放慢约2.4个百分点联系起来。样本中稳定币在十周期间的平均增长为15%。作者表示，其分析并未证明稳定币增长必然减少银行总存款或贷款。",
+          "DBS与Kinexys的连接是让银行货币在更多系统中可用这一更广泛努力的一部分，但相关产品彼此不同。10月19日，JPMorgan面向机构客户将其JPM Coin存款代币带到Ethereum，并同时支持Base。该公共链代币与连接DBS的许可制区块链存款账户网络相互独立。JPMorgan利用内部数据报告，整个Kinexys平台累计交易额超过4万亿美元，平均日交易量达70亿美元。",
+          "9月，DBS表示其与Citi纽约办公室通过SWIFT Digital Ledger在周末数分钟内完成了一笔美元支付。另外，The Clearing House选择Quant支持一个代币化存款网络，该网络连接RTP与CHIPS。参与机构预计将在2027年上半年获得访问权限。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/jpmorgan-and-dbs-offer-24-7-dollar-transfers-without-stablecoins/",
+        "published_at": "2026-11-17T14:00:00+08:00",
+        "region": "新加坡、美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "Hyperliquid的34亿美元HYPE销毁机制面临新考验USDC储备收缩",
+        "source_title": "Hyperliquid’s $3.4 billion HYPE burn machine faces new test as USDC reserves shrink",
+        "event_date": "-",
+        "key_points": [
+          "DeFiLlama数据显示，截至11月16日的七天里，Hyperliquid永续期货成交额为757.2亿美元，较前一周增长15.87%；同期该网络USDC市值下降7.76%至60.2亿美元，约占其稳定币总供应量的98.85%。",
+          "Hyperliquid已通过援助基金累计约4903万枚HYPE，占该加密货币初始10亿枚供应量的4.9%，截至11月17日价值约33.7亿美元，估计收购成本为14.5亿美元，平均购买价接近每枚29.50美元。",
+          "Bitwise与Allium称，协议第三季度累计约1726万美元USDC储备收入，其中9月为1486万美元；Bitwise以3.22%年参考利率估算，该安排30天可产生约1609万美元，年化近1.96亿美元。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "DeFiLlama数据显示，截至11月16日的七天里，Hyperliquid处理了757.2亿美元永续期货交易，较前一周增长15.87%。同期，该网络USDC市值下降7.76%至60.2亿美元，约占Hyperliquid稳定币总供应量的98.85%。这一分化使支撑HYPE回购的收入来源受到关注，尤其是协议日益依赖交易费用和稳定币储备收入来支持HYPE购买。",
+          "Hyperliquid已通过援助基金累计约4903万枚HYPE，占该加密货币初始10亿枚供应量的4.9%。按照协议规则，这些持有量被视为已销毁，截至11月17日价值约33.7亿美元；估计收购成本为14.5亿美元，平均购买价接近每枚29.50美元。报道指出，这些代币被永久移出流通供应，使交易所活动与其原生加密货币需求直接关联，该机制已成为HYPE代币经济的重要组成部分，协议利用交易业务收入稳步积累代币。",
+          "Hyperliquid的费用结构将交易收入导向流动性提供者、市场部署者和援助基金，后者自动将其分配到的费用转换为HYPE。报道指出，Hyperliquid的交易费用随14天滚动成交量层级、质押折扣、做市商返佣、部署者份额和HIP-3增长模式变化，因此仅名义成交额增加并不能确立费用或回购按比例增长。最新永续期货成交增长扩大了费用收取所依赖的交易活动，但到达援助基金的金额还取决于上述费用层级、折扣、返佣和与市场部署者的收入分成安排。",
+          "Hyperliquid还通过AQAv2将融资模式扩展到交易费用之外，该安排把合格USDC储备所得收入导向协议。根据该框架，Hyperliquid获得约90%的成本调整后储备收益，为HYPE购买提供另一资金来源；金库部署者就其相关支撑份额支付100%的AQA参考利率。根据AQAv2，与在HyperCore上铸造代币相对应的HyperEVM支撑按9：1在金库与技术部署者关联合约之间拆分。Coinbase担任金库运营方，Circle为稳定币基础设施提供技术支持。",
+          "AQAv2储备收入使用每日UTC余额和有效利率观察值，自激活起按30天间隔累积，并在每个间隔结束后八天发送至援助基金。Bitwise与Allium称，协议第三季度累计约1726万美元USDC储备收入，其中9月为1486万美元。9月底，Hyperliquid持有约73.5亿美元总USDC，其中67.7亿美元支撑其交易基础设施HyperCore，金库持有约60.9亿美元。Bitwise使用这些余额和3.22%年参考利率估算，该安排30天可产生约1609万美元，年化近1.96亿美元。",
+          "与依赖交易活动的交易费用不同，这项收入与合格USDC余额和现行利率挂钩。USDC余额下降使储备收入承压；如果下降延伸至收入所依据的合格储备，最新USDC市值收缩可能削弱该收入对HYPE购买的贡献。储备安排按30天周期根据每日余额和利率计算收入，支付在每个周期结束后八天到达援助基金，因此合格储备缩小会逐步减少可用于HYPE购买的收入，而更强的交易活动可能通过更高费用收取帮助弥补。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/hyperliquids-3-4-billion-hype-burn-machine-faces-new-test-as-usdc-reserves-shrink/",
+        "published_at": "2026-11-17T23:10:21+08:00",
+        "region": "其他",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "预测市场内幕Kalshi瞄准650亿美元估值州级禁令阴影笼罩",
+        "source_title": "Inside Prediction Markets: Kalshi Eyes $65B Valuation in the Shadow of State Bans",
+        "event_date": "2026-11-12",
+        "key_points": [
+          "路易斯安那州一家法院11月12日命令十家预测市场运营商在该州屏蔽用户，名单包括Kalshi、Polymarket US和Robinhood；命令还禁止这些运营商为路易斯安那州任何人经纪、清算或结算事件合约（event contracts）。",
+          "美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）与美国于11月12日起诉阿肯色州，要求阻止阿肯色州针对Kalshi的案件；Politico和Reuters报道称，CFTC已私下警告Kalshi可能因其通知新合约的方式面临指控。",
+          "DeFi Rate记录11月7日至12日九个场所的名义交易量（notional volume）约为304亿美元，Kalshi约占78%；路透社11月12日援引一名知情人士称，Kalshi正以650亿美元估值讨论新融资，较两周前G轮（Series G）40亿美元投后估值（post-money valuation）高250亿美元。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "预测市场（prediction market）行业正处在不断升级的法律消耗战与商业热潮之间。州法院把执法范围从零售应用程序推进到清算（clearing）环节，平台则继续录得创纪录交易量；美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）在其中同时扮演行业保护者和内部起诉者的角色，原文称这是一种超现实的双重角色。",
+          "11月12日，路易斯安那州一家法院命令十家预测市场运营商在该州屏蔽用户，名单包括Kalshi、Polymarket US和Robinhood。法院命令的范围超出零售应用程序：这些运营商不得为路易斯安那州任何人经纪、清算或结算事件合约（event contracts），限制因此延伸到经纪、清算与结算环节。",
+          "与此同时，新平台继续通过合作进入市场。加拿大体育预测市场公司Prospect Markets以介绍经纪商（introducing broker）身份在Crypto.com的基础设施上登陆美国。此前一天，运营自身CFTC注册交易所的Underdog同意通过Plaee提供其合约；Plaee的客户将能以自有品牌提供这些合约，而无需注册为交易所。Crypto.com和Underdog都在路易斯安那州命令所列运营商之中。",
+          "CFTC继续在法庭上与各州对抗。11月12日，该机构与美国一起起诉阿肯色州，要求阻止阿肯色州针对Kalshi的案件；他们主张这些合约属于联邦衍生品法律范围。同一个机构也在审查Kalshi，原文称其正在打一场“两线作战”。",
+          "Politico和Reuters的报道称，CFTC已私下警告Kalshi可能面临指控，焦点是Kalshi如何向该机构通知新合约。Kalshi对CNBC表示，该问题是一起涉及少数合约的程序错误，其中许多合约并未上线。Kalshi的回应则把问题限定为程序错误，并称涉及合约数量为少数。",
+          "DeFi Rate记录，11月7日至12日，九个场所的名义交易量（notional volume）约为304亿美元，其中Kalshi约占78%。路透社11月12日援引一名知情人士称，Kalshi正在讨论以650亿美元估值进行新融资；这比两周前G轮（Series G）40亿美元投后估值（post-money valuation）高出250亿美元。",
+          "同一周，Polymarket报告收入增长并裁员。11月10日，它告诉CNBC，其年化收入（annualised revenue）已超过18亿美元，高于6月的超过10亿美元；该数字是公司自身的运行率（run rate），不是全年收入。次日，Polymarket确认已裁员并终止承包商协议（contractor agreements）。公司表示，重组是在领导层变动之后进行的，也包括新增招聘。"
+        ],
+        "source_name": "Financial and Business News | Finance Magnates",
+        "url": "https://www.financemagnates.com/fintech/inside-prediction-markets-kalshi-eyes-65b-valuation-in-the-shadow-of-state-bans/",
+        "published_at": "2026-11-13T19:34:00+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "FalconX高管Binance黑客事件或推动机构转向外部托管",
+        "source_title": "Binance hack may push institutions to outside custody, FalconX exec says",
+        "event_date": "2026-11-16",
+        "key_points": [
+          "FalconX全球市场主管Joshua Lim表示，10月29日的Binance黑客事件“对机构更多地参与加密货币实际上相当看空”。",
+          "Lim预计更多机构将转向外部托管提供商和交易公司，这一转变可能成为2027年最大的趋势之一。",
+          "据Chainalysis，与朝鲜有关联的黑客从Binance盗取约64亿美元加密货币，为有记录以来最大的加密货币盗窃案。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "FalconX全球市场主管Joshua Lim表示，在近期Binance黑客事件之后，机构加密交易可能出现重大转变，安全问题或将促使更多大型投资者把资产留在交易所之外。FalconX是一家面向机构投资者的数字资产经纪商。11月13日，在纽约市举行的数字资产论坛（Digital Asset Forum）上，Lim在接受Cointelegraph独家采访时说，10月29日的黑客事件可能使机构在交易加密货币时更加谨慎，并改变它们存储资产的方式。",
+          "Lim对Cointelegraph表示：“这对机构更多地参与加密货币实际上相当看空。”他说，交易员最初淡化了这起黑客事件，但后来开始认识到其潜在的长期影响。因此，Lim预计更多机构将转向外部托管（custody）提供商和交易公司，这些公司允许它们在不把加密货币留在交易所的情况下进行交易；他认为这一转变可能成为2027年最大的趋势之一。",
+          "据区块链分析公司Chainalysis，与朝鲜有关联的黑客从Binance盗取约64亿美元加密货币，使其成为有记录以来最大的加密货币盗窃案。而在此次黑客事件之前，将加密货币留在交易所之外的转变似乎已经出现。在美国证券交易委员会（SEC）10月的一项提案中，该机构表示，行业正在发展出一些做法，减少了将投资顾问的客户资产和受监管基金的加密持仓移出获准托管以便进行交易的需要。",
+          "Lim点名加密货币托管提供商Copper为可能受益的公司之一。其ClearLoop服务让投资者在受支持的交易所交易，同时把加密货币留在另一家公司。Copper表示，2026年第一季度，由其ClearLoop服务保护的抵押品支持了超过2400亿美元的永续期货（perpetual futures）交易量，是去年同期水平的两倍多。",
+          "Lim解释说，投资者可以把资产留在交易所之外，同时获得可用于在该交易所交易的记账余额。按照Lim描述的经纪模式，对冲基金可以通过FalconX下单，FalconX则使用其自有交易所账户和关系来执行这些交易。不过，投资者仍面临与其持有资产和结算交易的公司相关的风险。Lim补充说：“对许多参与者来说，面对像我们这样的受监管实体更让人容易接受。”",
+          "黑客事件后，Binance的比特币提款量上升。根据CryptoQuant的数据，Binance周五录得约2771枚比特币（BTC）的净提款（net withdrawals），周六为2708枚BTC，周日为5636枚BTC，这三天合计约有11115枚BTC净流出该交易所。这些提款发生在更广泛的加密市场下跌之际，据CoinGecko，比特币周一UTC时间21：41左右报约65000美元，过去一个月下跌约20%。不过，数据并未显示是谁转移了这些比特币，也未显示原因；投资者可能将资金转入个人钱包、代其存储加密货币的公司或其他交易所。",
+          "除对交易所安全的担忧之外，Lim还预计2027年大型投资者的交易方式会出现其他变化。他说，机构希望有更多方式通过加密平台交易石油、黄金和股市指数等资产，包括在常规市场时段之外。Lim在谈到24/7交易的好处时说：“当新闻事件发生时，你可以快速做出反应。”这种交易已经在去中心化交易平台Hyperliquid上进行，该平台提供与传统资产挂钩的合约。据Perpys数据，截至周一，Hyperliquid的传统资产及其他合约市场约有43亿美元未平仓合约（open interest），24小时交易量为39亿美元。",
+          "但Lim表示，在加密平台为投资者提供更多交易方式的同时，支持这些交易所需的金融服务并未跟上，尤其是在借钱和风险管理方面。例如，投资者现在可以通过传统期货市场、投资基金和加密平台交易石油。但即使这些交易相互抵消，贷款方也可能分别对待各平台上的交易。Lim说：“没有足够多的参与者能对所有这些合计提供杠杆或保证金融资（margin financing）。”“风险净额结算（risk netting）还不太到位。”"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/binance-hack-institutional-crypto-custody-falconx",
+        "published_at": "2026-11-17T06:19:41+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "“加密领域最大的机会已经展开”Solana基金会押注AI代理",
+        "source_title": "'The Biggest Opportunity in Crypto Is Already Underway': Solana Bets Big on AI Agents",
+        "event_date": "-",
+        "key_points": [
+          "Solana基金会AI负责人Rishin Sharma在伦敦Breakpoint大会上表示，“加密领域最大的机会已经展开”，并展示Solana.ai；他说已有超过120个团队在Solana上构建支付、交易和基础设施类AI产品。",
+          "据Imperva最新Bad Bot报告，2025年机器人及其他自动化软件占全球网络流量超过53%；据OpenRouter月度数据回顾，2026年10月代理类API密钥占其处理代币的76%，一年前为8%。",
+          "宏观投资者、Real Vision创始人Raoul Pal称AI代理尚不是真正的经济参与者，“它们像孩子”；但他表示，随着股票等资产上链，代理将开始使用区块链交易和结算。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Solana基金会（Solana Foundation）AI负责人Rishin Sharma在伦敦Breakpoint大会上表示，“加密领域最大的机会已经展开”。他利用演讲展示Solana.ai——该基金会上周为Solana的AI生态推出的新主页。Sharma说，目前有超过120个团队在Solana上构建AI产品，覆盖支付、交易和基础设施。",
+          "他引用网络安全公司Imperva最新的Bad Bot报告称，2025年机器人及其他自动化软件占全球网络流量超过53%，高于前一年的51%。据OpenRouter的月度数据回顾，2026年10月，被归类为代理类（agentic）的API密钥占该平台处理代币的76%，而一年前为8%。",
+          "Sharma的幻灯片显示，AI正在变得便宜得多：100万代币（token）的价格从GPT-4的37.50美元降至GPT-5 nano的0.14美元，降幅达270倍；与此同时，月度代币使用量上升约330倍。他说：“哪个模型更聪明变得没那么重要，更重要的是模型实际能做什么。它在使用什么工具？它能访问哪些数据？它在功能上能使用什么钱？”",
+          "Sharma说，支付是这一转变最先显现的领域。x402标准（x402 standard）让AI代理可以为在线服务付费，已处理超过4亿笔支付和1亿美元交易量，而一年前为零。他说，基于Solana的BlockRun是他所描述的最大的x402服务器，过去两个月处理了超过6000万笔交易。",
+          "Sharma说，基金会还推出了支付通道（payment channels），据称每秒可处理100万笔支付；推出了在Solana上提供可验证私有推理（attested private inference）的私有AI服务；以及Pay.sh，这是一个整合100多个API、可由代理付费的服务器。他还说，基金会正与Google、Alibaba和ByteDance等公司合作，让它们通过代理支付为其AI模型收费。",
+          "下一步，基金会计划发布基准（benchmarks），用于衡量AI模型执行金融任务的表现；同时计划推出一个入金通道（on-ramp），让用户把现金转换为稳定币（stablecoins），再交给自己的AI助手使用，他说。",
+          "宏观投资者、Real Vision创始人Raoul Pal在大会早些时候发言时认为，AI代理还不是真正的经济参与者。他说：“它们像孩子。这些是年幼的孩子，只在糖果之类的东西上花一点钱。”但他表示，随着股票和其他资产上链，代理将开始使用区块链进行交易和结算，而“价值会累积到底层第一层（layer one）”。",
+          "Solana已为此建设数月。该基金会在5月与Google Cloud合作，为AI代理提供稳定币支付服务；由Coinbase和Linux Foundation支持的x402 Foundation正在开发该支付标准。Franklin Templeton将代理式AI（agentic AI）描述为加密的杀手级用例（killer use case）。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383417/the-biggest-opportunity-in-crypto-is-already-underway-solana-bets-big-on-ai-agents",
+        "published_at": "2026-11-17T20:50:55+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      }
+    ],
+    "notes": [
+      "统计窗口为2026-11-11 12:22至2026-11-18 12:22（北京时间），所选文章均在该窗口内。",
+      "政策风向覆盖美国、德国、香港，满足至少一篇美国且地区分散的要求。",
+      "已避免同一主题重复选取，如德国加密资产冻结法案仅选A075，CoinGecko/Solana相关稿件未重复入选。",
+      "行业前沿侧重协议升级与支付结算基础设施；市场动态侧重回购资金、融资与预测市场；意见领袖均含明确人物或机构观点。"
+    ]
+  },
+  "factcheck": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "item 1 contains relative time wording; replace with exact date",
+      "item 2 contains relative time wording; replace with exact date",
+      "item 8 contains relative time wording; replace with exact date",
+      "item 9 contains relative time wording; replace with exact date"
+    ]
+  },
+  "outputs": {
+    "docx": "reports/2026/加密货币观察_20261118.docx",
+    "manifest": "reports/2026/_manifests/加密货币观察_20261118.json"
+  }
+}
