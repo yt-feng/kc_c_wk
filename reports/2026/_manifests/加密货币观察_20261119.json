@@ -1,0 +1,294 @@
+{
+  "generated_at": "2026-11-19T01:31:57+08:00",
+  "period": "2026-11-12 01:31 至 2026-11-19 01:31（北京时间，最近7天）",
+  "raw_count": 114,
+  "collection_warnings": [
+    "collection stages: discovered=971, deduplicated=822, body_attempted=189, verified=114; sources={'publisher:CoinDesk': 21, 'publisher:Cointelegraph': 25, 'publisher:Decrypt': 24, 'publisher:CryptoSlate': 10, 'publisher:The Defiant': 39, 'publisher:Ledger Insights': 1, 'publisher:FinanceFeeds': 17, 'Bing News': 98, 'GDELT': 0, 'Google News': 736}",
+    "no candidates for query: Bank of England FCA tokenisation stablecoin consultation digital securities",
+    "no candidates for query: cross chain oracle RWA infrastructure wallet staking rollup interoperability crypto",
+    "no candidates for query: crypto acquisition funding IPO futures CME stablecoin revenue tokenized securities",
+    "no candidates for query: investor analyst CIO says DeFi stablecoin bitcoin crypto market structure",
+    "no candidates for query: site:blockworks.co (crypto OR bitcoin OR ethereum OR stablecoin OR tokenization OR digital assets)",
+    "no candidates for query: site:info.gov.hk (virtual asset OR crypto OR stablecoin OR tokenisation)"
+  ],
+  "report": {
+    "items": [
+      {
+        "section": "政策风向",
+        "title_cn": "CFTC暂停KalshiTrump讲话类预测合约上市",
+        "source_title": "CFTC Halts Kalshi Trump Speech Markets Over Manipulation…",
+        "event_date": "2026-11-13",
+        "key_points": [
+          "CFTC于2026年11月13日发布命令，暂停Kalshi的TRUMPSAY合约系列上市，其中包括“What nicknames will Trump say before 2027？”市场；Kalshi于11月17日确认遵守该命令，但首席执行官Tarek Mansour公开质疑这一决定。",
+          "CFTC尚未认定这些合约违法，而是启动程序审查Kalshi是否充分证明其符合禁止易于被操纵衍生品合约的联邦规则；Kalshi须在12月11日前提交回应。",
+          "CFTC 8月28日执法命令称，前白宫提词器操作员Gabriel Perez利用提前约一小时获知的总统讲话信息在Kalshi交易，在43份合约中的39份上盈利，利润为107，539.02美元，并被要求返还利润、支付65，000美元民事罚款及三年交易禁令。"
+        ],
+        "lead_cn": "美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）暂停Kalshi与美国总统Donald Trump可能说出的词语和短语相关的预测合约上市，理由是担心提前知悉其讲话的人士可能操纵市场。",
+        "body_paragraphs": [
+          "该命令于2026年11月13日发布，CFTC暂停Kalshi的TRUMPSAY合约系列上市，其中包括“What nicknames will Trump say before 2027？”市场。Kalshi于11月17日确认正在遵守该命令，但首席执行官Tarek Mansour公开质疑这一决定。该命令针对的是与美国总统Donald Trump可能说出的词语和短语挂钩的预测合约。",
+          "CFTC尚未认定这些合约违法。该机构已启动程序，审查Kalshi是否充分证明其符合联邦规则；该规则禁止易于被操纵的衍生品合约。该程序审查的是认证是否充分，而不是已认定合约违法。命令写明，Kalshi须在12月11日前提交回应。",
+          "争议集中在Kalshi的自我认证（self-certification）流程。该流程允许联邦注册的衍生品交易所，在认证合约符合《商品交易法》（Commodity Exchange Act）及适用CFTC法规后上市合约。Kalshi最初于2025年2月认证其Trump提及合约系列，并于2026年7月修订涉及多词短语的若干规则。",
+          "CFTC市场监督司（Division of Market Oversight）于9月22日发布咨询意见，警告与个人言论、出席或互动挂钩的合约可能尤其容易受到操纵。该咨询意见解释，单一个人、小团体或拥有特权访问的人，可能影响这些合约的结果，或利用其他参与者无法获得的信息进行交易。Kalshi随后于10月1日上市其Trump昵称市场，但未更新认证以回应咨询意见所述的更高审查。",
+          "CFTC认定，Kalshi现有提交材料未能充分证明其符合核心原则3（Core Principle 3）；该原则禁止指定合约市场（designated contract markets）上市易于被操纵的合约。9月咨询意见本身并未创设新的法律义务。11月命令依据的是CFTC现有法定权限，即审查可能虚假的认证，并在程序进行期间暂停上市。",
+          "这一监管行动紧随8月的一项执法和解。该和解涉及Gabriel Perez，一名前白宫提词器操作员；他利用有关Trump准备讲话的机密信息在Kalshi交易。根据CFTC 8月28日执法命令，Perez通常在大约讲话前一小时获得总统讲话内容，并利用该信息购买预测特定词语是否出现的合约。",
+          "监管机构发现，Perez在14个Trump提及市场中交易，并在43份合约中的39份上实现盈利，利润为107，539.02美元。有一次，他在观察到Trump跳过或偏离部分准备讲话后改变了交易头寸。CFTC命令Perez返还交易利润并支付65，000美元民事罚款，使其财务制裁总额约为172，539美元。他还被处以三年交易禁令。Perez在不承认监管机构调查结论的情况下达成和解。",
+          "Kalshi的监控系统识别出可疑活动，并将其提交给监管机构。该案显示了某些事件合约特有的问题：基础结果可能取决于由少数人控制的信息，而非广泛可观察的经济数据。Kalshi已引入额外监控安排，包括与Solidus Labs合作，以加强对内幕交易和操纵的监控。然而，在交易执行后识别可疑交易，与证明合约设计和交易限制足以防止操纵并不相同。",
+          "Kalshi已应监管机构要求停止上市许多其他提及市场，包括体育相关提及合约；路透社（Reuters）援引一名知情人士报道。同一报道称，更广泛类别此前每月产生约9000万美元交易量，但该数字不能确定11月命令所影响的具体Trump合约占多少活动。Mansour在11月17日Axios活动中反对CFTC干预，认为总统声明可以影响金融市场，预测这些声明具有经济价值；他还坚持Kalshi已实施针对内幕交易的保障措施。众议院监督委员会（House Oversight Committee）的一份备忘录建议，考虑限制联邦官员和国会工作人员参与预测市场交易；FinanceFeeds于11月14日报道。",
+          "CFTC已要求Kalshi在12月11日前解释其认证为何不应被视为虚假。CFTC在审查回应后，可以决定是否需要进一步程序或纠正措施，并明确保留撤销暂停或允许修改条款后的合约上市的选择。9月咨询意见列出的潜在保障措施包括：限制内部人士、加强交易监控、独立核验结果，以及控制试图影响决定结算的人士的行为。Kalshi因此可以寻求证明其现有控制措施满足这些要求，或提出修改受影响产品的方案。该命令并不禁止所有涉及政治动态的预测市场，也没有认定所有预测个人讲话的合约都违反联邦法律。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/cftc-halts-kalshi-trump-speech-markets-over-manipulation-risk/",
+        "published_at": "2026-11-18T21:56:54+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "香港推动24/7代币化交易韩国与泰国收紧监管",
+        "source_title": "HK pushes 24/7 tokenization as S. Korea, Thailand tighten screws",
+        "event_date": "2026-11-18",
+        "key_points": [
+          "香港金融管理局与证券及期货事务监察委员会于11月11日合办研讨会，聚焦项目Ensemble（Project Ensemble）及获证监会认可的代币化（tokenization）投资产品，约200名业界人士出席。",
+          "韩国金融委员会（Financial Services Commission，FSC）在10月29日币安（Binance）约63亿美元黑客事件后召开虚拟资产安全措施会议，并计划发出“不予采取行动意见书”，允许交易所在疑似黑客事件时提前冻结存取款。",
+          "泰国证券交易委员会（Securities and Exchange Commission，SEC）就稳定币规则草案公开征求意见，草案拟将每名客户在每个运营商的每日转入转出上限定为500万泰铢（约15.1万美元），意见征集至11月26日。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "亚太地区的金融监管机构本周都在处理数字资产议题，但方式各不相同。香港方面，央行与证券监管机构呼吁对代币化（tokenization）资产实行全天候交易与结算；韩国金融委员会（Financial Services Commission，FSC）在币安（Binance）发生63亿美元黑客事件后，要求数字资产公司加强安全，并计划允许交易所在出现问题的第一时间冻结提现；泰国证券交易委员会（Securities and Exchange Commission，SEC）则就稳定币规则启动公开征求意见，目标是让每笔转账都可追溯，并堵住洗钱渠道。",
+          "香港最高层级的金融监管机构正在推动代币化资产的全天候交易与结算。香港金融管理局（Hong Kong Monetary Authority，HKMA）与证券及期货事务监察委员会（Securities and Futures Commission，SFC）于11月11日合办研讨会，聚焦项目Ensemble（Project Ensemble）以及获证监会认可的代币化投资产品。据金管局称，约200名业界人士出席活动，银行与业界先行者在会上分享近期代币化的实践经验，以促进进一步合作并推进香港的代币化生态。",
+          "研讨会的主要议题之一是项目Ensemble。该计划于2024年推出，用于支持香港代币化市场发展，并在受控环境中实现涉及代币化存款与数字资产的真实价值交易。2025年11月，金管局宣布推出EnsembleTX，标志着项目Ensemble进入试点阶段。此次研讨会紧接9月香港金融科技周期间该项目的最新进展：金管局当时披露，计划在EnsembleTX试点下实现央行数字货币（central bank digital currency，CBDC）结算与全天候运作，同时继续探索代币化存款的新用途。",
+          "金管局金融基建执行总监Nelson Chow在周三表示：“凭借先进的金融市场基础设施，以及不断扩展的数字货币选项与代币化投资产品，香港具备充分利用代币化时代的条件。”他说：“这些能力作为重要的公共基础设施，为我们的代币化生态提供未来保障，并支持其持续发展。”研讨会上的另一议题进一步强化了上述努力，即证监会批准代币化货币市场基金进行全天候二级交易。",
+          "证监会投资产品执行董事Elisa Ng就该批准表示：“香港的代币化正从试验走向商业化。下一阶段是通过连接代币化投资产品、数字货币与金融基础设施，在这些数字轨道上产生流量。”她并表示，证监会对研讨会的高出席率与富有启发的讨论感到鼓舞。金管局还表示，其目标是引入更具影响力的代币化用例，以扩大项目Ensemble的交易规模，这些用例将“带来切实效益”并支持可持续的代币化市场。两家监管机构还承诺继续与业界紧密合作，拓宽代币化存款在结算各类代币化投资产品方面的商业应用。",
+          "韩国方面，FSC于11月12日召开“虚拟资产板块安全措施会议”，审查虚拟资产服务提供商（virtual asset service providers，VASPs）的安全漏洞现状及应对措施。FSC副委员长Shin Jin-chang在会上提到数字资产行业近期发生的一系列数据泄露与安全事件，称尽管该板块有所增长并抱有期待，但“部分运营商的安全意识仍停留在制度化之前的水平”。上述表态与会议时点，紧随10月29日币安创纪录的黑客事件：这家全球最大交易所的热钱包遭攻击，约63亿美元在10条区块链上被盗，是此前纪录的四倍以上，该纪录由Bybit在2025年2月约15亿美元损失后保持。两起攻击均被归因于朝鲜。",
+          "为应对这些威胁，FSC一直在起草“数字资产框架法”，这是韩国在2024年《虚拟资产用户保护法》之后的第二阶段数字货币政策立法。2024年的《虚拟资产用户保护法》要求交易所将客户存款存放于银行、将大部分用户资产置于冷钱包，并针对黑客攻击持有保险或储备金。新草案将合并约十项法案、对交易所发牌、限制主要股东持股比例、要求稳定币发行人由银行持有多数股权，并对黑客攻击实行无过错责任，但该草案因监管争议而延迟。",
+          "FSC在会上说明，“数字资产框架法”将确保VASPs“具备与金融公司同等的IT安全保障义务与损害赔偿责任”。但“鉴于立法需要时间”，FSC敦促立即采取现阶段加强安全所需的措施，例如建立24小时监控与报告系统、提高冷钱包比例以及积累储备金。针对近期威胁上升，会议还讨论了一项计划，允许运营商在怀疑发生黑客事件时，在特定条件下提前阻断存取款。《虚拟资产用户保护法》禁止服务提供商无正当理由阻断存取款，仅在黑客事件明显时才允许阻断。",
+          "据FSC称，这导致业界对服务提供商在即使只是怀疑遭黑客攻击时是否可以提前阻断存取款存在不确定性。FSC表示：“正如币安黑客事件等案例所示，鉴于虚拟资产安全事件的性质，快速阻断措施对最大限度减少用户损失至关重要。”因此，FSC决定发出“不予采取行动意见书”，使服务提供商在怀疑发生黑客或侵权事件时可提前采取阻断存取款的措施。该意见书尚未发出，但FSC看来已确定该计划。",
+          "泰国SEC正就规则草案征求公众意见，草案将收紧持牌数字资产运营商处理稳定币交易的方式，以防数字资产被用作“洗钱、网络犯罪或规避国际汇款监管的渠道”的风险。草案提出多项措施，其中最重要的一项可能是稳定币只能转至或转自经核实属于同一客户的钱包，从而禁止涉及第三方账户的任何转账。运营商还须遵守旅行规则（Travel Rule），并进行客户画像、筛查与区块链分析。其他提议包括：将每名客户在每个运营商的每日转入与转出上限定为500万泰铢（约15.1万美元），豁免涵盖客户在遵守旅行规则的泰国运营商自有账户之间的转账、部分做市商以及部分受泰国央行（Bank of Thailand，BoT）监管的业务；交易所须公开其做市商名称；经纪商的流动性提供方不得参与稳定币／泰铢交易对，且不得设于不符合金融行动特别工作组（FATF）标准的司法管辖区；经纪商与交易商在平台外的交易最低金额须为300万泰铢（约9万美元）。",
+          "该草案是泰国整治所谓“灰色经济”的更广泛行动的一部分。7月，泰国央行与SEC开始联合审计高频稳定币交易，重点是Tether的USDT；SEC直到2025年3月才将USDT与USDC加入其获批加密货币名单。对于通过本地平台并使用自有钱包交易的投资者而言，差别可能不大；但任何转移大额资金或使用稳定币向他人付款的人，都将面临硬性上限与更严格的审查。对更广泛的行业而言，其信息是：泰国只欢迎处于围栏式系统内、每笔转账都可追溯的稳定币。SEC表示，草案意见征集截至11月26日。"
+        ],
+        "source_name": "CoinGeek",
+        "url": "https://coingeek.com/hk-pushes-24-7-tokenization-as-s-korea-thailand-tighten-screws/",
+        "published_at": "2026-11-18T06:00:00+08:00",
+        "region": "亚太地区（香港、韩国、泰国）",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "俄罗斯拟自2027年起允许投资基金持有加密货币",
+        "source_title": "Russia Plans to Let Investment Funds Hold Crypto From 2027",
+        "event_date": "2026-11-18",
+        "key_points": [
+          "俄罗斯央行正考虑修订规则，允许面向合格投资者（qualified investors）设立的单位投资基金（unit investment funds，PIFs）直接购买加密货币；Shishlyannikova表示首批此类基金可能在2027年开始运作。",
+          "这些基金的推出取决于拟议修订获得通过并在俄罗斯司法部（Ministry of Justice）注册；俄罗斯央行已经收到专业市场参与者寻求设立此类基金的申请。",
+          "拟议的直接持有基金最初将仅限于合格投资者，俄罗斯央行目前不考虑将这一许可扩展至面向非合格投资者（non-qualified investors）提供的投资基金。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "俄罗斯央行正在准备监管变更，可能自2027年起允许投资基金直接持有加密货币，从而将该国新建立的数字资产框架延伸至专业管理的投资组合。俄罗斯央行投资金融中介部门主任Olga Shishlyannikova于11月18日对RBC表示，监管机构正在考虑修订，允许面向合格投资者（qualified investors）设立的单位投资基金（unit investment funds，PIFs）直接购买加密货币。",
+          "俄罗斯央行已经收到专业市场参与者寻求设立此类基金的申请。不过，这些基金的推出取决于拟议修订获得通过并在俄罗斯司法部（Ministry of Justice）注册。Shishlyannikova表示，首批持有加密货币的基金可能在2027年开始运作。该提案延续了9月的一项决定，即允许面向合格投资者的基金投资与加密货币价格挂钩的现金结算（cash-settled）金融工具。直接所有权将为基金运营商带来不同的托管（custody）、流动性和风险管理要求。",
+          "俄罗斯2026年9月的监管变更允许资产管理人将合格投资者的资金投资于现金结算的加密货币衍生品。这类产品提供数字资产价格变动的敞口，而无需基金获得或交割底层代币。拟议的2027年修订将更进一步，允许符合条件的基金将加密货币本身纳入其投资组合资产。",
+          "这一区别改变了基金获取敞口的方式。直接持有型基金并非仅依赖衍生品的合同义务和结算安排，而是需要具备获取、保障和处置数字资产的安排。俄罗斯央行尚未披露哪些加密货币有资格获得直接基金投资、是否适用投资组合集中度限制，或拟议产品将适用何种托管标准。",
+          "俄罗斯考虑加密投资基金已有一段时间。据FinanceFeeds 2025年7月的报道，官员们曾讨论允许集体投资工具向合格投资者提供加密货币敞口，但须经监管变更。9月的决定确立了衍生品敞口途径，而最新提案将允许投资扩展至底层资产。",
+          "拟议的直接持有基金最初将仅限于合格投资者。Shishlyannikova表示，俄罗斯央行目前不考虑将这一许可扩展至面向非合格投资者（non-qualified investors）提供的投资基金。该限制专门适用于拟议的基金产品，而不适用于一般的加密货币持有。",
+          "俄罗斯更广泛的加密货币法律《联邦法第282-FZ号》（Federal Law No. 282-FZ）于2026年9月1日生效，建立了通过受监管金融机构进行交易、托管和中介的框架。该立法允许合格投资者和非合格投资者接触加密货币，但须遵守不同限制。据FinanceFeeds此前解释，该框架还建立了专门的加密交易所和数字存托机构，同时保留禁止将加密货币用于国内支付的规定。俄罗斯央行随后确定了非合格投资者可用的加密货币清单，包括Bitcoin、Ether和Tether的USDT。相关法令于11月17日生效。普通投资者必须通过知识评估，且通过每家中介每年购买加密货币的金额限于30万卢布。根据俄罗斯央行的规则，合格投资者没有同等购买上限。",
+          "直接购买与基金渠道之间的区别仍然重要。尽管零售客户可以通过受监管中介购买获批的加密货币，但俄罗斯央行并未提议让零售投资基金直接持有这些资产。因此，最新的零售规则与针对合格投资者基金的拟议变更分开运作。",
+          "在首批基金推出之前，下一项要求是俄罗斯央行最终确定管理投资基金可持有资产的修订。这些修订随后必须在司法部注册，基金运营商才能依赖扩大后的许可。Shishlyannikova确认，专业市场参与者已经提交了注册申请，表明对该结构的商业兴趣；但申请并不证明这些基金已获得持有加密货币的批准。",
+          "拟议变更将在俄罗斯发展中的受监管加密市场内运作。11月11日，俄罗斯央行宣布，国内交易所将获准从11月22日开始加密货币交易，前提是它们首先就交易规则获得监管同意。交易所框架要求运营商登记参与者、保存交易记录、监测交易活动并向央行报告市场信息。监管机构尚未具体说明直接持有基金将如何执行交易或安排托管。",
+          "俄罗斯还在为金融机构准备额外的审慎控制。9月，俄罗斯央行提议对银行对加密货币和外国数字工具的合计风险敞口设定1%的限制，包括相关衍生品。这些拟议的银行限制与投资基金修订分开。目前尚未公布具体的推出日期、基金规模或初始投资配置。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/russia-plans-to-let-investment-funds-hold-crypto-from-2027/",
+        "published_at": "2026-11-18T22:36:50+08:00",
+        "region": "俄罗斯",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "以太坊开发者权衡一项可能破坏1.5万个应用的扩容升级",
+        "source_title": "Ethereum Devs Weigh a Scaling Upgrade That Could Break 15,000 Apps",
+        "event_date": "2026-11-16",
+        "key_points": [
+          "以太坊基金会（Ethereum Foundation，EF）开发者Marius van der Wijden在11月16日的核心开发者电话会议上表示，Glamsterdam升级可能破坏多达15，000个智能合约（smart contracts），这是以太坊约9000万个合约中的“边缘子集”。",
+          "争议集中在EIP-8037与EIP-8038两项变更：它们拟把每区块gas上限从6000万提升至最高2亿（约3.3倍），但修改了部分合约所依赖的不变量（invariants）。",
+          "ChainSecurity与Dedaub的AI辅助审计发现约200个不同的受影响合约类别，多数与gas成本上升相关；目前尚未做出决定，问题将提交至周四的执行层（execution-layer）电话会议。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "以太坊拟议中的Glamsterdam升级可能破坏多达15，000个智能合约（smart contracts），以太坊基金会（Ethereum Foundation，EF）开发者Marius van der Wijden在11月16日的核心开发者电话会议上给出这一数字。开发者在会上警告称，这迫使各方就网络为扩容应容忍多大程度的扰动展开讨论。",
+          "争议集中在两项拟议变更EIP-8037和EIP-8038上。这两项变更的设计目标是让以太坊从每区块6000万gas扩展到最高2亿gas，约为3.3倍的增长；开发者称，这将大幅降低大多数用户的成本，同时控制状态增长。问题在于，这些变更打破了一些不变量（invariants），即部分智能合约构建时所依赖的假设；该问题是在开发流程后期才被标记出来的。",
+          "“多个合约依赖于协议中的不变量，而这些不变量被8037和8038修改了，”参与该扩容工作的以太坊基金会开发者Marius van der Wijden说。他承认，团队“希望进行大规模的公开沟通”，但因基金会的重组和预算削减，时间表出现滑落。他说，作为EF仅存的最后一位扩容负责人，他承担“很大一部分责任”。",
+          "两家安全公司ChainSecurity和Dedaub公布了AI辅助审计的结果，联合搜索共发现约200个不同的受影响合约类别，其中大部分与gas成本上升相关，而非新机制本身。",
+          "Van der Wijden给出的最高估计为10，000至15，000个合约，是以太坊约9000万个合约中的“边缘子集（fringe subset）”。他粗略估计，在尚未承诺升级的合约中，受影响价值处于数十万美元区间的低位。",
+          "应用开发者对这一表述提出反驳。构建Juicebox协议的Jango警告说，这一变更削弱了“可组合性（composability）”这一以太坊核心价值主张，并动摇“开发者对构建不可变协议（immutable protocols）的信心”。一位Uniswap开发者主张，EIP-8037“绝对应该被重新考虑”。",
+          "以太坊基金会此前已因这些与gas相关的安全缺陷推迟了Glamsterdam的测试网分叉（testnet fork）。开发者在周一强调，目前尚未做出任何决定，该问题将提交至周四的执行层（execution-layer）电话会议。",
+          "不过，数位开发者表示强烈希望按计划推出该分叉。他们主张，移除这些变更可能使Glamsterdam以及通往后量子（post-quantum）安全的更广泛路线图延迟四到六个月，而他们认为，在量子与AI威胁临近之际，以太坊耗不起这段时间。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383462/ethereum-devs-scaling-upgrade-could-break-15000-apps",
+        "published_at": "2026-11-18T03:26:02+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "MonumentBank将2.5亿英镑押注Midnight但隐藏严格银行规则",
+        "source_title": "Monument Bank puts £250M on Midnight, but hides strict bank rules",
+        "event_date": "2026-11-17",
+        "key_points": [
+          "Monument 的 Tokenised Saver 在 Midnight 上镜像定期存款，但客户不能转让或质押代币记录。",
+          "Monument 宣布的2.5亿英镑目标不同于汇总的已注资余额，经审查的银行页面未披露该余额。",
+          "Monument 可以暂停代币化而不改变存款条款；未来投资和贷款产品与当前储蓄产品分开。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Monument Bank 的 Tokenised Saver 将客户存款记录在 Midnight 区块链上，但储户不能转让该代币、不能卖给其他客户，也不能将其质押给外部贷款方。该产品摘要称，代币镜像存款，而 Monument 的记录仍是储蓄账户的官方记录；若两者不一致，以银行记录为准，并受纠错和客户质疑错误权利的约束。",
+          "该产品条款还规定，账户及其代币记录均不得转让、出售或让渡，包括转让给另一位 Monument 客户。Monument 的常见问题解答（Frequently Asked Questions，FAQ）称，银行拥有并控制钱包，客户不管理私钥或助记词。代币记录不能用作担保；储蓄账户本身只有在 Monument 书面同意且有利于该行时，才可作为担保。这为银行同意的安排留出空间，但不提供把代币带到另一家贷款方的权利。",
+          "Charles Hoskinson 在11月17日的帖子中庆祝该行上线，并引用 Midnight 对 Monument 及其合作伙伴的祝贺：“2.5亿英镑上链！这是相当可观的TVL。” Monument 在3月27日的公告中描述的目标是最多2.5亿英镑客户存款，因此当下的检验是客户今天能用这条记录做什么。",
+          "Monument 可以更改、暂停或停止代币化功能。其摘要警告记录可能延迟、不可用或出错，同时称存款、利率、利息、到期日和金融服务补偿计划（Financial Services Compensation Scheme，FSCS）保护保持不变。无论其数字副本是否正常运行，银行存款都继续按约定条款存在。暂停的功能是一种可能的合同状态，不是已报告的故障；FSCS 覆盖适用于符合条件的存款，并受总额上限约束。图表说明称未描绘已发行余额或流量规模。",
+          "该产品目前宣传12个月期限，年等效利率（Annual Equivalent Rate，AER）为5.2%，或毛利率（gross）为5.08%，利息按日计算、按月支付，可支付到客户关联账户或回到该储蓄产品。资格限于现有 Monument 客户，且为年满18岁的英国居民；账户以一人名义持有，并需要关联一个个人英国银行账户。",
+          "客户必须在 Monument 储蓄账户中至少持有25，000英镑，而 Tokenised Saver 的最高额为100，000英镑，不包括利息。客户从开户起有14天为账户注资，并可在此期间无罚金取消；否则，在期限内禁止取款和提前关闭，期限从首次存款开始。Monument 称符合条件的存款受金融服务补偿计划（Financial Services Compensation Scheme，FSCS）保护，每人最高120，000英镑，按在该行的所有符合条件的存款汇总计算，代币化不产生额外额度。",
+          "Monument 在3月表示，存款是第一阶段，之后将在其应用内探索代币化投资和新的贷款选项。当前储蓄产品的已公布条款不提供投资支持贷款安排。对于投资支持贷款，相关条款需要确定抵押品、确立贷款方对其权利，并说明客户如何获得可花费资金。客户控制的转让或外部代币抵押也需要超出当前储蓄产品限制的权利和安排。",
+          "该 Tokenised Saver 摘要称，代币记录本身不授予权利，客户权利来自存款和银行条款。对今天的储户而言，具体提供的是固定利息和一项由银行控制的额外记录，而未来的客户流动性取决于新的产品权利和运营安排。披露已注资和已代币化的余额，将回答该项目规模这一单独问题。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/monument-bank-puts-250m-on-midnight-but-hides-strict-bank-rules/",
+        "published_at": "2026-11-18T16:30:56+08:00",
+        "region": "英国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "Bitwise拟将现货ZcashETF上市地改为得州证券交易所代码ZEC",
+        "source_title": "Bitwise Files to List Spot Zcash ETF on Texas Stock…",
+        "event_date": "2026-11-17",
+        "key_points": [
+          "Bitwise Asset Management 在 11 月 17 日提交给美国证券交易委员会（SEC）的注册声明中，将得州证券交易所（TXSE）列为 Bitwise Zcash ETF 的拟议上市交易所；该 ETF 拟以 ZEC 为交易代码；10 月 16 日的草案曾指定 NYSE Arca 为拟议场所。",
+          "该注册声明尚未生效，该 ETF 尚未开始交易，Bitwise 也尚未披露其年度管理费。",
+          "该基金拟直接持有 Zcash，使投资者能通过常规券商账户获得该加密货币敞口，而无需自行管理数字钱包。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Bitwise Asset Management 已选定得州证券交易所（Texas Stock Exchange，TXSE）作为其现货 Zcash 交易所交易基金（exchange-traded fund，ETF）的拟议上市场所，取代此前在 NYSE Arca 上市的计划。11 月 17 日提交给美国证券交易委员会（US Securities and Exchange Commission，SEC）的注册声明将 TXSE 列为 Bitwise Zcash ETF 的预期交易所，该 ETF 拟以 ZEC 为交易代码。10 月 16 日的一份草案曾指定 NYSE Arca 为拟议场所。",
+          "该拟议基金将直接持有 Zcash，使投资者能够通过常规券商账户获得该加密货币敞口，而无需自行管理数字钱包。不过，该注册声明尚未生效，该 ETF 尚未开始交易，Bitwise 也尚未披露其年度管理费。原文称，此次拟议的上市地点变更发生之际，寻求吸引机构投资该隐私型加密货币的发行方之间竞争正在加剧。",
+          "此次拟议上市地点变更之际，TXSE 正在与既有美国交易所竞争并扩张其交易所交易产品（exchange-traded product，ETP）业务。TXSE 于 2026 年 7 月开始生产交易，9 月推出主要的交易所交易产品上市，随后于 10 月推出公司上市。TXSE 的进入为资产管理人提供了另一个潜在场所，此前这类基金会集中于 NYSE Arca、Nasdaq 或 Cboe 上市。据 FinanceFeeds 此前报道，随着该交易所扩张业务，机构技术提供商一直在增加 TXSE 的连接与市场数据能力。Bitwise 的拟议上市将为 TXSE 不断增长的 ETF 业务增添一个由加密货币支持的产品。",
+          "但选择上市交易所并不保证交易流动性、投资者需求或更低的交易成本。这些结果取决于做市商、授权参与者（authorized participants）与二级市场交易活动。11 月文件的主要招募说明书指明 TXSE，但一份财务报表附注仍提到 NYSE Arca，即较早草案中所指的场所。原文称，主要披露确立了 Bitwise 当前拟议的场所，但文件中剩余的引用尚未得到协调。",
+          "该基金将使用 CF Zcash-Dollar US Settlement Price 计算其净资产值（net asset value），该基准由 CF Benchmarks 管理，汇总主要 Zcash 市场的交易活动。Coinbase Custody Trust Company 将在隔离账户中保管底层 ZEC，Bitwise Investment Advisers 将管理并发起该信托。根据注册声明，授权参与者可通过涉及 ZEC 或现金的交易创建或赎回份额，创建与赎回以 10，000 股为一篮子进行。",
+          "上述安排旨在支持套利过程，帮助交易所交易产品以接近其底层资产价值的价格交易。原文称，这些安排不能消除溢价、折价或执行风险，尤其在加密货币市场流动性恶化时。该基金将被动运作，而不是通过交易 ZEC 来利用市场走势。其年度发起人费用在文件中仍未明确，该费用将对其 Zcash 持仓计提，并随时间降低每股所代表的加密货币敞口。",
+          "Bitwise 将进入一个 Grayscale 已提供美国上市 Zcash 投资产品的市场。Grayscale 的 Zcash ETF 在现有投资信托转换后，于 8 月 25 日以 ZCSH 为交易代码在 NYSE Arca 开始交易。Grayscale 最新季度文件报告，截至 9 月 30 日净资产约 8.756 亿美元，持有 617，643 枚 ZEC。原文称，这些数字反映的是历史报告日期，而非该基金当前的持仓或资产。",
+          "另一竞争者 Winklevoss Asset Services 于 10 月提交申请，拟推出一只在 Nasdaq 上市的 Zcash ETF，拟用交易代码 WINK，并指定 Gemini Trust Company 为托管人。Winklevoss 的提案包含 0.25% 的年度发起人费用，而 Grayscale 的费用为 2.5%。Bitwise 尚未披露自身费用，留下一个可能重要的商业变量尚未确定。原文称，2.5% 与 0.25% 的年度费用差异，在 10 万美元投资、假设资产价值不变的情况下，相当于每年 2，250 美元。",
+          "原文称，除监管生效之外，Zcash 的隐私特性还为交易所交易产品带来额外风险。Bitwise 的招募说明书警告，影响保护隐私型加密货币的监管限制可能减少支持 ZEC 的交易平台数量，削弱流动性并可能影响基金估值。投资者还面临加密货币价格波动、托管风险，以及 ETF 份额相对其底层价值出现溢价或折价的可能性。文件未确定交易日期，也未披露初始资产目标。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/bitwise-files-to-list-spot-zcash-etf-on-texas-stock-exchange-under-zec-ticker/",
+        "published_at": "2026-11-18T23:41:50+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "MapleFinance首席执行官SidneyPowell目标2027年底资产管理规模最高达150亿美元",
+        "source_title": "Maple Finance CEO targets up to $15B in assets by the end of 2027",
+        "event_date": "2026-11-17",
+        "key_points": [
+          "Maple Finance首席执行官Sidney Powell计划到2027年底将资产管理规模（assets under management，AUM）提升至100亿至150亿美元，并把贷款账簿目标定在约45亿至50亿美元。",
+          "Maple第三季度末AUM为47亿美元，同比增长18%；周二仪表盘显示约39亿美元；未偿贷款17亿美元，同比增长12%，环比下降9%。",
+          "Powell预计代币化股票在2027年增长五至十倍，并表示正与银行就比特币抵押贷款的仓库融资洽谈首笔交易。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Maple Finance首席执行官Sidney Powell计划到2027年底将资产管理规模（assets under management，AUM）提升至100亿至150亿美元，并把贷款账簿目标定在约45亿至50亿美元。他在周一接受Cointelegraph独家采访时表示，公司希望借助代币化资产（tokenized assets）和稳定币（stablecoins）实现增长，并吸引更多传统金融（traditional finance，TradFi）机构。",
+          "Maple报告第三季度末AUM为47亿美元，同比增长18%。不过，公司仪表盘周二显示AUM约为39亿美元。未偿贷款同比增长12%至17亿美元，但环比下降9%；季度收入增长5%至440万美元，使年化收入达到1760万美元，季度收入则环比持平。",
+          "代币化资产是股票、债券等传统资产的数字版本，可在区块链上持有和交易；稳定币则是旨在相对参考资产保持稳定价值的数字代币，最常见参考资产是美元等货币。根据RWA.xyz，截至11月11日，公共区块链上的代币化现实世界资产（real-world assets，RWA）价值约399亿美元，同比增长52%；仅代币化股票的价值就从1月的约6.78亿美元升至11月的近39亿美元。",
+          "Powell预计，代币化股票在2027年将增长五至十倍，这可能让Maple提供以代币化股票为抵押的贷款，而不是主要依赖加密货币抵押。他表示，借款人可以使用代币化股票作为抵押获得贷款，而无需出售投资，类似当前比特币抵押贷款模式。Powell称，这对行业最终非常有利，因为可用于放贷的抵押品与比特币不相关。截至11月17日，比特币（Bitcoin，BTC）市值超过1.28万亿美元。",
+          "Maple还在讨论银行通过信贷安排为其比特币抵押贷款提供资金。Powell表示，目前正在就比特币抵押贷款的仓库融资（warehouse facilities）与银行洽谈首笔交易，银行将成为Maple的资金提供方。Maple已经为一项支持Kraken加密抵押贷款计划的仓库融资安排提供资金，该计划于6月宣布。拟议中的银行安排则将把资金引入Maple自身的贷款业务。",
+          "Powell还表示，Maple可能与美国银行和贷款机构分别达成交易，涉及由传统金融机构发起、随后被带上区块链网络的贷款。他称“我认为这将是2027年的一大市场”。Maple在9月概述了以资产支持证券（asset-backed securities）和抵押贷款支持证券（mortgage-backed securities）组合为抵押放贷、并为金融科技（fintech）公司发起的贷款提供融资的计划；公司当时表示，每项新策略最初将被限制在其整体存款基础的5%以内。",
+          "另一个优先事项是扩大与金融科技公司和数字银行（digital banks）的合作伙伴关系，这些机构希望为客户提供从稳定币持仓中赚取利息的方式。Powell表示，Maple已与多家大型公司就潜在产品进行讨论，相关公告可能在2027年第一季度发布。他说：“我的观点是，这就是Maple为了增长必须走的路，我们必须更多地关注这些大型机构配置者，传统金融中大部分资产负债表最终都在那里。”",
+          "Maple的增长计划正值领导层变动之际。联合创始人兼执行主席Joe Flanagan和首席运营官Ryan O'Shea上周宣布，因对公司未来方向存在分歧而计划离职。Flanagan表示，他与Powell的分歧涉及战略和领导力；O'Shea表示，他对Maple应走的方向有不同看法。Powell称，分歧核心在于如何最好地扩展业务，尤其是传统金融机构更多参与加密贷款之际。他说：“我们对最佳扩展方式有不同意见。”",
+          "计划离职引发了Maple投资者、合作伙伴和客户的疑问，部分人联系Powell寻求澄清。Powell表示，离职与Maple贷款账簿问题或业务健康状况无关。他说：“重要的是向他们传达并保证，这与Maple贷款账簿的任何问题或业务的任何问题无关，只是关于从这里扩展Maple的最佳路径存在分歧。”Maple Finance的原生代币SYRUP截至UTC时间周二18：50交易价格为0.103美元，市值为1.23亿美元，数据来自CoinMarketCap。该代币过去30天下跌约46%，过去一年下跌74%。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/maple-finance-15b-assets-target-2027",
+        "published_at": "2026-11-18T05:56:35+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "Anchorage高管AI将令未来12个月成为加密安全的“屠宰场”",
+        "source_title": "AI Will Make the Next 12 Months 'a Slaughterhouse' for Crypto Security: Anchorage Exec",
+        "event_date": "-",
+        "key_points": [
+          "Anchorage Digital联合创始人Diogo Mónica在伦敦Solana Breakpoint会议上警告，未来12个月将“极其残酷”，并称其将成为“屠宰场”。",
+          "Solana基金会首席信息安全官Michael Coates称，过去十年有超过130亿美元加密货币被盗，仅今年就超过75亿美元，其中约60亿美元来自上月Binance被盗事件。",
+          "Mónica称过去三到六个月AI系统已能从寻找漏洞发展到自行构建完整利用程序并执行攻击每一步；Coates称AI“大幅降低了黑客攻击的成本和门槛”。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "在伦敦举行的Solana Breakpoint会议上，安全负责人警告称，加密货币公司未来一年将面临一波由AI驱动的攻击，此外还有来自朝鲜的持续威胁。加密银行Anchorage Digital联合创始人Diogo Mónica表示：“未来12个月将极其残酷。”“它们将成为一个屠宰场。”Solana基金会首席信息安全官Michael Coates也在会上发言。",
+          "Mónica在由播客《The Rest Is Classified》联合主持人Gordon Corera主持的小组讨论中说，在过去三到六个月里，AI系统已从发现漏洞，发展到构建完整的利用程序，并自行执行攻击的每一步。他说，如今激进的黑客攻击工具让任何没有安全知识的人都能直接告诉模型“请黑掉这个网站”。Coates则表示，AI“大幅降低了黑客攻击的成本和门槛”，那些过去未受关注的项目现在将遭到机会主义式的攻击。",
+          "Coates在另一场演讲中称，朝鲜仍是加密公司面临的最大威胁。他说，过去十年已有超过130亿美元加密货币被盗，仅今年就超过75亿美元，其中约60亿美元来自上月Binance发生的一次入侵；美国联邦调查局（FBI）将这起事件归咎于朝鲜。Coates说：“这就是他们在朝鲜资助其项目的方式。”",
+          "Coates将Binance攻击描述为一连串熟悉的战术。一名开发者从赞助搜索结果中下载了被投毒的软件；一名工程师后来在工作设备上参加求职面试，并作为面试的一部分下载了软件。他说，这给攻击者提供了立足点，使其能够在网络中移动并接触到签名服务，然后利用这些服务授权恶意交易，而不是直接窃取密钥。",
+          "Coates称，虚假求职面试是“朝鲜的典型战术”，被投毒的工具和深度伪造（deepfake）视频通话也是如此。他说，仅深度伪造通话一类手法，朝鲜黑客就窃取了4亿美元。Mónica说，当朝鲜操作人员无法直接获得聘用时，他们会利用美国境内的人代其入职，然后连接远程键盘和鼠标，让攻击者访问公司网络。美国财政部最近就此类朝鲜信息技术（IT）人员计划制裁了11人。",
+          "Anchorage Digital联合创始人Mónica补充说，Anchorage现在在美国办公室面对面为新员工办理入职。他说，每名员工都在锁定配置的Chromebook上工作，并登录远程机器进行开发；他说，这减少了公司90%至95%的攻击面。",
+          "Coates向加密团队推荐Solana基金会在春季推出的免费安全框架STRIDE。他说，该框架列出了18项为加密货币量身定制的核心控制措施；在Solana上，覆盖去中心化金融（DeFi）总锁定价值超过74%的协议——包括排名前11中的10个——已经通过该框架。基金会还在使用AI逆向分析新启动的程序，在攻击者之前发现缺陷；他说，这在过去一个月避免了超过500万美元的潜在损失。",
+          "两位高管都警告不要犯基本错误。Mónica说，将电子邮件收件箱连接到AI代理会招致提示注入（prompt injection）攻击。Coates则敦促团队“保护密钥”，登录时使用硬件安全密钥，正确配置多签钱包，并制定密钥轮换和丢失应对计划。他说：“这就是我们看到攻击者前往的地方。”“他们通过基础环节获得入口点。他们四处转向以获取密钥，而那正是他们释放怒火的地方。”"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383526/ai-will-make-the-next-12-months-a-slaughterhouse-for-crypto-security-anchorage-exec",
+        "published_at": "2026-11-18T20:10:27+08:00",
+        "region": "英国伦敦",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "美联储Waller以Binance黑客事件警示代币化金融",
+        "source_title": "Fed’s Waller cites Binance hack in warning over tokenized finance",
+        "event_date": "2026-11-17",
+        "key_points": [
+          "美联储理事Christopher Waller在纽约The Clearing House年度会议上援引近期63亿美元的Binance黑客事件，就代币化金融（tokenized finance）市场的安全与问责提出问题。",
+          "Waller称，所需的安全与监督水平可能取决于所涉金融交易的重要性，系统性重要的金融交易（systemically important financial transactions）可能需要最保守的设计，这类设计可能放弃纯无许可开放网络（permissionless， open networks）上的一部分开发者创造力，以换取更高的隐私与控制；代币化金融扩张还需明确所有权、托管（custody）与结算（settlement）的法律框架。",
+          "同周，美联储理事Michael Barr在周一演讲中警告人工智能（AI）可能带来新的网络安全风险，并称大型银行报告发现AI代理试图在零售客户账户中采取行动，而银行无法核实其真实性或授权。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "美国联邦储备委员会（Federal Reserve）理事Christopher Waller在纽约The Clearing House年度会议上，援引近期规模63亿美元的Binance黑客事件，就代币化金融（tokenized finance）市场的安全与问责提出问题。该会议汇集银行与支付行业领袖。Waller表示，随着传统金融资产迁移到区块链上，需要明确欺诈、密钥泄露和交易失败时由谁承担责任。他还提出，大型机构交易可能需要提供更高隐私与控制力的区块链系统。",
+          "Waller具体问道，当欺诈者利用智能合约（smart contracts）、私钥（private keys）遭泄露、转账出错，或资产滞留在失败的区块链上时，责任应由谁承担。他的上述讲话于11月17日发表，会议在纽约举行，聚集银行与支付行业领袖。",
+          "Waller表示，所需的安全与监督水平可能取决于所涉金融交易的重要性。例如，系统性重要的金融交易（systemically important financial transactions）可能需要最保守的设计。这类设计可能放弃纯无许可开放网络（permissionless， open networks）上的一部分开发者创造力，转而优先考虑更高的隐私与控制。",
+          "Waller还表示，代币化金融的扩张需要清晰的法律框架，以规范所有权权利、托管（custody）与结算（settlement）。他认为，在建立信任方面，治理与法律保护同技术保障同样重要。",
+          "Waller发表上述言论之际，四名民主党参议员就代币化股票的保障措施向美国证券交易委员会（SEC）施压。参议员们在周一公布的一封信中提问：对于转移到受监管平台之外的股票，应由谁负责；监管机构能否冻结或追回这些代币。",
+          "Waller并非本周唯一就新兴金融技术提出关切的美联储理事。他的讲话之前，美联储理事Michael Barr在周一发表演讲，警告人工智能（AI）可能随着金融机构越来越多地采用该技术而带来新的网络安全风险。Barr表示，借助AI的攻击者正在利用过去被认为难以攻击的漏洞，而自主人工智能系统（autonomous AI systems）可能以削弱安全控制的方式行事。",
+          "Barr说：“攻击者只需要对一次，防御者却必须一直对。”他还表示，大型银行报告发现AI代理试图在零售客户账户中采取行动，但银行无法核实其真实性或授权，这凸显了更强身份验证与安全控制的需求。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/feds-waller-cites-binance-hack-in-warning-over-tokenized-finance",
+        "published_at": "2026-11-18T01:39:41+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      }
+    ],
+    "notes": [
+      "统计窗口为2026-11-12 01:31至2026-11-19 01:31（北京时间），所选文章发布时间均落在窗口内。",
+      "政策风向覆盖美国、香港及俄罗斯，满足至少一篇美国且地区分散的要求。",
+      "未选A000/A084等MEV案判决稿，因与已选政策稿相比主题集中度较低；未选A044/A027等ETF资金流稿，因与A007市场动态主题相近且A027虽长但同质化较高。",
+      "未选Nvidia、Anthropic IPO、Intel、Take-Two等非加密核心或关联度偏弱稿件，以及短稿、纯价格预测和综述包装页。"
+    ]
+  },
+  "factcheck": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "政策风向 3 篇均来自同一地区：美国，建议加入美国或香港以外的正式监管动向",
+      "item 1 contains relative time wording; replace with exact date",
+      "item 2 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 2 contains relative time wording; replace with exact date",
+      "item 7 contains relative time wording; replace with exact date",
+      "item 8 contains relative time wording; replace with exact date",
+      "item 9 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 9 contains relative time wording; replace with exact date"
+    ]
+  },
+  "outputs": {
+    "docx": "reports/2026/加密货币观察_20261119.docx",
+    "manifest": "reports/2026/_manifests/加密货币观察_20261119.json"
+  }
+}
