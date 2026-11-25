@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-11-26T01:26:55+08:00",
+  "period": "2026-11-19 01:26 至 2026-11-26 01:26（北京时间，最近7天）",
+  "raw_count": 126,
+  "collection_warnings": [
+    "collection stages: discovered=1167, deduplicated=975, body_attempted=209, verified=126; sources={'publisher:CoinDesk': 20, 'publisher:Cointelegraph': 21, 'publisher:Decrypt': 23, 'publisher:CryptoSlate': 10, 'publisher:The Defiant': 32, 'publisher:Ledger Insights': 1, 'publisher:FinanceFeeds': 18, 'Bing News': 129, 'GDELT': 0, 'Google News': 913}",
+    "no candidates for query: Bank of England FCA tokenisation stablecoin consultation digital securities",
+    "no candidates for query: cross chain oracle RWA infrastructure wallet staking rollup interoperability crypto",
+    "no candidates for query: crypto acquisition funding IPO futures CME stablecoin revenue tokenized securities",
+    "no candidates for query: investor analyst CIO says DeFi stablecoin bitcoin crypto market structure",
+    "no candidates for query: site:blockworks.co (crypto OR bitcoin OR ethereum OR stablecoin OR tokenization OR digital assets)"
+  ],
+  "report": {
+    "items": [
+      {
+        "section": "政策风向",
+        "title_cn": "CFTC新加密储备指南允许什么、不允许什么",
+        "source_title": "What the CFTC’s New Crypto Reserves Guidance Actually Allows—And What It Doesn’t",
+        "event_date": "-",
+        "key_points": [
+          "CFTC工作人员咨询意见本周发布，说明掉期执行设施、指定合约市场和衍生品清算组织可将比特币、以太坊和支付稳定币计入覆盖至少12个月运营成本的财务资源要求，但须经“适当折扣”。",
+          "加密资产不能计入单独的流动性要求，因为根据GAAP，它们不符合“现金”或“高流动性证券”的定义，平台仍需持有传统类现金工具。",
+          "该咨询意见仅代表CFTC工作人员观点，不创设新规则或可执行权利，不是无行动立场，也不一定反映委员会本身观点，并可能随机构构成变化而调整。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）的市场监督司（Division of Market Oversight）和清算与风险司（Division of Clearing and Risk）本周发布工作人员咨询意见。原文称，该意见说明掉期执行设施（swap execution facilities，SEFs）、指定合约市场（designated contract markets，DCMs）和衍生品清算组织（derivatives clearing organizations，DCOs）如何使用加密资产满足财务资源要求。这是该机构将数字资产纳入受监管市场基础设施的最新迹象。",
+          "相关规则要求这些平台持有足够资源，以覆盖至少12个月的运营成本。原文称，这笔缓冲旨在确保交易场所在遇到问题时仍能继续运营，或安全地关闭。原文把这笔缓冲描述为确保交易场所能够继续运营或安全关闭的财务资源。该要求适用于掉期执行设施、指定合约市场和衍生品清算组织。",
+          "指南允许某些加密资产计入上述12个月要求，并明确点名比特币（Bitcoin）、以太坊（Ethereum）和支付稳定币（payment stablecoins）。原文称，这些资产须经过“适当折扣（haircuts）”，即对其价值进行打折，以反映波动性。原文还称，这是一项有意义的让步，实际上承认加密资产可以成为CFTC所监管公司的合法企业储备资产。",
+          "指南不允许的内容是这项政策的关键：加密资产不能计入一项单独的流动性要求。该流动性要求与12个月运营成本要求是分开的。原文称，数字资产不符合“现金”或“高流动性证券”的严格测试，因此不能用于满足该流动性要求。原文把这一点称为定义该政策的“关键限制”。",
+          "原因在于，根据美国公认会计原则（Generally Accepted Accounting Principles，GAAP），数字资产不符合“现金”或“高流动性证券”的定义，因而达不到这项更严格的测试。原文称，这使得加密资产不能用于满足单独的流动性要求。原文还称，这项要求旨在确保平台能够快速偿付义务。",
+          "在实践层面，平台可以将比特币或以太坊作为较长期财务后备的一部分持有，但仍需持有传统类现金工具在手，以满足这项旨在确保其快速偿付义务的规则。原文称，加密资产可以成为较长期财务缓冲的一部分，但仍需持有传统类现金工具以满足该规则。该咨询意见针对掉期执行设施、指定合约市场和衍生品清算组织。",
+          "原文称，这一区分正是政策的核心：它让公司可以在资产负债表上把加密资产视为价值储存手段，同时强调在必须即时可花费的资产方面，波动性代币仍不符合条件。原文称，这种细微差别容易被忽略，但反映出一个在其他方面对加密采取积极行动的监管机构的审慎姿态。",
+          "原文还列举，CFTC此前已为个股永续期货提供清算，发布无行动救济（no-action relief）允许加密应用提供受监管衍生品，并提出将加密交易所纳入联邦监管的计划。原文称，这些行动是其依自身权限制定数字资产政策的更广泛努力的一部分。原文将这一系列行动描述为CFTC在加密领域的积极推动。",
+          "不过，原文强调，该咨询意见仅代表CFTC工作人员的观点，不创设新规则或可执行权利，不是无行动立场，也不一定反映委员会本身的观点。原文称，随着该机构构成变化，这一意见也可能改变；随着新任委员到任，它也可能调整。",
+          "原文提及，美国总统Donald Trump最近向CFTC和SEC的空缺席位提交了两党提名人选，这可能重塑目前主导加密政策的委员会。原文最后称，目前最好把该指南理解为CFTC正在厘清数字资产在受监管交易机制中的具体位置，以及它们仍然不在哪些位置，而不是把加密资产视为已获得储备资产的全面接受。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383906/cftc-new-crypto-reserves-guidance-actually-allows-what-it-doesnt",
+        "published_at": "2026-11-25T02:55:27+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "香港拟要求银行在托管客户加密资产前取得新批准",
+        "source_title": "Hong Kong wants banks to secure new approval before holding customers’ crypto",
+        "event_date": "2026-11-20",
+        "key_points": [
+          "香港政府于11月20日公布《2026年虚拟资产服务立法（修订）条例草案》，把监管框架扩展至保存、交易、就虚拟资产提供意见或管理虚拟资产的业务。",
+          "受香港金融管理局（Hong Kong Monetary Authority，HKMA）监管的银行及储值支付工具运营者，须额外向证券及期货事务监察委员会（Securities and Futures Commission，SFC）注册，方可提供受涵盖的虚拟资产服务；独立服务提供者一般须取得SFC牌照。",
+          "Ripple与Quinlan & Associates于2月发布的报告发现，65家受访香港金融机构中，77%已采用或计划采用数字资产，但调查时仅有25%已经采用。"
+        ],
+        "lead_cn": "香港政府11月20日公布条例草案，拟把虚拟资产保存、交易、提供意见及管理服务纳入监管，并要求受HKMA监管的银行在提供托管前取得SFC注册。",
+        "body_paragraphs": [
+          "香港政府于11月20日公布《2026年虚拟资产服务立法（修订）条例草案》，把监管框架扩展至保存、交易、就虚拟资产提供意见或管理虚拟资产的业务。按草案，受香港金融管理局（Hong Kong Monetary Authority，HKMA）监管的银行及储值支付工具运营者，须额外向证券及期货事务监察委员会（Securities and Futures Commission，SFC）注册，方可提供受涵盖的虚拟资产服务；独立服务提供者一般须取得SFC牌照。",
+          "草案为加密资产托管设两条授权路径：独立托管人一般须取得牌照，受HKMA监管的银行及储值支付工具持牌人则须注册，两种授权均由SFC发出。原文以图表说明这两条拟议授权路径，并注明例外情况及实施时间取决于立法。原文列出的来源包括香港政府宪报公告、财经事务及库务局与SFC的托管咨询结论、HKMA托管通函及HKMA托管标准附件。",
+          "原文说明，凡在香港经营受涵盖虚拟资产托管业务的独立提供者，一般须在拟议制度下取得SFC牌照；受HKMA监管的银行及储值支付工具持牌人，则须就包括托管在内的受涵盖虚拟资产服务向SFC注册。",
+          "HKMA期望，计划提供数字资产托管的机构提前与该局讨论，并证明其符合有关标准；现有提供者应按需要审查及更新其控制措施。上述标准涉及分隔客户资产及保护私钥。2026年5月，HKMA更新指引，要求提供数字资产托管的金融机构维持适当的安全、治理及运营控制；有意推出此类服务的银行须事先咨询该局，并证明符合其托管标准。",
+          "该法案定于12月2日在立法会进行首读，将修订香港《打击洗钱及恐怖分子资金筹集条例》。按原文，申请人将面对适当人选评估及其他旨在加强投资者保护的监管要求；这些额外要求建立在银行进入数字资产市场的现有监管义务之上。原文亦提到，监管扩张之际机构对数字资产的兴趣正在上升，但安全顾虑及监管不确定性拖慢了采用速度。",
+          "Ripple与Quinlan & Associates于2月发布的报告发现，65家受访香港金融机构中，77%已采用或计划采用数字资产，但调查时仅有25%已经采用。研究显示，65%受访者倾向外包托管，在买方机构中这一比例升至80%。银行附属托管机构获得的机构兴趣最强，64%受访者表示愿意与之接洽，但仅40%对其准备程度给予高评价。该文开篇要点提及，76%的受访金融机构将网络安全列为主要担忧。",
+          "拟议的托管框架针对控制客户数字资产所涉及的安全风险。SFC与财经事务及库务局在2025年12月的咨询结论中，把保护私钥及类似可转移资产的工具列为核心须获授权的活动。监管机构表示，控制这些工具的业务面临技术及运营风险，可能导致客户资产损失或被未经授权转移。",
+          "将托管委托第三方而不保护私钥的基金经理及其他机构，一般不属于特定托管牌照要求；允许客户保留资产独立控制的非托管钱包提供者，一般亦无须授权。共享密钥安排将按提供者转移资产的能力，以及客户独立保留或恢复访问的能力评估。拟议的虚拟资产托管制度不涵盖代币化证券，后者仍受现有证券法规监管。",
+          "现有加密资产托管人可能在立法生效后面对更即时的合规压力。在咨询过程中，部分业界参与者以潜在运营中断及满足监管要求所需时间为由，请求为期3至18个月的过渡安排。当局拒绝自动给予现有运营商临时授权，理由涉及投资者保护及对其监管状态的混淆。监管机构改为提出，对某些已接受监管评估的银行、银行子公司及与持牌加密交易平台有关联的实体加快审批。",
+          "当局亦鼓励现有托管人在新制度实施前开始与SFC或HKMA接触。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/hong-kong-wants-banks-to-secure-new-approval-before-holding-customers-crypto/",
+        "published_at": "2026-11-24T19:00:00+08:00",
+        "region": "香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "乌克兰通过法律自2027年7月起合法化并征税加密市场",
+        "source_title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
+        "event_date": "-",
+        "key_points": [
+          "乌克兰最高拉达（Verkhovna Rada）通过第10225-d号法案，271名议员赞成；新规自2027年7月1日生效，法律仍需总统Volodymyr Zelensky签署。",
+          "个人将就加密交易利润缴纳18%个人所得税和5%军事税；加密资产之间互换不征税，往年亏损可结转；生效前购买的加密资产在2027年和2028年兑换为传统货币时适用5%加军事税。",
+          "监管职责分属国家证券和股票市场委员会与乌克兰国家银行（NBU）；NBU负责稳定币，可允许或禁止其流通，并将授权和监督电子货币代币发行商及虚拟资产兑换传统货币服务商。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "乌克兰议会通过一项法律，使该国加密市场合法化并对虚拟资产（virtual assets）交易征税，新规将于2027年7月1日生效。乌克兰最高拉达（Verkhovna Rada）周三二读并整体通过第10225-d号法案，271名议员投赞成票，议会财政、税收和海关委员会第一副主席Yaroslav Zhelezniak在Telegram上表示。该法律仍需总统Volodymyr Zelensky签署。Zhelezniak表示，该法律将带来额外150亿格里夫纳（约3.3亿美元）的预算收入。",
+          "根据乌克兰国家通讯社Ukrinform的报道，依据该法律，个人将就加密交易利润缴纳18%个人所得税（personal income tax）和5%军事税（military levy）。一种加密资产与另一种加密资产之间的互换不征税，往年亏损可以结转。",
+          "对于在法律生效前购买的加密资产，持有人在2027年和2028年将其兑换为传统货币时，适用降低后的税率：5%加军事税。Zhelezniak写道，降低后的税率将适用于“整个交易量”，而非仅适用于利润。",
+          "监管职责将在国家证券和股票市场委员会（National Securities and Stock Market Commission）与乌克兰国家银行（National Bank of Ukraine，NBU）之间划分。NBU将负责稳定币（stablecoins），并可自行制定稳定币使用规则，包括允许或禁止其流通。",
+          "NBU还将授权并监督电子货币代币（e-money tokens）发行商，以及将虚拟资产兑换为传统货币的服务提供商。该央行在一份声明中作出上述表示，相关消息由Interfax-Ukraine报道。",
+          "乌克兰在2021年首次推动加密合法化；Zelensky于2022年3月签署一项关于虚拟资产的法律，时值俄罗斯全面入侵数周后。不久后，NBU禁止用格里夫纳购买加密。",
+          "新法案增加税收规则，并作为乌克兰入盟努力的一部分，使其监管更贴近欧盟（European Union，EU）的监管；该法案于2025年9月通过一读。",
+          "乌克兰还探索了其他将加密纳入国家轨道的途径。议员于2025年6月提交一项建立战略加密储备（strategic crypto reserve）的法案；2026年6月，该国首次将超过830万美元的被扣押USDT置于国家管理。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
+        "published_at": "2026-11-26T00:07:35+08:00",
+        "region": "乌克兰",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "Aave的600万美元代币化债券市场显露DeFi与传统金融的错配",
+        "source_title": "Aave’s $6 million tokenized bond market exposes a mismatch between DeFi and traditional finance",
+        "event_date": "2026-11-24",
+        "key_points": [
+          "截至11月24日，约600万美元HINC份额在Aave Horizon作为抵押品；Aavescan显示存款由11月23日的0.152 HINC升至约6，200 HINC。",
+          "合资格HINC持有人可质押份额借入USDC、GHO或RLUSD并保留基金敞口；清算中仅基金批准钱包可接收HINC。",
+          "标准HINC头寸最高初始贷款价值比为55%、清算阈值为67%；仅支持GHO的E-Mode为57%和69%，清算罚金8%，总存款上限10，000 HINC。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "截至11月24日，投资者已在Aave Horizon借贷市场存入约600万美元代币化高收益债券基金份额作为抵押品。Aavescan快照显示，存款从11月23日的0.152 HINC升至11月24日约6，200 HINC；该储备在11月24日18：14 UTC显示约600万美元存款。Horizon公开市场数据报告整个市场的稳定币贷款，但未说明其中是否有贷款由HINC支持。",
+          "HINC代表Neuberger Securitize High Income Tokenized Fund的份额，该基金由Securitize Capital担任顾问，Neuberger Berman Investment Advisers担任副顾问。其策略聚焦高收益公司债，也可投资贷款抵押债券（collateralized loan obligations，CLO）切片、银行贷款和其他固定收益。上市提案称，基金将代币限制在通过身份与合规检查的批准钱包。",
+          "Aave在11月24日的帖子中表示，合资格持有人可质押HINC借入USDC、GHO或RLUSD，同时保留其在基金中的投资。持有人可质押HINC而不赎回份额。在清算中，只有基金批准的钱包才能接收HINC。基金目标为下一工作日赎回支付。",
+          "Aave实时储备概览显示，标准HINC头寸的最高初始贷款价值比（loan-to-value，LTV）为55%，清算阈值为67%。这两个百分比都将债务与质押份额的价值进行比较。基金价值下跌可能使现有贷款更接近清算，即使借款人不额外借入稳定币。",
+          "在仅支持GHO的设置即E-Mode中，HINC的上限为57%，清算阈值为69%。标准设置与E-Mode设置均显示8%的清算罚金。同一储备概览列出总存款上限为10，000 HINC。",
+          "在Securitize的清算设计中，预先批准的清算人以借入的稳定币偿还债务，并在合资格钱包中接收基础HINC。Securitize的过户代理随后将清算人记录为新持有人。代币在抵押品易手时执行这些转让限制。基金批准的钱包才能从被清算头寸接收HINC。",
+          "清算人需预先投入稳定币，并等待基金支付。该流程描述的是经批准清算人使用普通基金赎回。基金目标为下一工作日赎回支付，并表示结算可能因投资流动性而耗时更长。Securitize表示，HINC份额没有二级市场。通过基金赎回的清算人需预先支付稳定币债务，并持有份额直到支付到达。",
+          "LlamaRisk表示，发行条款允许更长结算时间，并提到Securitize计划在没有即时赎回池的情况下启动。如果多笔头寸在赎回待处理时需清算，获批买家需要有足够稳定币为这些偿还提供资金。支付目标并非保证；公开证据未证明压力下的融资能力。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/aaves-6-million-tokenized-bond-market-exposes-a-mismatch-between-defi-and-traditional-finance/",
+        "published_at": "2026-11-25T17:30:56+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "香港金管局正式推出CMU数字资产平台",
+        "source_title": "Launch of CMU Digital Asset Platform",
+        "event_date": "2026-11-25",
+        "key_points": [
+          "香港金融管理局（HKMA）于11月25日宣布正式推出CMU数字资产平台（CMU DAP）；该平台由CMU OmniClear Limited（CMU OmniClear）代表金管局开发及营运，是债务工具中央结算系统（CMU）基于分布式分类帐技术（DLT）的平台。",
+          "CMU DAP支持涵盖债务证券一级发行、二级交易结算与交收、票息支付及到期赎回的无纸化流程，并支持传统债务证券代币化；平台采用原子化货银两讫（DvP）链上结算模式，与即时支付结算系统（RTGS）及央行数字货币（CBDC）设有直接接口，支持使用现金代币的多币种24小时结算。",
+          "CMU OmniClear已制定未来发展的策略路线图，将与市场参与者探索把CMU DAP的覆盖范围由债务证券扩展至基金、真实世界资产等资产类别，并将平台与其他DLT平台及包括代币化存款、受监管稳定币在内的更广泛支付工具整合。"
+        ],
+        "lead_cn": "香港金融管理局11月25日宣布正式推出CMU数字资产平台（CMU DAP）。该平台由CMU OmniClear Limited代表金管局开发及营运，属于债务工具中央结算系统（CMU）基于分布式分类帐技术（DLT）的平台；金管局称其为推动香港金融市场数字化进程的重要里程碑。",
+        "body_paragraphs": [
+          "香港金融管理局（Hong Kong Monetary Authority，HKMA）于11月25日宣布，正式推出CMU数字资产平台（CMU Digital Asset Platform，CMU DAP）。该平台由CMU OmniClear Limited（CMU OmniClear）代表金管局开发及营运，属于债务工具中央结算系统（Central Moneymarkets Unit，CMU）基于分布式分类帐技术（distributed ledger technology，DLT）的平台。金管局表示，这是推动香港金融市场数字化进程的重要里程碑。",
+          "金管局在新闻稿中指出，金融市场基础设施是资本市场的骨干。CMU DAP的推出，展示金管局提升现有金融市场基础设施的决心，以增强结算效率并降低营运成本。金管局称，该举措与《香港固定收益及货币市场发展路线图》所载的策略目标一致，该路线图主张以新一代基础设施推动市场创新。",
+          "在功能方面，CMU DAP不仅支持涵盖债务证券一级发行、二级交易结算与交收、票息支付及到期赎回的无纸化流程，亦支持传统债务证券的代币化，以连接数字金融与传统金融。",
+          "在结算模式方面，CMU DAP采用原子化货银两讫（Delivery versus Payment，DvP）的链上结算模式，与即时支付结算系统（Real Time Gross Settlement，RTGS）及央行数字货币（central bank digital currencies，CBDC）设有直接接口，并支持使用现金代币的多币种24小时结算，从而显著提升市场流动性、营运效率及灵活性。",
+          "在CMU DAP的基础上，CMU OmniClear已制定未来发展的策略路线图。新闻稿指出，CMU OmniClear将与市场参与者合作，探索把CMU DAP的覆盖范围由债务证券扩展至其他资产类别，例如基金及真实世界资产（real-world assets）。",
+          "此外，CMU OmniClear亦将探索把CMU DAP与其他DLT平台及更广泛的支付工具整合，包括代币化存款及受监管稳定币，以培育活跃的数字金融生态。",
+          "金管局总裁兼CMU OmniClear Holdings Limited董事会主席Eddie Yue表示：“通过CMU DAP，我们正在释放DLT的变革力量，推动金融创新的边界。CMU OmniClear正落实策略路线图，把CMU建设成为香港多资产数字金融生态的核心基础设施。这亦与金管局的数字支付举措产生协同效应，为数字资产提供高效及安全的端到端流程。”",
+          "Eddie Yue并表示：“展望未来，我们将继续与业界持份者合作推动金融创新，把CMU发展为亚洲领先的中央证券托管机构，并巩固香港作为全球固定收益及货币市场枢纽的角色。”新闻稿又指出，有关CMU DAP的更多详情，可参阅CMU OmniClear的新闻稿。"
+        ],
+        "source_name": "Hong Kong Monetary Authority",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+        "published_at": "2026-11-24T23:59:00+08:00",
+        "region": "香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "稳定币30日净赎回约120亿美元加密市场流动性收缩",
+        "source_title": "Stablecoin Redemptions Hit $12 Billion as Crypto Liquidity…",
+        "event_date": "2026-11-26",
+        "key_points": [
+          "截至2026年11月13日的30天内，加密货币市场录得约120亿美元稳定币净赎回；Kaiko追踪的11种稳定币中，Tether的USDT与Circle的USDC流通量各减少约4%。",
+          "DeFiLlama 11月25日数据显示，稳定币总市值约2803亿美元，30天下降约5.9%；11月13日后赎回放缓，Kaiko报告总供应再降0.4%，USDC流通量温和回升。",
+          "美国上市加密ETF在11月24日录得约2.948亿美元净流出，其中比特币基金2.314亿美元、以太坊产品6410万美元。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "截至2026年11月13日的30天内，加密货币市场录得约120亿美元稳定币净赎回。研究机构Kaiko追踪了包括Tether的USDT与Circle的USDC在内的11种稳定币；在此期间，这两种稳定币的流通量各减少约4%。这一赎回形态类似2022年加密熊市期间的情况，但最新收缩幅度明显较小。11月13日之后赎回节奏放缓，Kaiko报告总供应再下降0.4%，USDC流通量温和回升。不过DeFiLlama 11月25日数据显示，稳定币总市值约2803亿美元，30天下降约5.9%。",
+          "稳定币为加密货币交易提供以美元计价的流动性，使投资者与做市商能够持有可部署至比特币、以太坊及其他数字资产的余额，而无需通过传统银行系统转移资金。当投资者将稳定币赎回为法币时，流通供应量下降。与USDT和USDC之间的互换不同，这两种主要代币同时收缩更能说明流动性正在离开加密生态系统，而非仅在发行方之间转移。",
+          "Kaiko分析师Andrew Yang将主要稳定币供应同时下降解读为资本离开加密市场、而非在代币之间轮动的证据。最新数据强化了Glassnode在11月识别出的早前142亿美元稳定币供应收缩；来源称，该分析覆盖更广泛的市场测量，且观察窗口与Kaiko的11代币样本不同。Kaiko追踪的收缩发生在美元流动性缩小、交易活动走弱之际。",
+          "赎回还与通过加密投资产品的机构卖出同时发生。美国上市加密交易所交易基金（ETF）在11月24日录得约2.948亿美元净流出，其中比特币基金2.314亿美元、以太坊产品6410万美元。来源称，这些发展减少了两个潜在加密需求来源：通过受监管投资工具进行的机构配置，以及直接持有在交易市场中的美元支持流动性。来源指出，稳定币供应下降减少了潜在购买力来源之一，但并不能确立比特币价格必然下跌；代币发行、交易所流动性和ETF需求恢复，将比单纯价格上涨提供更强资本回归证据。",
+          "Kaiko市场数据显示，最近一个月以USDT计价交易对的日交易量平均约为其2025年水平的一半，表明涉及这一最大稳定币的活动大幅减少。比特币订单簿流动性呈现更复杂的形态：位于比特币市场价格1%范围内的买卖订单美元价值在该月下降约15%；但以比特币而非美元衡量，订单总规模增加9%。来源称，这一分化表明比特币价格下跌促成了以美元计价市场深度的减少。尽管订单总美元价值下降，做市商仍继续在接近现行价格的位置提供订单。",
+          "对大额交易的投资者而言，这一区别很重要。来源指出，美元流动性减少可能增加潜在价格影响，但以BTC计价深度上升意味着，这些数据并不能确立市场价附近可用比特币数量出现同等恶化。收缩在区块链网络之间也呈现地理集中：在Kaiko分析中，以太坊占30天稳定币供应下降的近90%，而Tron上的稳定币流通量仅下降1.4%。来源称，以太坊对中心化交易所和去中心化金融（DeFi）的重要性，使其流动性状况与交易市场尤其相关；Tron收缩较小，表明这一广泛用于支付和转账的网络稳定币需求更具韧性。",
+          "稳定币交易活动在流通供应和交易所交易量下降之际仍相对有韧性。根据Kaiko，截至11月25日的第四季度中，USDT与USDC链上转移合计日均约1570亿美元，而2025年日均约1300亿美元，增长约20.8%，尽管当前活动仍低于2025年第四季度录得的节奏。来源称，交易量与流通供应之间的差异反映现有稳定币能够在钱包、交易所和支付应用之间反复移动；当周转率保持高位时，较小数量的代币可以支持可观的结算活动。",
+          "因此，日均1570亿美元的转移数字不应被解读为等量的新资本进入加密市场。链上转移包括现有余额的移动，不一定代表对风险资产的购买。来源还指出，稳定币结算活动与投机性交易流动性衡量的是市场需求的不同方面。持续支付和转移活动可能支持网络使用及与交易相关的收入，即使代币发行减少削弱了可用于加密货币投资的流动性。",
+          "CryptoQuant的研究为稳定币流动性压力提供了更多证据。其数据显示，截至11月22日的60天内，USDT市值下降约88.3亿美元，接近研究主管Julio Moreno随后引用的90亿美元收缩。来源称，这是自2022年以来USDT供应最大的可比收缩；2022年加密市场在资产价格下跌、货币条件收紧和重大行业失败之后经历了持续赎回。不过，当前下行尚未匹配2022至2023年那一轮的长度或幅度。",
+          "Kaiko数据表明，自11月中旬以来赎回已放缓，USDC供应开始温和恢复。来源称，2026年早些时候也出现过可比恢复；据FinanceFeeds在8月的报道，在连续三个月收缩后，USDT与USDC合计供应增加约17亿美元。这一早前反转表明，稳定币供应可以稳定下来，而不会立即回到与更强加密市场相关的扩张速度。对于比特币投资者，来源列出的重要指标是USDT与USDC流通量持续增长、美元计价交易深度恢复、现货交易量改善及ETF赎回反转；在这些指标共同走强前，稳定币赎回放缓提供的是美元流动性卖压减轻的证据，而不是资本流入已恢复的确认。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/stablecoin-redemptions-hit-12-billion-as-crypto-liquidity-shrinks/",
+        "published_at": "2026-11-26T00:05:52+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "Coinbase计划2027年上半年推出自有美国预测市场合约",
+        "source_title": "Coinbase Plans to Launch Its Own US Prediction Market Contracts in First Half of 2027",
+        "event_date": "2026-11-20",
+        "key_points": [
+          "据Bloomberg于2026年11月19日发布的报道，一位知情人士称，Coinbase Global计划在2027年上半年在美国推出自有预测市场合约，向零售和机构投资者提供事件合约。",
+          "Coinbase发言人不确认报道中的推出时间表，并提及公司此前宣布的开发自有交易和清算基础设施的计划；公司目前通过与Kalshi的合作提供预测市场。",
+          "Coinbase第三季度财务披露显示，其预测市场业务年化收入超过2亿美元，自2026年早些时候推出以来预测市场活动以82%的复合季度速率增长，每日活跃预测市场交易者在第二季度至第三季度增加约60%。"
+        ],
+        "lead_cn": "据Bloomberg于2026年11月19日报道，一位知情人士称Coinbase Global准备在2027年上半年在美国推出自有预测市场合约，向零售和机构投资者提供事件合约。",
+        "body_paragraphs": [
+          "Coinbase Global据报准备在2027年上半年在美国推出自己的预测市场（prediction market）合约，扩大其在增长迅速的事件衍生品（event derivatives）行业中的存在。据Bloomberg于2026年11月19日发布的报道，一位知情人士称，这家加密货币交易所打算向零售和机构投资者（retail and institutional investors）提供自有事件合约（proprietary event contracts）。该举措将使Coinbase能够决定哪些市场出现在其平台上，并保留更大份额的交易收入，而不是主要依赖第三方供应商。",
+          "Coinbase目前通过与Kalshi的合作提供预测市场，Kalshi提供可通过该加密货币交易所访问的事件合约。然而，Coinbase发言人拒绝确认报道中的推出时间表，转而提及公司此前宣布的开发自有交易和清算基础设施的计划。报道称，Coinbase计划向零售和机构投资者提供自有事件合约，但发言人的表态未确认报道中的时间表。",
+          "Coinbase通过Kalshi合作进入预测市场业务，最初为客户提供受联邦监管的事件合约（federally regulated event contracts）。这些合约允许参与者交易与真实世界事件结果挂钩的头寸，包括经济指标、加密货币价格和体育竞赛。尽管Kalshi支持了Coinbase的初步扩张，该交易所日益强调在内部运营更多预测市场基础设施的财务收益。",
+          "在Coinbase于10月29日举行的第三季度财报电话会议上，首席财务官Alesia Haas确认了推出自有事件合约的计划。Haas表示，Coinbase已获得美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）对其自有衍生品清算组织（derivatives clearing organization）的批准，使其能够将角色扩展到分销其他交易所上市产品之外。",
+          "Coinbase Clearing LLC于9月28日获得CFTC注册，获准清算指定的全额抵押期货（fully collateralized futures）、期货期权（options on futures）和互换（swaps）。公司还在2025年12月宣布协议收购预测市场初创公司The Clearing Company，以加强其技术和行业专长。Coinbase尚未披露打算首先推出哪些自有合约，也未说明其现有的Kalshi合作关系是否将改变。",
+          "预测市场已成为Coinbase在加密货币交易费用之外实现多元化战略的日益重要部分。根据公司第三季度财务披露，其预测市场业务年化收入（annualized revenue）超过2亿美元。Coinbase报告称，自2026年早些时候推出以来，预测市场活动以82%的复合季度速率（compound quarterly rate）增长。第二季度至第三季度，每日活跃预测市场交易者增加约60%。",
+          "超过一半的交易活动涉及非体育合约（non-sports contracts），其中与加密货币相关的市场占客户参与度的显著部分。该公司的扩张正值Kalshi、Polymarket、Robinhood和其他金融科技平台竞争加剧之际。监管不确定性仍是一个重要考量。美国多个州对某些事件合约是否构成受州监管的赌博产品（gambling products）、而非完全受联邦监管的衍生品（federally regulated derivatives）提出质疑。Coinbase和其他平台坚持认为，符合条件的事件合约属于CFTC的管辖范围。",
+          "然而，拟议的2027年上半年推出仍是一个报道中的目标，最终时间表、产品选择和商业安排尚未确认。报道还称，该举措将使Coinbase能够决定哪些市场出现在其平台上，并保留更大份额的交易收入。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/coinbase-plans-to-launch-its-own-us-prediction-market-contracts-in-first-half-of-2027/",
+        "published_at": "2026-11-20T07:34:00+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "数字资产一周观点稳定币、基础设施与代币化",
+        "source_title": "Digital Assets Thoughts of the Week: Stablecoins, Infrastructure and Tokenization",
+        "event_date": "-",
+        "key_points": [
+          "Zodia Custody首席执行官Richard Clark表示，两三年前资产管理领域已有首批行动者，但许多公司仍处于观望模式；现在许多公司面临股东、利益相关者和董事会成员要求其在数字资产领域做事的压力，托管已从买入并持有的客户扩展到希望融资、借贷并基于托管资产进行交易的客户。",
+          "Global Settlement Network联合创始人兼首席执行官Ryan Kirkley表示，下一阶段机构采用将较少由投机估值驱动，更多由资本如何流动的可衡量改善驱动；稳定币、代币化资产和实时结算基础设施有机会通过减少摩擦、改善流动性管理和使金融交易更高效来展示价值。",
+          "Flowdesk首席市场官David Bachelier表示，他认为IPO并非代币化股票增长的驱动因素，代币化股票首先从市场准入开始；他还称，回购交易和融资将更受市场关注，IPO只扮演小角色。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Zodia Custody首席执行官Richard Clark表示，几乎每一家传统金融公司都在围绕数字资产（digital assets）展开对话。他回顾称，两三年前资产管理领域已有首批行动者，但许多公司仍处于观望模式；现在许多公司面临股东、利益相关者和董事会成员要求其在数字资产领域做事的压力，问题在于这对它们实际意味着什么、它们应该做什么。他还表示，托管（custody）已从买入并持有的客户，扩展到希望融资、借贷并基于托管资产进行交易的客户，这是过去三四年看到的演变。",
+          "Richard Clark表示，传统金融的许多流动性来自银行及其资产负债表；由于银行持有加密资产（cryptoassets）需要分配资本费用，尚未看到它们以任何显著规模进入这一领域，他认为这是一个巨大的解锁。他还表示，行业中有很多人抱有所有东西都转移到链上（on-chain）的“北极星”愿景，但不能直接到达那里，必须拥有某些构建模块；在找到大型公司的真实效用之前，考虑到遗留基础设施及其在金融机构中的深度嵌入，很难看到一切如何转移到链上。他还提到，五六年前没有人能预测稳定币（stablecoin）繁荣，未来肯定会出现其他事物。",
+          "Flowdesk联合创始人兼首席执行官Guilhem Chaumont表示，三年前加密货币约占全球资本配置的2%，自从AI占据风险预算以来，这一比例已下降一个数量级；投资者配置于可获得的最佳风险回报，而AI在过去两年一直占据该位置。他另表示，银行和对冲基金不会被颠覆，具有监管地位、资产负债表和数十年业绩记录的机构难以被取代；区块链（blockchain）改变的是运营模式，这些机构现在面对跨链上和链下场所的数百个交易对手，且市场永不关闭，对银行而言这是纯粹的复杂性，机构流动性提供者是吸收这种复杂性的合规管道。",
+          "Global Settlement Network联合创始人兼首席执行官Ryan Kirkley表示，下一阶段机构采用将较少由投机估值驱动，更多由资本流动的可衡量改善驱动；稳定币、代币化资产（tokenized assets）和实时结算基础设施（real-time settlement infrastructure）有机会通过减少摩擦、改善流动性管理和提高交易效率展示价值。他还称，有关加拿大养老基金La Caisse考虑向亚洲数据中心业务投资数十亿美元的报道，凸显数字基础设施（digital infrastructure）作为机构资产类别的重要性；长期投资者愿意向支持下一代经济活动的基础设施承诺大量资本。尽管存在对AI支出过度的担忧，投机性技术投资与能在数十年内产生可持续回报的基础设施之间仍有区别。",
+          "Brickken联合创始人兼首席营收官Ludovico Rossi表示，他预计2027年机构投资者会开始追问某些资产为何不能在链上获得；一旦能以更快结算和更低管理成本获得熟悉的金融产品，商业理由就难以忽视。他还表示，代币化（tokenization）一项资产只解决交易的一半；如果资金仍须通过遗留结算系统移动，很多效率会消失，2027年代币化金融的增长将在很大程度上取决于受监管数字货币（regulated digital money）能多快与这些资产一起移动。他预计代币化将在2027年成为金融机构的竞争问题：如果一家资产管理公司能更快推出基金、更高效地引入投资者并降低服务成本，竞争对手将不得不回应。",
+          "Global Settlement Network的Ryan Kirkley还表示，近期影响银行、交通和企业服务的技术中断潮提醒人们，数字化转型的效果取决于支撑它的基础设施。他认为金融业需超越仅把韧性当作网络安全问题；系统可在没有攻击时失败，后果会迅速在机构和市场间扩散。他称，区块链基础设施有机会改善透明度、结算效率和机构间交易协调；但去中心化（decentralization）不会自动消除操作风险（operational risk），网络仍需可靠连接、适当保障、冗余和明确问责。对银行和支付提供商，真正问题是基础设施能否在中断期间继续运行，包括理解第三方依赖、确保交易可对账以及维持流动性获取。",
+          "Ryan Kirkley表示，令他感兴趣的是这如何改变围绕金融基础设施的讨论；面临更大融资压力的机构需要更有效地管理流动性，当融资条件收紧时，被冗长结算过程占用的资本变得日益昂贵。他表示，这正是更快结算和受监管稳定币基础设施具有商业相关性的地方；目标不只是更快移动资金，而是减少机构需要为尚未结算交易持有的资本量。他还表示，随着机构对数字资产的采用增长，他预计操作韧性将成为基础设施投资决策中越来越重要的因素；金融机构不会仅仅因为更快就采用新的结算技术，它们需要确信该技术安全、可互操作并能够大规模支持关键金融活动。",
+          "Flowdesk首席市场官David Bachelier表示，链上上市前（pre-IPO）访问是一个好的市场准入产品；链上衍生品和预言机（oracles）能够向用户提供这种访问，而以前它很大程度上不可获得。他称，这类似回购交易（repo trading），如果你不是大玩家，很难在首次公开募股（Initial Public Offering，IPO）中获得有意义的配售；但现在可以以非常低的进入门槛跨不同场所获得敞口。他认为，IPO并非代币化股票增长驱动；代币化股票首先从市场准入开始，如果住在尼日利亚想买特斯拉股票，过程很复杂，而现在可以在交易所更容易买入。他还称，周末交易也不是大兴趣驱动因素；市场更感兴趣的是回购交易和融资，IPO只扮演小角色。",
+          "Brickken联合创始人兼首席执行官Edwin Mata表示，代币化行业花了多年证明资产可以存在于链上；到2027年，机构将要求证明这些资产能比它们已使用的系统更高效地被管理、转移和结算。他还称，私募市场存在代币化实际可以解决的基础设施问题，2027年最强机会将来自降低管理所有权和转移资本的成本。Global Settlement Network的Ryan Kirkley表示，非洲在金融基础设施方面呈现类似长期机会：该大陆数字经济增长、金融科技采用扩大，对更高效跨境支付有显著需求，但金融系统仍因货币、司法管辖区和银行网络而碎片化。他预计，随着投资者把目光投向成熟科技市场之外，机构对非洲数字经济的兴趣将增加；最强机会将是解决可衡量金融低效的方案，而不是简单复制其他地方已有基础设施。"
+        ],
+        "source_name": "Crowdfund Insider",
+        "url": "https://www.crowdfundinsider.com/2026/11/324199-digital-assets-thoughts-of-the-week-stablecoins-infrastructure-and-tokenization/",
+        "published_at": "2026-11-22T21:09:00+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "TomLee称以太坊与比特币同样稀缺Bitmine继续增持",
+        "source_title": "Tom Lee Says Ethereum Is as Scarce as Bitcoin—And Bitmine Just Bought More",
+        "event_date": "2026-11-22",
+        "key_points": [
+          "Bitmine Immersion Technologies增持7，819枚ETH，价值约1，380万美元，持仓升至6，085，564枚ETH。",
+          "公司称持仓占以太坊1.222亿枚供应量的4.98%，距“5%的炼金术（Alchemy of 5%）”目标完成99%。",
+          "Tom Lee称自2025年中以来ETH供应年化增长0.90%，大致与比特币的0.82%一致，因此两者按供应增长衡量都是“硬通货”。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Bitmine Immersion Technologies延续每周买入以太坊（Ethereum，ETH）的节奏，本周增持7，819枚ETH，价值约1，380万美元。公司董事长Tom Lee为这一受挫代币提出新论点：ETH供应增长速度不高于比特币（Bitcoin，BTC），因此它与比特币一样属于“硬通货（hard money）”。Bitmine为纽约证券交易所上市企业。",
+          "公司周一表示，截至11月22日，其持仓达到6，085，564枚ETH，按每枚1，713美元的参考价计算，价值约104亿美元。这相当于以太坊1.222亿枚代币供应量的4.98%，使其完成持有网络5%目标的99%；该目标名为“5%的炼金术（Alchemy of 5%）”，Bitmine已追逐17个月。自2025年6月30日启动财库策略以来，公司每周都买入以太坊。",
+          "Tom Lee本周的论述围绕稀缺性展开。他表示，自Bitmine在2025年中转向以太坊以来，ETH供应年化增长仅0.90%，大致与比特币的0.82%一致，这意味着“按供应增长衡量，两者都是‘硬通货’”。他将ETH与更具通胀性的竞争对手对比，列出年化供应增长率：Solana为7.6%，XRP为5.4%，Cardano为2.9%。这一框架建立在以太坊联合创始人Vitalik Buterin近期声明之上，即ETH是一种价值储存（store of value）；Lee多次引用这一说法。",
+          "公司披露，若计入现金、其他代币和“登月式（moonshot）”投资，Bitmine总持仓为111亿美元，其中包括216枚比特币、3.84亿美元现金及有价证券、对Beast Industries的1.8亿美元持股，以及对Eightco Holdings的5，400万美元头寸。",
+          "Bitmine仍是全球最大的以太坊财库，也是整体第二大加密财库，仅次于Michael Saylor的Strategy；新闻稿称Strategy持有849，327枚BTC。Strategy在下跌期间也持续买入，近期增持3，000万美元比特币，同时将10亿美元从美元储备转移至现金池。Bitmine持有5，227，037枚ETH，约占其持仓的86%，通过其MAVAN平台质押，预计年化质押收入约2.45亿美元。",
+          "这笔买入发生在加密市场经历艰难的11月后收复部分失地之际。周一，比特币报约62，700美元，当日上涨约3.2%；以太坊接近1，769美元，上涨3.5%，风险偏好趋稳。反弹恰逢Nvidia出现戏剧性反转，该公司在董事会排除Jensen Huang回归数日后恢复其CEO职务，提振了加密日益追踪的AI相关资产情绪。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/383800/tom-lee-ethereum-scarce-bitcoin-bitmine-buys-more",
+        "published_at": "2026-11-24T00:46:03+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      }
+    ],
+    "notes": [
+      "统计窗口：2026-11-19 01:26 至 2026-11-26 01:26（北京时间）。",
+      "政策风向覆盖美国、香港、乌克兰，满足至少一篇美国且地区分散。",
+      "已去重：乌克兰选A004而非A020；香港托管立法选A085而非A110/A112；稳定币赎回选A005而非A034；预测市场选A115而非A114；SBI Solana相关未选入市场动态以避免与行业前沿主题拥堵。",
+      "所选原文article_char_count均不低于3600，事实密度足以编译完整中文正文。"
+    ]
+  },
+  "factcheck": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "item 1 contains relative time wording; replace with exact date",
+      "item 6 contains relative time wording; replace with exact date",
+      "item 8 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 9 contains relative time wording; replace with exact date"
+    ]
+  },
+  "outputs": {
+    "docx": "reports/2026/加密货币观察_20261126.docx",
+    "manifest": "reports/2026/_manifests/加密货币观察_20261126.json"
+  }
+}
