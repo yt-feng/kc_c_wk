@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-11-25T13:26:21+08:00",
+  "period": "2026-11-18 13:26 至 2026-11-25 13:26（北京时间，最近7天）",
+  "raw_count": 115,
+  "collection_warnings": [
+    "collection stages: discovered=1199, deduplicated=1023, body_attempted=204, verified=115; sources={'publisher:CoinDesk': 18, 'publisher:Cointelegraph': 21, 'publisher:Decrypt': 23, 'publisher:CryptoSlate': 10, 'publisher:The Defiant': 32, 'publisher:Ledger Insights': 1, 'publisher:FinanceFeeds': 17, 'Bing News': 123, 'GDELT': 0, 'Google News': 954}",
+    "no candidates for query: Bank of England FCA tokenisation stablecoin consultation digital securities",
+    "no candidates for query: cross chain oracle RWA infrastructure wallet staking rollup interoperability crypto",
+    "no candidates for query: crypto acquisition funding IPO futures CME stablecoin revenue tokenized securities",
+    "no candidates for query: investor analyst CIO says DeFi stablecoin bitcoin crypto market structure",
+    "no candidates for query: site:blockworks.co (crypto OR bitcoin OR ethereum OR stablecoin OR tokenization OR digital assets)"
+  ],
+  "report": {
+    "items": [
+      {
+        "section": "政策风向",
+        "title_cn": "CFTC为美国交易所的比特币储备打开大门附20%折价条件",
+        "source_title": "The CFTC opens the door to Bitcoin reserves at US exchanges with a 20% catch",
+        "event_date": "2026-11-23",
+        "key_points": [
+          "美国商品期货交易委员会（CFTC）工作人员于11月23日表示，美国期货交易所与衍生品清算组织可以把比特币、以太坊以及符合条件的支付类稳定币在应用估值折扣之后计入滚动一年的运营成本。",
+          "该指引设定：比特币与以太坊的估值折扣最低为20%，符合条件的支付类稳定币为2%；指引涉及的加密资产不计入六个月流动性测试。",
+          "示例显示，比特币下跌25%会使示例交易所可计入的资源从1200万美元降至1050万美元，比年度成本估计低150万美元，而600万美元合格流动资产仍覆盖六个月下限。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "美国商品期货交易委员会（Commodity Futures Trading Commission，CFTC）工作人员于11月23日表示，美国期货交易所与衍生品清算组织可以把比特币、以太坊以及符合条件的支付类稳定币在应用估值折扣之后计入滚动一年的运营成本。公告同时给出一个假设性的抛售情形，显示一家机构可能损失其中一部分缓冲，而流动资产仍然覆盖六个月的支出。",
+          "该机构在公告中将这份函件描述为工作人员指引。现有规则仍然有效，函件并未提供工作人员不会建议执法的任何保证。根据指定合约市场（designated contract markets，DCM）与衍生品清算组织（derivatives clearing organizations，DCO）的规则，交易所与清算所需按滚动基础持有至少覆盖一年预计运营成本的资源。",
+          "在这笔年度资金之内，另有一项流动性测试，要求拥有足够的无负担现金或高流动性证券，以覆盖至少六个月的支出。规则允许在特定条件下以承诺信贷额度或类似安排弥补流动性缺口。指引所涉及的加密资产不计入这项六个月测试。",
+          "对于年度计算，工作人员表示，他们对指引中的做法不会提出异议。该做法包括比特币与以太坊最低20%的估值折扣，以及符合条件的支付类稳定币2%的折扣。这些折扣（haircut）适用于当前市场价值，因此一家机构可以计入的金额会随价格变动。按上述基准，价值100万美元的比特币或以太坊可计为80万美元，100万美元符合条件的支付类稳定币可计为98万美元。",
+          "以一个假设的交易所为例：年度成本为1200万美元并在全年平均分布，无负担现金或其他合格流动资产为600万美元，另持有价值750万美元的比特币。在固定20%的折扣下，比特币计为600万美元；流动资产与折价后的比特币头寸合计计为1200万美元，正好等于年度成本估计，余量为零。",
+          "如果比特币价格下跌25%，该头寸在折扣前降至562.5万美元，折扣后为450万美元。按较低价格计价之后，该机构可计入的资源为1050万美元，比年度成本估计低150万美元。600万美元合格流动资产仍覆盖六个月下限。示例中预计成本与折扣保持不变，交易所未募集新资金，起始时对预计年度成本没有任何余量。工作人员还提示了一种风险：运营亏损可能与加密价格下跌同时发生；在这种情况下，一家机构的储备可能恰好在其需要更多资源来吸收亏损时贬值。",
+          "支付类稳定币的折扣较小，并附带关于哪些代币符合资格的条件。在《GENIUS Act》生效之前，工作人员将稳定币待遇限于州监管的货币传输机构或信托公司、或国家信托银行发行的美元计价代币。发行方必须以储备支持这些代币，储备限于现金、美国国债或隔夜国债回购协议，无论直接还是间接持有。月度证明必须覆盖储备所持内容，以及其公允价值是否与流通中的数量相符。一旦该法律生效，指引将适用其定义，并要求为获准发行方，或符合该法律适用条件的外国发行方。",
+          "客户保证金是针对交易头寸缴纳的，清算所则另行留出资源以覆盖清算会员违约；清算所规则禁止将同一资源同时计入违约覆盖与运营成本。委员会于11月13日注册了Backpack Clearing（原名TLD Clearing Inc.），其注册命令允许其清算保证金期货，以及全额抵押期货、期货期权和掉期；这些记录未披露Backpack Clearing为运营成本持有什么，或是否使用该工作人员指引。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/the-cftc-opens-the-door-to-bitcoin-reserves-at-us-exchanges-with-a-20-catch/",
+        "published_at": "2026-11-25T10:50:52+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "香港拟要求银行在持有客户加密资产前取得新批准",
+        "source_title": "Hong Kong wants banks to secure new approval before holding customers’ crypto",
+        "event_date": "2026-11-20",
+        "key_points": [
+          "香港政府11月20日发布《虚拟资产服务立法（修订）条例草案2026》，拟要求受HKMA监管的银行在提供涵盖的虚拟资产服务前，额外向SFC注册；独立托管人一般须取得SFC牌照。",
+          "法案定于12月2日在立法会首读，并将修订《打击洗钱及恐怖分子资金筹集条例》；申请人须接受适当人选评估。",
+          "Ripple与Quinlan & Associates在2月发布的报告发现，65家受访香港金融机构中，77%已采用或计划采用数字资产，但调查时仅25%已采用。"
+        ],
+        "lead_cn": "香港政府发布《虚拟资产服务立法（修订）条例草案2026》，拟扩大虚拟资产监管框架，并规定银行与独立托管人的授权路径。法案定于12月2日在立法会首读。",
+        "body_paragraphs": [
+          "香港政府于11月20日发布《虚拟资产服务立法（修订）条例草案2026》，扩大其监管框架，以覆盖保管、交易、就虚拟资产提供意见或管理虚拟资产的业务。根据该立法，已受香港金融管理局（Hong Kong Monetary Authority，HKMA）监管的银行和储值支付工具营运商，在提供涵盖的虚拟资产服务时，须额外向证券及期货事务监察委员会（Securities and Futures Commission，SFC）注册；独立服务提供者一般须取得SFC牌照。",
+          "法案提出两条加密托管审批路径：独立托管人一般须取得SFC牌照；受HKMA监管的银行及储值支付工具持牌人则须就涵盖的虚拟资产服务（包括托管）向SFC注册。两种授权形式均由SFC发出。相关图表覆盖拟议授权路径；例外情况与实施时间取决于该立法。",
+          "HKMA预期，计划提供数字资产托管的机构应提前与该局讨论，并证明其符合相关标准；现有提供者应按需要审查和更新控制措施。相关标准涉及分隔客户资产和保护私钥。HKMA于2026年5月更新指引，要求提供数字资产托管的金融机构维持适当的安全、治理和运营控制。",
+          "该法案定于12月2日在立法会首读，并将修订香港《打击洗钱及恐怖分子资金筹集条例》。申请人将面对适当人选评估及其他监管要求，这些要求旨在加强投资者保护。法案拟扩大监管框架，以覆盖保管、交易、就虚拟资产提供意见或管理虚拟资产的业务。",
+          "监管扩张之际，机构对数字资产的兴趣上升，但安全担忧和监管不确定性放缓了采用。Ripple与Quinlan & Associates在2月发布的报告发现，受访的65家香港金融机构中，77%已采用或计划采用数字资产，但调查时仅25%已采用。65%的受访者偏好外包托管，买方机构中这一比例升至80%。银行附属托管人获得最强机构兴趣，64%受访者表示愿意使用，但仅40%对其准备程度评价很高。",
+          "香港拟议的托管框架针对控制客户数字资产所涉及的安全风险。SFC与财经事务及库务局在2025年12月的咨询结论中，把保护私钥及类似可实现资产转移的工具列为需要授权的核心活动。监管机构表示，控制这些工具的业务面临技术和运营风险，可能导致客户资产损失或未经授权转移。",
+          "把托管委托给第三方而不保护私钥的基金经理及其他机构，一般不属于特定托管许可要求；允许客户保留资产独立控制的非托管钱包提供者，一般也不需要授权。共享密钥安排将根据提供者转移资产的能力，以及客户独立保留或恢复访问的能力进行评估。拟议的虚拟资产托管制度将排除代币化证券，后者仍受现有证券法规规管。",
+          "立法生效后，现有加密托管人可能面临更即时的合规压力。在咨询过程中，一些行业参与者请求为期3至18个月的过渡安排，理由是可能出现运营中断，以及满足监管要求需要时间。然而，当局拒绝自动给予现有营运者临时授权，理由是关注投资者保护，以及其监管身份可能引起混淆。监管机构改为提议，对某些银行、银行子公司，以及与已持牌加密交易平台相关且已经过监督评估的实体，提供加快审批。当局还鼓励现有托管人在新制度实施前开始与SFC或HKMA接触。",
+          "法案定于12月2日提交立法会，但政府尚未公布生效日期。原文称，这一决定将决定现有托管人取得授权并避免业务中断的时间。法案拟议的授权路径包括独立托管人牌照，以及受HKMA监管银行和储值支付工具持牌人的SFC注册。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/hong-kong-wants-banks-to-secure-new-approval-before-holding-customers-crypto/",
+        "published_at": "2026-11-25T03:00:30+08:00",
+        "region": "香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "韩国拟放开国内ICO与韩元稳定币并对交易所设20%持股上限",
+        "source_title": "South Korea Proposes Crypto ICOs, Stablecoins and 20%…",
+        "event_date": "2026-11-24",
+        "key_points": [
+          "2026年11月24日，韩国金融委员会（Financial Services Commission，FSC）公布《数字资产产业创新与用户保护法》（Act on the Innovation of the Digital Asset Industry and Protection of Users）草案，拟使国内首次代币发行（initial coin offerings，ICOs）合法化、授权韩元支持稳定币（Korean won-backed stablecoins），并对加密货币交易所设置20%股东持股上限。",
+          "草案对交易、经纪和托管业务分别设定许可要求，并强化投资者保护与网络安全义务；该草案尚未颁布，须经国会审议后方可生效。",
+          "稳定币初始实施阶段仅限银行集体持有多数股权的财团（consortiums）发行，技术及金融科技公司可作为最大个人股东参与；发行人需至少50亿韩元资本，储备资产至少覆盖未偿代币的100%。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "韩国金融委员会（Financial Services Commission，FSC）于2026年11月24日公布一项全面的数字资产法案，拟使国内首次代币发行（initial coin offerings，ICOs）合法化、授权韩元支持稳定币（Korean won-backed stablecoins），并对加密货币交易所设置20%股东持股上限。拟议的《数字资产产业创新与用户保护法》（Act on the Innovation of the Digital Asset Industry and Protection of Users）将对交易、经纪和托管业务分别引入许可要求，同时强化投资者保护与网络安全义务。该立法将把韩国监管框架扩展至2024年7月生效的《虚拟资产用户保护法》（Virtual Asset User Protection Act）之外。草案尚未颁布，其条款须经国会审议后方可生效。",
+          "FSC拟允许被法律归类为数字支付代币（digital payment tokens）的稳定币（stablecoins）由符合资本、治理和储备要求的持牌实体发行。在初始实施阶段，发行将仅限于银行集体持有多数股权的财团（consortiums）；技术和金融科技公司仍可作为最大个人股东参与。该结构遵循FSC早前关于银行主导稳定币发行的提案，该提案寻求在容纳技术公司的同时不将银行移出监管结构。",
+          "发行人将需要至少50亿韩元资本，以及至少相当于未偿代币100%的储备资产。储备将存放或信托于银行或其他获批机构，持有人将有权按面值无延迟赎回代币。向代币持有人支付利息将被禁止。外国稳定币发行人也可通过注册的韩国分支获得国内发行和赎回许可，但须遵守监管条件。未偿发行规模至少1万亿韩元的稳定币，若被FSC指定为系统重要性，可能面临额外监管要求。",
+          "该法案将逆转韩国于2017年9月引入的长期国内ICO限制，允许在正式披露制度下进行代币发行和公开销售。发行人需在向投资者募集前向FSC提交数字资产白皮书。所需披露将覆盖代币供应、募集资金用途、项目运营和投资风险。FSC可要求更正不完整或误导性申报。代币发行仅在相关申报和披露要求（包括规定审查期）满足后方可进行。",
+          "交易所将另行提交上市报告，识别发行人、代币特征和相关风险。影响上市资产的重大变化将需要额外披露。",
+          "对现有交易所而言，最具影响的条款是拟对个人股东设置20%持股上限，经FSC批准可升至34%。现有交易所一般在被指定后获得三年时间合规，较小平台可能获得最多额外三年的延长。超过允许门槛的持股所附投票权将受到限制。交易所还需要获得数字资产交易、经纪和托管的单独授权，并需FSC指定为平台运营商。",
+          "该立法拟对一般处理数字资产的企业设定20亿韩元最低资本要求，对仅限稳定币活动的企业设定10亿韩元最低资本要求。资产管理业务将面临注册制度，要求至少5亿韩元。",
+          "FSC拟让数字资产企业对黑客攻击或系统故障造成的客户损失承担责任，即使未确立过失。运营商将面临持续的客户资产监控、独立审计、隔离要求和更强信息技术控制。导致事件的安全违规可能面临最高营收10%的罚款。该法案还将扩展对内幕交易和市场操纵的限制，强化披露责任，并引入在存在不当行为实质证据时冻结账户或限制交易的权力。这些保障建立在早前将金融监管扩展至数字资产的努力之上。FSC在与行业代表于11月23日磋商后提出该法案。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/south-korea-proposes-crypto-icos-stablecoins-and-20-exchange-ownership-cap/",
+        "published_at": "2026-11-24T23:52:24+08:00",
+        "region": "韩国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "比特币开发者提出交易验证修复方案面向闪电网络钱包",
+        "source_title": "Bitcoin developers propose fix for transaction verification gap affecting Lightning wallets",
+        "event_date": "2026-11-22",
+        "key_points": [
+          "开发者 Jean Pablo 于 11 月 22 日提交一份比特币改进提案（Bitcoin Improvement Proposal）草案，针对钱包在验证从外部服务器收到的交易信息时存在的一项限制。",
+          "草案提出围绕见证交易 ID（witness transaction ID，wtxid）构建标准化的见证交易包含证明（witness transaction inclusion proofs），使轻量钱包和闪电网络（Lightning Network）钱包能够验证收到的完整交易与矿工纳入区块的版本一致。",
+          "提案包含两种二进制格式、一种 JSON 表示、一个 Python 参考实现和 93 个测试用例；Bitcoin Core、Electrum 与 Bitcoin Knots 的开发者使用不同的见证证明实现。"
+        ],
+        "lead_cn": "比特币开发者提出一项新的验证标准草案，目标是让轻量钱包和闪电网络钱包能够独立验证记录在区块链上的交易签名。",
+        "body_paragraphs": [
+          "比特币开发者提出一套新的验证系统，旨在让轻量钱包能够独立验证记录在区块链上的交易签名。开发者 Jean Pablo 于 11 月 22 日提交了一份比特币改进提案（Bitcoin Improvement Proposal）草案，针对钱包在验证从外部服务器收到的交易信息时存在的一项限制。该提案可能特别有利于 Electrum 等钱包；Electrum 支持比特币的闪电网络（Lightning Network），并依赖外部服务器获取部分区块链信息。",
+          "目前，轻量钱包可以借助与交易 ID（transaction ID，txid）绑定的密码学证明，验证某笔交易已被纳入比特币区块。但该标识不包含见证数据（witness data），而见证数据包含签名以及用于在隔离见证（Segregated Witness，SegWit）系统下授权花费的其他信息。因此，钱包可能在成功验证交易包含性的同时，所持有的见证数据与矿工实际纳入区块的见证数据并不一致。",
+          "Pablo 的提案通过引入标准化的见证交易包含证明（witness transaction inclusion proofs）来解决这一差异，该证明围绕第二个标识，即见证交易 ID（witness transaction ID，wtxid）构建。与常规交易 ID 不同，wtxid 纳入见证数据，使钱包能够验证其收到的完整交易与已挖出区块中包含的版本一致。拟议系统将该标识连接到比特币现有的见证承诺（witness commitment），该承诺记录在区块的 coinbase 交易中；第二个密码学证明则将 coinbase 交易连接到区块头。",
+          "两类证明的检查对象不同。普通证明检查交易 ID；草案增加了一条从见证数据通向同一区块头的路径，钱包可将收到的见证数据与有效区块所承诺的内容进行比较。拟议路径假设区块有效且带有 SegWit 见证承诺；对于有效区块，拟议证明确立其在该特定区块中的包含性。验证者另行检查区块头是否属于其接受的链，确认深度取决于该链中的后续区块。钱包无需下载并检查整个区块，即可借助这些检查验证见证数据。",
+          "该开发工作源于 Electrum 贡献者 SomberNight 此前提出的一项请求。SomberNight 寻求见证包含证明，以加强该钱包闪电网络功能的交易验证。闪电网络钱包在打开、关闭和监控支付通道时会与比特币底层区块链交互，因此可靠的交易信息尤为重要。拟议验证系统将允许此类钱包独立确认服务器提供的见证数据，同时无需存储完整区块链数据即可继续运行。",
+          "该请求此前推动了 Bitcoin Core 上的工作，开发者探索扩展现有交易证明命令，以覆盖见证信息。相关拉取请求于 5 月关闭且未被合并；开发者 Sjors Provoost 随后通过另一项实现继续推进，引入了生成和验证见证证明的命令。与此同时，Bitcoin Knots 在 29.1 版本中引入了实验性的见证证明支持，Electrum 开发者也在进行相关协议变更。不过，这些工作使用不同的证明格式，给钱包与提供区块链信息的服务器之间带来兼容性挑战。",
+          "Pablo 的提案试图通过规定两种二进制格式和一种 JSON 表示来解决这些差异，用于交换和验证证明。第一种格式为每笔交易提供单独的密码学证明；第二种格式在同时验证多笔交易时减少重复信息。例如，在涉及 10 笔交易的情况下，第二种格式将证明数据从 4，523 字节降至 3，325 字节，降幅约 26%。提案还包括一个 Python 参考实现和 93 个测试用例，其中 31 个覆盖应被接受的证明，62 个覆盖验证软件必须拒绝的无效证明。",
+          "该规范将为 Bitcoin Core、Electrum 和其他钱包开发者提供一个实现见证验证的共同框架。该提案面临采用考验：Bitcoin Core、Electrum 和 Bitcoin Knots 的开发者使用不同的见证证明实现。Pablo 已就拟议格式和验证要求征求反馈；共享标准能否取代已经在使用的实验性方案，由开发者决定。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/bitcoin-developers-propose-fix-for-transaction-verification-gap-affecting-lightning-wallets/",
+        "published_at": "2026-11-24T12:10:00+08:00",
+        "region": "其他",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "BlackRock在香港推出接受稳定币认购的代币化货币市场基金",
+        "source_title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
+        "event_date": "2026-11-24",
+        "key_points": [
+          "BlackRock在香港推出其在亚太地区的首只代币化货币市场基金（tokenized money market fund），允许香港专业投资者使用本地发行的稳定币（stablecoin）认购与赎回份额；据《南华早报》（South China Morning Post）周二报道，该基金推出时资产规模约1亿美元。",
+          "英国银行集团Standard Chartered与总部位于新加坡的数字支付公司Ant International作为种子投资者（seed investors）参与；Standard Chartered同时担任该基金的托管人、行政管理人、受托人及代币化代理。",
+          "BlackRock基金文件显示，该基金于11月16日开始运作，截至周二的净七日收益率为2.03%；此前HSBC于11月19日宣布，零售客户可使用其港元挂钩稳定币RedCoin（RCHKD）投资代币化货币市场基金。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "全球资产管理公司BlackRock已在亚太地区推出其首只代币化货币市场基金（tokenized money market fund），允许香港的专业投资者使用在本地发行的稳定币（stablecoin）认购与赎回份额。据《南华早报》（South China Morning Post）周二报道，该基金名为BlackRock HKD Digital Liquidity Fund。",
+          "该代币化基金推出时资产规模约1亿美元，英国银行集团Standard Chartered与总部位于新加坡的数字支付公司Ant International作为种子投资者（seed investors）参与，后者由中国Ant Group分拆而来。按照原文描述，这一安排使机构投资者可以直接投资该基金，从而在持有的稳定币上赚取收益，无需在投资之前先把数字资产兑换为传统货币。",
+          "港元与内地的人民币不同，自1983年起与美元挂钩。该基金的认购与赎回可使用HKDAP，这是一种由Anchorpoint Financial发行的港元挂钩稳定币，而Anchorpoint Financial是Standard Chartered、电信公司HKT与区块链投资公司Animoca Brands的合资企业。",
+          "原文指出，BlackRock的种子投资者在该基金的运营与采用中还扮演更广泛的角色。Standard Chartered同时担任该基金的托管人、行政管理人、受托人以及代币化代理。",
+          "对Ant International而言，将该基金整合进来，可支持其全球业务全天候的流动性管理。根据该公司的披露，其支付服务在220个市场支持超过300种支付方式，平均每日处理超过2000万笔交易。",
+          "BlackRock的基金文件显示，该基金于11月16日开始运作，主要投资于由政府发行或担保的短期证券以及高等级银行存款，截至周二的净七日收益率为2.03%。文件还显示，该基金亦可接受代币化存款（tokenized deposits），而零售投资者则限于使用常规港元。",
+          "该基金推出之前，HSBC于11月19日宣布，零售客户可使用其港元支持的稳定币RedCoin（RCHKD）投资一只代币化货币市场基金。",
+          "HSBC与Anchorpoint Financial在4月获得香港首批两张稳定币发行人牌照，此时距香港稳定币监管框架生效已过去八个月。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong",
+        "published_at": "2026-11-25T02:07:22+08:00",
+        "region": "中国香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "EricTrump关联比特币矿企获1.5亿美元BTC抵押信贷额度股价上涨17%",
+        "source_title": "Eric Trump’s Bitcoin miner surges 17% after $150 million deal to avoid selling BTC",
+        "event_date": "2026-11-23",
+        "key_points": [
+          "American Bitcoin在11月23日美国证券交易委员会（SEC）文件中披露与FalconX的1.5亿美元比特币（Bitcoin，BTC）抵押循环信贷协议（revolving credit agreement），使其可在不出售比特币或不增发股票的情况下获得资本。",
+          "Yahoo Finance数据显示，American Bitcoin股价周一盘中最高触及4.38美元，收涨16.3%至4.07美元；该股仍较年初水平低约84%。",
+          "截至11月23日，该额度未提取；协议要求提取时抵押比特币覆盖未偿本金至少143%，低于130%可要求追加比特币或部分还款，低于105%可构成违约依据。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "American Bitcoin获得1.5亿美元比特币（Bitcoin，BTC）抵押信贷额度；与此同时，其他上市矿企出售储备，为人工智能（AI）基础设施融资。与Eric Trump关联的该公司在11月23日美国证券交易委员会（SEC）文件中披露与FalconX的循环信贷协议（revolving credit agreement），从而在不卖比特币、不增发股票的情况下获得资本。Yahoo Finance数据显示，其股价周一盘中最高4.38美元，收涨16.3%至4.07美元；仍较年初低约84%。",
+          "这笔融资出现之际，公司持续扩大比特币持仓，近期已超过8，500 BTC。American Bitcoin表示，这轮积累使其在全球公开交易的企业比特币持有者中从第15位升至第13位。公司将比特币挖矿与直接积累相结合，使保留储备成为其长期战略的核心。首席执行官Mike Ho表示：“这1.5亿美元额度为American Bitcoin提供非稀释性资本（non-dilutive capital），以支持我们持续的运营和增长计划。”",
+          "这一做法与采矿业更广泛的变化形成对比。区块链分析公司Glassnode报告称，其追踪的公开上市矿企自1月以来已将合计比特币储备减少近一半。该公司将下降归因于矿企越来越多地使用比特币持仓，为其向人工智能数据中心扩张提供资金。多年来，许多公开上市矿企保留挖出的比特币，有时还购买额外代币；随着运营者将资本转向人工智能计算基础设施，这一策略已越来越多地让位于资产出售。",
+          "American Bitcoin的安排提供了另一种融资途径，使其在将部分持仓作为抵押以换取美元流动性的同时，保留比特币所有权。协议允许American Bitcoin的子公司向FalconX Charlie借款最多1.5亿美元，并由Anchorage Digital Bank持有的比特币作担保。根据SEC文件，借款承担5.95%的年贷款利率，未使用额度还需支付承诺费。该额度于2028年11月到期，并可能延长三年。",
+          "通过抵押借款保留比特币，也使储备面临市场下行期间被迫出售资产的敞口。协议要求，在提取资金时，被抵押比特币价值至少覆盖未偿本金的143%。如果该比率低于130%，FalconX可要求追加比特币或部分还款，以恢复抵押要求。根据SEC文件，抵押率低于105%可让FalconX有依据宣布违约；协议允许在至少一次追加保证金（margin call）通知后，按照条款清算被抵押比特币。",
+          "截至11月23日提交文件时，American Bitcoin的子公司尚未从这笔1.5亿美元的FalconX额度中提取任何资金。文件称，该公司预计将任何资金用于一般公司用途。American Bitcoin Operating LLC于11月18日与FalconX Charlie签订该承诺循环信贷额度，公司在11月23日予以披露。上述门槛适用于提取和未偿贷款；143%的比率既是提取最低要求，也是追加保证金补足或部分释放抵押品后的目标比率。",
+          "在最低初始抵押率下，如果公司借款且既不追加抵押也不偿还债务，比特币价格下跌约9.1%将触发追加保证金。根据季度文件，截至9月30日，American Bitcoin已有3，090 BTC被质押用于购买采矿设备。新额度可能让公司在维持比特币头寸的同时获得更多资本，但借款也会让更多持仓承担抵押义务。这一安排使American Bitcoin与出售储备以资助人工智能基础设施的矿企处于不同路径，其保留代币的能力与比特币市场价值及最终借款规模相关。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/eric-trumps-bitcoin-miner-surges-17-after-150-million-deal-to-avoid-selling-btc/",
+        "published_at": "2026-11-25T02:00:31+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "Coinbase拟于2027年上半年在美国推出自有预测市场合约",
+        "source_title": "Coinbase Plans to Launch Its Own US Prediction Market Contracts in First Half of 2027",
+        "event_date": "2026-11-19",
+        "key_points": [
+          "据彭博社2026年11月19日发布的报道，一名知情人士称，Coinbase Global准备在2027年上半年在美国推出自有预测市场合约，并向零售与机构投资者提供自有事件合约。",
+          "Coinbase目前通过与Kalshi的合作提供预测市场；首席财务官Alesia Haas在10月29日的第三季度财报电话会上确认了推出自有事件合约的计划，并表示公司已获得美国商品期货交易委员会对其自有衍生品清算组织的批准。",
+          "公司第三季度财务披露显示，其预测市场业务年化收入已超过2亿美元，自2026年早些时候推出以来，相关活动以82%的复合季度速率增长。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Coinbase Global据报正准备在2027年上半年在美国推出自己的预测市场合约，扩大其在快速增长的事件衍生品领域的布局。据彭博社2026年11月19日发布的报道，一名知情人士称，这家加密货币交易所打算向零售和机构投资者提供自有的事件合约。该计划将使Coinbase能够决定哪些市场上线其平台，并保留更大份额的交易收入，而不是主要依赖第三方供应商。",
+          "Coinbase目前通过与Kalshi的合作提供预测市场，由Kalshi提供可通过该加密货币交易所访问的事件合约。不过，Coinbase的一位发言人拒绝确认报道中的上线时间表，而是提及公司此前公布的开发自有交易与清算基础设施的计划。",
+          "Coinbase是通过与Kalshi的合作进入预测市场业务的，最初为客户提供受联邦监管的事件合约。这些合约允许参与者交易与真实世界事件结果挂钩的头寸，包括经济指标、加密货币价格和体育赛事。尽管Kalshi支持了Coinbase的初步扩张，该交易所已越来越强调在内部运营更多预测市场基础设施所带来的财务收益。",
+          "在Coinbase于10月29日举行的第三季度财报电话会上，首席财务官Alesia Haas确认了推出自有事件合约的计划。Haas表示，Coinbase已获得美国商品期货交易委员会（CFTC）对其自有衍生品清算组织的批准，使其能够把角色拓展到分销其他交易所上市产品之外。",
+          "Coinbase Clearing LLC于9月28日获得CFTC注册，获准清算指定的全额抵押期货、期货期权和互换。公司还在2025年12月宣布达成收购预测市场初创公司The Clearing Company的协议，以加强其技术与行业专长。Coinbase尚未披露打算首先推出哪些自有合约，也未说明其现有的Kalshi合作关系是否会改变。",
+          "预测市场已成为Coinbase在加密货币交易手续费之外推进多元化战略中日益重要的一部分。根据公司第三季度财务披露，其预测市场业务的年化收入已超过2亿美元。Coinbase报告称，自2026年早些时候推出以来，预测市场活动以82%的复合季度速率增长。",
+          "在第二季度至第三季度之间，预测市场的日活跃交易者增加了约60%。超过一半的交易活动涉及非体育类合约，其中与加密货币相关的市场占客户参与度的相当大一部分。",
+          "公司的这一扩张正值Kalshi、Polymarket、Robinhood及其他金融科技平台竞争加剧之际。监管不确定性仍是一项重要考量。美国多个州对某些事件合约是否构成受州监管的赌博产品、而非仅受联邦监管的衍生品提出质疑。Coinbase和其他平台坚持认为，符合条件的事件合约属于CFTC的管辖范围。",
+          "通过推出自有合约，Coinbase可以强化其作为垂直整合金融市场的地位，同时改善对产品开发和交易经济性的控制。不过，拟议的2027年上半年上线仍是报道中的目标，最终时间表、产品选择和商业安排尚未确认。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/coinbase-plans-to-launch-its-own-us-prediction-market-contracts-in-first-half-of-2027/",
+        "published_at": "2026-11-20T07:34:00+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "21Shares比特币抛售由需求走弱与强制平仓驱动",
+        "source_title": "Bitcoin sell-off driven by weak demand, forced liquidations: 21Shares",
+        "event_date": "2026-11-24",
+        "key_points": [
+          "21Shares报告称，10月Binance涉及64亿美元的黑客事件触发比特币初始抛售，但需求走弱和强制平仓推动了随后的大部分损失。",
+          "报告显示，11月4日至11月11日比特币因需求走弱进一步下跌8.3%，随后三天因杠杆仓位被强制卖出再跌13.5%；截至11月15日当周清算总额58亿美元，多头占81%。",
+          "21Shares全球研究主管Eliezer Ndinga预计出现K型复苏，并称12月美联储加息幅度超预期可能延长下行。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "21Shares在11月24日发布的报告中称，10月Binance交易所涉及64亿美元的黑客事件触发了比特币近期抛售，但投资者需求走弱和强制平仓推动了随后的大部分损失。这家加密资产管理公司警告，比特币下行可能因投资者需求疲软而持续，同时预计加密各板块复苏不均衡。报告称，10月29日的黑客事件引发了初始下跌，随后需求走弱和杠杆仓位被强制卖出又扩大了跌幅。",
+          "报告发现，需求走弱使比特币在11月4日至11月11日进一步下跌8.3%。随后杠杆仓位被强制卖出，导致最猛烈的下跌，比特币在接下来三天又跌13.5%。截至11月15日当周，加密货币清算总额为58亿美元，其中多头仓位占81%。",
+          "需求走弱的迹象也出现在稳定币供应上。报告称，黑客事件后稳定币供应收缩107亿美元，按美元计为2022年Terra崩溃以来最大的18天降幅。10月30日至11月13日，美国现货比特币（BTC）和以太坊（ETH）交易所交易基金（ETF）合计流出39亿美元。",
+          "21Shares全球研究主管Eliezer Ndinga对Cointelegraph表示，市场在黑客事件前已经脆弱：美联储在9月加息，核心通胀连续第三个月上升0.3%，对人工智能（AI）支出的怀疑使纳斯达克100指数低于10月6日的纪录。据其表述，黑客事件启动了抛售，但比特币在事件后两天仅下跌5.1%，到11月4日已几乎收复全部跌幅。",
+          "报告还发现，几乎没有证据表明其他主要比特币持有者在抛售。截至11月中旬，Binance黑客事件中被盗的18，270枚BTC和522，409枚ETH仍未花费；自攻击以来，美国政府和Mt. Gox受托人均未向交易所转移比特币。比特币财库公司Strategy继续买入，在10月26日至11月15日期间增持2，332枚BTC。与此同时，矿工向交易所的转移量降至至少2020年以来最低水平，不过该数据可能未覆盖上市矿企的销售。",
+          "21Shares认为，比特币进入周期性熊市已超过一年。报告称，历史上此类下行持续约两年半，平均价格跌幅为84%。但研究人员认为，比特币跌回此前熊市深度的概率较低，理由是机构投资者和现货ETF的存在日益增强。",
+          "Ndinga表示，加密货币的竞争格局也已改变：加密货币不再是投资者心中唯一的前沿技术，人工智能和机器人技术正在吸走人才和资本。他表示：“我们预计会出现K型复苏，即比特币、24/7交易场所、隐私协议和抗量子解决方案继续前进，而市场其他部分落后。”",
+          "Ndinga警告，美联储在12月加息幅度超过预期可能延长下行。另一个潜在卖压是Binance黑客事件中被盗的价值22亿美元的BTC和ETH，这些资产可能在未来几个月通过场外交易（OTC）经纪商进入市场。Ndinga将比特币53，250美元的已实现价格视为关键下行水平；反过来，若价格回升至73，000至75，500美元区间，并伴随持续的ETF流入和稳定币余额上升，将表明投资者需求重新增强。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/bitcoin-selloff-weak-demand-forced-liquidations-21shares",
+        "published_at": "2026-11-25T03:44:23+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "42Macro称正等待买入比特币下跌公司已削减比特币敞口",
+        "source_title": "Why 42 Macro says it’s waiting to buy the Bitcoin dip",
+        "event_date": "2026-11-24",
+        "key_points": [
+          "42 Macro创始人兼首席执行官Darius Dale表示，公司已经对比特币去风险（de-risked out of Bitcoin），压力水平很低，“只是在等着买入”。",
+          "Dale警告，持续高企的通胀可能促使美联储进一步收紧政策，从而抽走支撑比特币的流动性；报道称市场普遍预期美联储将在12月9日的会议上加息25个基点。",
+          "Dale表示，公司将关注自身市场信号，待比特币筑底过程结束、信号从看跌转为中性或重新转为看涨时才是买入时机。"
+        ],
+        "lead_cn": "这家独立宏观研究公司警告，比特币的抛售可能尚未走完。",
+        "body_paragraphs": [
+          "独立宏观研究公司42 Macro的创始人兼首席执行官Darius Dale表示，公司已削减比特币敞口，正在等待抛售已经结束的迹象，之后才会考虑再次买入。他在上周接受Cointelegraph采访时说：“我们已经对比特币去风险（de-risked out of Bitcoin）。我们的压力水平很低。我们只是在等着买入。”",
+          "报道指出，Dale的上述表态出现在比特币上周六跌至约55，100美元、创两年低点的数日之前。报道称，这一价格走势令人质疑比特币在本轮周期中是否终于找到了底部。42 Macro是一家独立宏观研究公司，该公司警告称，比特币的抛售可能尚未走完。",
+          "Dale警告称，持续高企的通胀可能促使美联储（Federal Reserve）进一步收紧政策，从而抽走支撑比特币的流动性。报道称，市场普遍预期美联储将在12月9日的下次会议上加息25个基点（basis points）。“比特币不产生盈利。比特币需要流动性才能上涨。”他说。",
+          "报道称，采访进行时比特币价格约为64，000美元。Dale表示，如果标普500指数（S&P 500）自10月6日高点的跌幅在圣诞节前达到20%，比特币可能再下跌30%至40%，这将使其跌至约38，400美元。报道称，标普500指数目前较该高点下跌7.4%。",
+          "当被问及42 Macro何时可能考虑再次买入比特币时，Dale表示公司将关注自身的市场信号。“一旦我们转向风险偏好（risk on）的市场状态，一旦比特币的筑底过程结束，我们的信号从目前的看跌转为中性、或者甚至重新转为看涨——那才是你想买入的时候。”",
+          "尽管短期保持谨慎，Dale预计到2027年年中前后，条件将变得对比特币更为有利，届时通胀放缓可能让美联储有空间偏离紧缩货币政策。他说：“所以我们认为2027年将是股票、黄金、比特币的非凡之年（phenomenal year）。”Dale还表示，美联储可能需要看到第二季度的通胀数据才会改变方向，这意味着潜在的政策转向可能出现在6月底或第三季度前半段。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/why-42-macro-says-its-waiting-to-buy-the-bitcoin-dip",
+        "published_at": "2026-11-24T13:07:30+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      }
+    ],
+    "notes": [
+      "统计窗口：2026-11-18 13:26 至 2026-11-25 13:26（北京时间），所选文章发布时间均在窗口内。",
+      "政策风向优先美国、香港并补充韩国，满足至少一篇美国且地区分散；同一主题的CFTC指引、香港托管法案、韩国数字资产法案均选取信息最完整的版本。",
+      "行业前沿侧重协议验证与代币化结算/RWA；市场动态侧重融资与预测市场交易产品；意见领袖选取机构报告与人物明确观点，避免纯价格预测和重复主题。"
+    ]
+  },
+  "factcheck": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "item 4 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 7 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 9 contains relative time wording; replace with exact date",
+      "source diversity is low: only 3 unique domains"
+    ]
+  },
+  "outputs": {
+    "docx": "reports/2026/加密货币观察_20261125.docx",
+    "manifest": "reports/2026/_manifests/加密货币观察_20261125.json"
+  }
+}
