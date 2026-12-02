@@ -1,0 +1,290 @@
+{
+  "generated_at": "2026-12-03T02:14:03+08:00",
+  "period": "2026-11-26 02:14 至 2026-12-03 02:14（北京时间，最近7天）",
+  "raw_count": 102,
+  "collection_warnings": [
+    "collection stages: discovered=1073, deduplicated=887, body_attempted=184, verified=102; sources={'publisher:CoinDesk': 17, 'publisher:Cointelegraph': 25, 'publisher:Decrypt': 20, 'publisher:CryptoSlate': 10, 'publisher:The Defiant': 36, 'publisher:Ledger Insights': 1, 'publisher:FinanceFeeds': 18, 'Bing News': 105, 'GDELT': 0, 'Google News': 841}",
+    "no candidates for query: cross chain oracle RWA infrastructure wallet staking rollup interoperability crypto",
+    "no candidates for query: crypto acquisition funding IPO futures CME stablecoin revenue tokenized securities",
+    "no candidates for query: investor analyst CIO says DeFi stablecoin bitcoin crypto market structure",
+    "no candidates for query: site:blockworks.co (crypto OR bitcoin OR ethereum OR stablecoin OR tokenization OR digital assets)"
+  ],
+  "report": {
+    "items": [
+      {
+        "section": "政策风向",
+        "title_cn": "香港刊宪虚拟资产服务条例草案交易、咨询、管理与托管新制度成形",
+        "source_title": "Hong Kong Gazettes Virtual Asset Services Bill: New Dealing, Advisory, Management and Custody Regimes Take Shape",
+        "event_date": "2026-11-20",
+        "key_points": [
+          "2026年11月20日，香港政府刊宪《2026年虚拟资产服务立法（修订）条例草案》（the Bill），将《反洗钱及反恐融资条例》（Anti-Money Laundering and Counter-Terrorist Financing Ordinance，AMLO）下目前仅覆盖虚拟资产（virtual asset，VA）交易平台的VA牌照制度，扩展至VA交易（A类）、VA咨询（B类）、VA管理（D类）和VA托管（E类）四类新服务。",
+          "草案允许认可机构（authorized institutions）及储值支付工具（stored value facility，SVF）持牌人向证券及期货事务监察委员会（Securities and Futures Commission，SFC）注册提供VA服务，并建议废除《稳定币条例》（Stablecoins Ordinance）下有关要约指定稳定币的条文，以及移除VA交易平台营运者须托管客户资产的要求。",
+          "草案为A类交易列出豁免，包括通过持牌VA交易商交易、与专业投资者以主体身份交易、专为VA管理而交易、VA发行人交易、挖矿及验证奖励、支付及特定稳定币情形；但草案未为集团内交易设立同等的明确豁免。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "2026年11月20日，香港政府刊宪《2026年虚拟资产服务立法（修订）条例草案》（the Bill）。SFC行政总裁Julia Leung称，该草案标志着“完成香港虚拟资产监管框架的重要里程碑”。草案将《反洗钱及反恐融资条例》（Anti-Money Laundering and Counter-Terrorist Financing Ordinance，AMLO）下目前仅覆盖虚拟资产（virtual asset，VA）交易平台的VA牌照制度，扩展至四类新VA服务：VA交易（A类）、VA咨询（B类）、VA管理（D类）和VA托管（E类）。",
+          "该草案推进了财经事务及库务局（Financial Services and the Treasury Bureau，FSTB）与证券及期货事务监察委员会（Securities and Futures Commission，SFC）于2025年12月24日就VA交易与托管发布的咨询总结，以及2026年5月26日就VA咨询与管理发布的咨询总结。草案还允许认可机构（authorized institutions）及储值支付工具（stored value facility，SVF）持牌人向SFC注册提供VA服务；并建议废除《稳定币条例》（Stablecoins Ordinance）下有关要约指定稳定币的条文，以及移除VA交易平台营运者须托管客户资产的要求。",
+          "VA交易（A类）定义与《证券及期货条例》（Securities and Futures Ordinance，SFO）下第1类受规管活动（Type 1 regulated activity，RA1）的“证券交易”定义一致，涵盖为收购、处置、认购或包销任何VA而订立或要约订立协议，或诱使或试图诱使他人订立协议。草案未保留原咨询中涵盖“从VA收益或价值波动中获取利润的协议”的部分；FSTB与SFC在交易咨询总结中删除该部分，理由是此类安排一般涉及已受SFO监管的衍生工具或结构性产品。草案将杠杆式外汇合约及场外衍生工具产品排除出“虚拟资产”定义，使VA挂钩衍生工具继续受SFO监管。",
+          "交易咨询总结曾表示，一系列豁免仍在考虑中，包括通过持牌交易商交易、以主体身份交易、集团内交易、支付、账本奖励及发行人交易。草案现已列出完整豁免清单，其中多数对应RA1的排除项：通过A类持牌或注册人士进行的行为可获豁免；但如该人士因转交订单或促成介绍而收取佣金或其他报酬，则豁免不适用，此类介绍经纪一般需领牌。以主体身份与专业投资者交易可获豁免；另有一项豁免适用于以主体身份收购、处置、认购或包销VA。",
+          "就A类交易中与专业投资者以主体身份交易的豁免而言，“专业投资者”采用SFO附表5的涵义，一般理解为仅涵盖机构专业投资者，不包括《证券及期货（专业投资者）规则》（Cap. 571D）所订明的高净值个人及法团。草案亦修订SFO对“专业投资者”的定义，以纳入受规管VA服务提供者及在海外受规管的VA服务业务。A类豁免还包括：专为VA管理而交易、VA发行人通过VA交易商交易或与专业投资者以主体身份交易、挖矿及验证奖励、仅为商品或服务支付或就SFO下若干类别交易而使用或接受VA（且未兑换为货币或另一VA），以及HKMA持牌稳定币发行人以主体身份交易自身指定稳定币等情形。",
+          "该客户提示指出，集团内交易未获豁免：交易咨询总结曾将集团内交易列为考虑中的豁免，草案虽为VA咨询、管理及托管设有全资集团豁免，却未为交易设立同等的明确豁免。草案未对质押、VA借贷或点对点服务设明确排除。VA保证金融资则获明确设想，A类提供者为其客户收购或持有VA提供保证金融资时，可豁免《放债人条例》（Cap. 163）。",
+          "草案建议废除《稳定币条例》第6条有关要约指定稳定币的定义及第9条相关罪行，从第10条广告罪行中移除“要约广告”，并废除香港金融管理局（Hong Kong Monetary Authority，HKMA）的相关豁免权、过渡条文及《稳定币条例（第9（2）（b）（iii）条指明人士）公告》（Cap. 656A）。同时，草案将杠杆式外汇合约及场外衍生工具产品排除出“稳定币”的涵义。立法会参考资料摘要（LegCo Brief）未解释废除理由；该客户提示称，其理解这些措施是因为“VA交易”定义旨在实质涵盖“要约”概念，并避免两套制度之间出现重复或不一致。",
+          "该客户提示称，今后VA交易（包括指定稳定币）将受VA牌照制度涵盖，而发行指定稳定币仍受《稳定币条例》规管。对于目前根据《稳定币条例》被视为“获准要约人”的机构（例如RA1持牌法团及SVF发行人），废除后其“获准要约人”身份将不再是其“要约”（即分销）指定稳定币的基础。",
+          "VA咨询（B类）的定义重申咨询总结内容，并与SFO下第4类受规管活动（Type 4 regulated activity，RA4）的“证券咨询”一致，即就VA是否、哪类、何时或按何条款应予收购或处置提供意见，以及发出分析或报告协助接收者作出该等决定。咨询总结还表示，活动是否构成意见按实质而非形式评估，因此交易信号、跟单或镜像交易，以及生成量身建议的技术工具（包括人工智能）一般会被涵盖。草案未明确处理该等工具，故提供该等工具的公司应评估其是否落入VA咨询的法定定义。立法会参考资料摘要澄清，该定义不拟涵盖仅提供关于VA或VA市场的一般事实信息的活动。",
+          "B类豁免沿用RA4模板，涵盖全资集团公司、A类提供者完全附带于交易服务的意见、D类提供者仅为管理集体投资计划（collective investment scheme，CIS）而提供的意见、律师、大律师、注册会计师及注册信托公司完全附带地行事、一般可获得的刊物及广播，以及SFO中介机构就其受规管活动就HKMA持牌稳定币提供的意见。该客户提示指出，RA4中介机构就VA提供意见需持B类牌照：草案未就附带于RA4的VA意见设豁免，反映VA是独特资产类别，VA意见不会“完全附带”于证券意见。D类豁免仅适用于为管理CIS下的VA组合而提供意见，表面不延伸至CIS之外的全权委托账户或模型组合。"
+        ],
+        "source_name": "Gibson Dunn",
+        "url": "https://www.gibsondunn.com/hong-kong-gazettes-virtual-asset-services-bill-new-dealing-advisory-management-and-custody-regimes-take-shape/",
+        "published_at": "2026-12-01T00:00:00+08:00",
+        "region": "香港",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "OCC称将调查WorldLiberty的USD1脱锚监理长向国会作证",
+        "source_title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+        "event_date": "-",
+        "key_points": [
+          "货币监理署（OCC）监理长Jonathan Gould在众议院金融服务委员会听证会上表示，OCC计划调查World Liberty Financial的USD1稳定币短暂失去美元锚定一事，以了解“那次六美分脱锚”前后的事实。",
+          "众议员Sam Liccardo称，USD1在数小时内跌至94美分，原因是贷款方因担忧World Liberty与由其自身顾问运营的借贷协议之间的安排而撤出资金；他将这一“循环”结构与FTX崩溃背后的结构相类比。",
+          "议员还就OCC于8月对World Liberty国家信托银行牌照的初步有条件批准提出质询；World Liberty由一家信托公司全资拥有，该信托公司49%由阿联酋安全机构高级成员持有、38%由Trump家族持有、13%由其他方持有。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "货币监理署（Office of the Comptroller of the Currency，OCC）将调查World Liberty Financial的USD1稳定币（stablecoin）在周末短暂失去美元锚定一事，监理长Jonathan Gould于周二在众议院金融服务委员会（House Financial Services Committee）听证会上向议员作出上述表示。会上，众议员Sam Liccardo（加州民主党）称，USD1在数小时内跌至94美分，原因是贷款方因担忧World Liberty与由其自身顾问运营的借贷协议之间的安排而撤出资金。Liccardo将这一“循环”结构与FTX崩溃背后的结构相类比。",
+          "Gould拒绝讨论具体个案，但指出USD1涉及“白标安排（white label arrangement）”，即该代币由另一家受OCC监管的公司发行。他说：“所以这是我们计划调查的事情，以更好地了解那次六美分脱锚前后的事实。”Gould未点名该发行方，但USD1由BitGo Bank & Trust发行与赎回，这是一家由OCC特许并监管的国家信托银行，World Liberty拟设立的信托银行将接管这一角色。据BitGo经KPMG审查的最新鉴证报告，截至10月31日，USD1约有38.5亿美元可赎回代币在外流通，由38.8亿美元现金与政府货币市场基金储备支持。",
+          "上述报告早于周末的脱锚。据CoinGecko，USD1周六一度跌至约0.94美元的纪录低点，随后回升至约0.999美元。CoinGecko目前给出的USD1流通供应量约为24.2亿枚。Liccardo称，USD1是第五大以美元支持的稳定币。",
+          "USD1的下滑发生在World Liberty的WLFI代币周末暴跌、价值蒸发过半之际。与该计划关联的钱包以大幅亏损卖出2000万美元以太坊（Ethereum），以保护Dolomite上一笔大额WLFI支持的贷款，Dolomite是由World Liberty顾问Corey Caplan共同创立的借贷协议。World Liberty于4月取得该笔贷款，质押约50亿枚WLFI借入7500万美元稳定币，当时公司驳斥批评称贷款远未接近清算，USD1的储备未受威胁。",
+          "周二，World Liberty发推称已全额偿还所有由WLFI担保的债务，并从Dolomite撤回全部WLFI抵押品，未来不计划再以WLFI作为抵押品。公司称其唯一剩余的借贷头寸是约902万美元USDC抵押品对应743万美元USD1债务，并计划偿还，“没有卖出一枚WLFI代币”。公司称这些举措是借贷协议的正常活动，并表示将其描绘为“更令人担忧的事情”的尝试，反映的是对去中心化金融（decentralized finance）运作方式的根本误解。",
+          "据CoinGecko，WLFI过去24小时一度升至0.0167美元，随后回落至约0.0139美元，过去一周下跌66%，较0.33美元的历史高点低近96%。被问及稳定币失去锚定是否对银行体系构成风险时，Gould表示，若大量持有者同时尝试赎回而发行方缺乏足够流动性储备，就可能出现问题。他指出，《GENIUS法案》（GENIUS Act）的稳定币框架将于1月18日生效，监管机构正在起草有关储备管理的规则。",
+          "Liccardo还就OCC于8月初步有条件批准World Liberty的国家信托银行牌照（该申请用于支持USD1）质询Gould。听证会早些时候，众议员Sean Casten（伊利诺伊州民主党）指出，World Liberty由一家信托公司全资拥有，该公司49%由阿联酋安全机构高级成员Sheikh Tahnoon bin Zayed Al Nahyan持有——Liccardo后称其为该国国家安全顾问——38%由Trump家族持有，13%由其他方持有。",
+          "Casten询问OCC在给予初步批准前是否咨询过情报机构、国务院或财政部。Gould未作此说明，但回答说“法律没有禁止外国人拥有这个国家的银行”，且美国已有若干银行由外国所有者持有。Casten还提到World Liberty与Binance的关系——其创始人2023年对反洗钱违规认罪——并询问这是否构成不合格；Gould开始回应称“那些是你提出的指控”，随后主席要求他书面答复。",
+          "Liccardo引述2022年美国情报报告称阿联酋曾向中国泄露先进技术。Gould表示不熟悉细节，但OCC工作人员已进行标准尽职调查，并指出该批准并非最终。Liccardo要求Gould以书面形式解释OCC将如何行使其权力。World Liberty与阿联酋的关系此前已受到审视：一位参议员曾就阿联酋与该公司的交易警告可能存在犯罪行为，参议员Elizabeth Warren（马萨诸塞州民主党）就其牌照申请与Gould发生冲突；Warren主张OCC的加密牌照批准属非法，预计将从1月起担任参议院银行委员会主席。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+        "published_at": "2026-12-02T18:53:15+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "政策风向",
+        "title_cn": "ESMA计划于2027年中期改造欧盟MiCA加密登记册",
+        "source_title": "ESMA plans overhaul of EU MiCA crypto register by 2027",
+        "event_date": "2026-11-27",
+        "key_points": [
+          "ESMA一名发言人向Cointelegraph表示，一个可搜索的、基于网页的平台应在2027年中期左右取代现行的人工维护设置。",
+          "现行登记册正式而言是临时性的，以CSV文件形式提供，最近更新日期为2026年11月18日。",
+          "计划中的替代方案带来三项主要变化：人工报告被取消，自动化数据检查被引入，加密资产白皮书获得版本历史。"
+        ],
+        "lead_cn": "欧洲证券和市场管理局（European Securities and Markets Authority，ESMA）正筹备改造其依据《加密资产市场监管条例》（Markets in Crypto-Assets Regulation，MiCA）设立的公开登记册。",
+        "body_paragraphs": [
+          "欧洲证券和市场管理局（European Securities and Markets Authority，ESMA）正筹备改造其依据《加密资产市场监管条例》（Markets in Crypto-Assets Regulation，MiCA）设立的公开登记册。ESMA一名发言人向Cointelegraph表示，一个可搜索的、基于网页的平台应在2027年中期左右取代现行的人工维护设置。现行登记册正式而言是临时性的；ESMA将其作为权宜安排设立，目前已运行近两年。",
+          "现行登记册是一组CSV文件，最近更新日期为2026年11月18日。计划中的替代方案带来三项主要变化：人工报告被取消，自动化数据检查被引入，加密资产白皮书获得版本历史。版本历史可能最重要。",
+          "白皮书是发行方就其代币发布的披露文件，目前很难追踪该文件随时间如何变化。带版本记录的存档将让任何人可以比较一个项目在启动时说了什么、现在又说了什么。自动化检查则处理一个不那么显眼的问题：当国家监管机构手动将数据录入中央列表时，错误会进入；机器校验应在发布前发现名称不匹配、字段缺失和不一致条目。",
+          "临时登记册追踪若干类别，包括获授权的加密资产服务提供商（crypto-asset service providers，CASPs）、白皮书、代币发行方以及被标记为不合规的实体。CASPs是交易所、经纪商、托管机构和类似公司，它们需要MiCA牌照才能服务欧盟客户。截至2026年11月，登记册列出超过400家此类机构。德国拥有的授权数量最多。",
+          "发行方一侧则薄得多。电子货币代币（e-money token，EMT）类别——MiCA用它指代锚定单一官方货币的稳定币——共有50条记录，这些记录属于约25个独特实体。资产参照代币（asset-referenced token，ART）类别为空，登记册中完全没有ART发行方。ART指参照一篮子资产或除单一货币以外任何事物的代币，迄今该类别没有发行方获得授权。",
+          "MiCA针对CASPs的规则于2024年12月30日全面生效。现有公司并非一夜之间被切断：过渡期允许已经在运营的公司继续服务客户，同时申请授权。该窗口于2026年7月1日关闭。自那时起，服务欧盟用户的公司预计需持有MiCA牌照，否则停止在欧盟运营；登记册成为谁通过审核的参考名单。",
+          "更多截止日期正在到来。据报道，涉及不合规稳定币的整改截止日期为2027年1月。ESMA的优先事项也在变化：其2027年工作计划聚焦监督CASP合规，重点包括韧性、流动性和报告。ESMA市场监测系统MIDAS的第一阶段预计于2027年投入运行，并计划在当年第四季度进一步开发。",
+          "对加密企业而言，更好的登记册具有实际价值。一个可搜索、经过校验的数据库使银行、支付合作伙伴和机构客户更容易确认一家公司的状态。过去意味着下载电子表格的尽职调查，可能变成快速查询。对稳定币发行方而言，白皮书版本历史意味着对一致性的更多审视；如果项目悄悄修改披露内容，公开存档会让变化容易被发现。零售用户受益更简单：检查一个平台是否在欧盟获得授权，应该会减少搜索。"
+        ],
+        "source_name": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/esma-overhaul-mica-crypto-register-2027/",
+        "published_at": "2026-11-27T08:16:00+08:00",
+        "region": "欧盟",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "XRPLedger借贷升级延期令另一项升级同步搁置",
+        "source_title": "XRP Ledger’s lending delay put a second upgrade on hold",
+        "event_date": "2026-12-01",
+        "key_points": [
+          "XRP Ledger验证者在最终检查后撤回了对借贷修正案及其配套的单资产金库修正案的支持；12月11日曾是最早的启动日期。",
+          "XRPL Labs警告称，一再在最后一刻发现漏洞，暴露出该网络开发与审批流程中更深层的问题。",
+          "开发者必须先完成经独立验证的修复，才能恢复投票，这延迟了XRP Ledger向机构信贷市场的扩展。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "XRP Ledger在最终检查发现拟议软件存在问题后，暂停了内置借贷升级。12月11日曾是该功能最早可能的启动日期。12月1日，XRP Ledger Operations宣布，验证者撤回对拟议的借贷协议（Lending Protocol）和单资产金库（Single Asset Vault）修正案的支持，以便开发者有时间解决检查发现的问题，并就修复获得独立验证。Ripple确认其正在撤回支持。",
+          "账本记录还显示，由XRPL Commons和Vet运营的验证者投了反对借贷和金库修正案的票。按照XRP Ledger的修正案流程，拟议升级必须在连续两周内保持超过80%的可信验证者支持，才能激活。金库最早可能的日期曾是12月9日，借贷为12月11日。撤回支持重置了倒计时。XRP Ledger Operations表示，两项功能均未在主网激活，没有资金面临风险。该团队未披露这些问题的性质或严重程度。",
+          "尽管检查发现的问题涉及借贷协议，验证者也撤回了对单资产金库修正案的支持，以便两项功能可以一起重新提交审批。Ripple的开发部门RippleX将借贷描述为该区块链自2012年推出以来所提议的最复杂、最重要的新增功能之一。该公司表示，其工程师正与XRP Ledger Foundation及其他生态伙伴一起进行修复。",
+          "虽然Ripple和XRP Ledger Operations将此次干预呈现为其对安全承诺的体现，一些生态参与者认为，在临近激活时才发现问题，暴露了网络开发流程的不足。XRPL Labs是热门自托管钱包Xaman的开发者，其首席运营官Robert Kiuru呼吁从根本上改变开发者引入新区块链功能的方式。Kiuru表示，其团队一年多来一直警告现有做法不可持续，并指出拟议修正案中反复发现可能严重的漏洞。",
+          "Kiuru说：“这么晚才一次又一次地发现问题，并不正常。这是最后一道安全网在做第一道安全网的工作。”今年2月，研究人员发现拟议的Batch修正案签名验证机制中存在一个关键缺陷，可能允许攻击者在未经授权的情况下从其他用户账户转移资金。开发者在9月在该修正案的修订版本中发现了另一个漏洞。如果该功能在未修复的情况下激活，不同软件版本之间交易验证的差异可能破坏网络达成共识的能力。这两个漏洞都没有影响主网资金或账户，因为开发者在激活前进行了干预。",
+          "Kiuru主张，全面的安全检查应当在验证者批准之前进行，并配合在真实条件下进行更长时间的测试。他指出，超过100万Xaman用户依赖XRP Ledger所引入功能的可靠性。XRP Ledger Operations已在着手改变做法。该团队解释，开发者在正式验证（formal verification）成为网络开发流程的一部分之前就构建了借贷协议；正式验证是一种数学方法，也用于评估航空等安全关键软件。今后，开发者将在提交验证者批准之前，把正式验证纳入重大新功能。",
+          "Ripple和其他生态参与者希望XRP Ledger从支付和结算扩展到机构信贷市场。拟议的基础设施结合两项互补功能。单资产金库允许多个存款人汇集单一资产的持有，例如XRP或Ripple的RLUSD稳定币。借贷协议允许贷款经纪商将该资本部署为固定期限、无抵押贷款。",
+          "与严重依赖超额抵押和自动清算的去中心化借贷市场不同，XRPL的拟议系统在链下处理信用评估和承销，同时在区块链上直接记录贷款发放、还款计划和服务。这种结构可为金融机构提供原生借贷基础设施的接入，同时为数字资产持有者创造赚取利息的额外机会。",
+          "一些公司已开始为该升级做准备。11月18日，VS1 Finance和XRP Ledger Foundation在Devnet上发布了一个开源借贷参考应用，展示机构如何结合借贷、资产金库和许可访问来构建信贷市场。同时，机构借贷平台Clearpool、信贷管理机构Cicada和流动性提供商Arf在11月Ripple的Swell大会上与VS1讨论了其机构信贷计划。Vet指出，该借贷基础设施有潜力最终处理数十亿美元，这是优先考虑安全而非加速启动的理由。",
+          "开发者现在必须最终确定修正、获得独立验证并发布详细报告，之后修正案才会重新进入投票。这一过程使原生借贷没有确认的启动日期，同时也给XRP Ledger带来下一个考验：更强的开发防护措施能否阻止在激活前几天出现重大安全发现。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
+        "published_at": "2026-12-03T01:30:22+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "行业前沿",
+        "title_cn": "独家Bybit15亿美元黑客事件后THORChain如何重启以太坊交易",
+        "source_title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+        "event_date": "2026-12-02",
+        "key_points": [
+          "Cointelegraph调查发现，注册于两个钱包的节点在19票中投下11票，支持重启THORChain上的ETH交易；其中一个钱包与联合创始人Chad Barraford有关联。",
+          "Gray Wolf Analytics应Cointelegraph请求独立重建2025年2月27日至28日的节点投票并核实运营者注册；第三次重启以19票对18票通过。",
+          "2025年2月28日，90个活跃节点中19个支持重启、18个希望维持暂停、53个没有记录立场；交易恢复时仅37个活跃节点有记录投票，注册于16个运营者钱包。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Cointelegraph的一项调查发现，注册于两个钱包的节点在19票中投下11票，支持重启THORChain上的以太坊（ETH）交易；当时黑客正转移Bybit 15亿美元盗窃案中的资金。区块链记录及知情人士提供的信息显示，其中6个节点注册于钱包“thor1np…9ax9”，该钱包与THORChain联合创始人Chad Barraford有关联。注册于第二个钱包的节点投下另外5票。每个节点各自签署投票。THORChain是让用户跨区块链交换加密货币的跨链去中心化交易所。",
+          "在2025年2月21日黑客事件后，攻击者使用THORChain将窃取的ETH换成原生比特币（BTC）。2月26日，美国联邦调查局（FBI）将这起盗窃归咎于朝鲜，并敦促加密服务阻止与攻击者相关的交易。每个活跃的THORChain验证者，即节点，拥有一票；一个运营者钱包可以注册多个节点。按当时规则，只要支持重启的票数超过维持暂停的票数，少至3票即可解除ETH暂停。",
+          "2月28日，THORChain 90个活跃节点中有19个支持重启，18个希望维持暂停，53个没有记录立场。2025年2月27日，即FBI发布通知后的第二天，THORChain节点三次投票暂停ETH交易。每次临时暂停都阻断攻击者使用的一条路径，但也把其他所有人挡在外面，并暂停了节点的一项关键收入来源。Cointelegraph追踪了Bybit黑客事件后支持或反对暂停ETH交易的活跃节点，以查看投票权如何分布。尽管该网络自称去中心化，参与投票的大多数活跃节点属于由少数运营者支持的集群。",
+          "应Cointelegraph请求，区块链情报公司Gray Wolf Analytics独立重建了THORChain节点在2025年2月27日和28日的投票方式，并核实了其运营者注册。Barraford在近期采访中表示，他不运营THORChain节点。",
+          "2月27日早间，3个节点支持暂停ETH交易，1个支持保持开放。暂停生效，但仅23分钟后，票数变为4比3支持保持交易开放，暂停被解除。名为TCB的节点运营者当时表示，其支持暂停，如果THORChain未能阻止朝鲜资金从Bybit黑客事件流出，其将离开。TCB称，这种规模的洗钱将成为“国家安全问题”。同一帖子中，TCB称只有“少数”行为者运营THORChain基础设施。同日，名为Pluto的核心开发者表示将退出，并提出可留下来交接。",
+          "原始开发团队成员John-Paul Thorbjornsen持不同看法。他于2025年3月对DL News表示，运营者“不是来对谁应该使用这条链形成意见的”。到当晚，交易再次被暂停；这次17个节点希望维持暂停，10个希望重启。随后在UTC时间21时11分，THORChain在一次名为“churn”的例行轮换中用备用节点替换部分活跃节点。轮换清除了已记录的暂停投票，但暂停本身仍然有效。重置五分钟后，3个节点支持重启；由于没有记录在案的反对票，这3票已经足够。但不到半小时后，6票对5票使暂停恢复。",
+          "第三次也是最后一次重启在2月28日午夜刚过后进行，以19票对18票通过。Gray Wolf将19个支持重启的节点追溯到10个注册运营者钱包：一个钱包注册了其中6个节点，另一个注册了5个。仅4个钱包注册了投票维持ETH暂停的18个节点中的15个。2月28日早间交易恢复时，THORChain 90个活跃节点中只有37个有记录投票，这些节点注册于16个运营者钱包。重建确认，两个钱包注册合计对应11票支持重启。",
+          "Gray Wolf比较各钱包的签名密钥和付款记录后，相关集群扩大到3组，合计对应19票支持重启中的17票。第1组有6票支持重启，6个节点均注册于钱包“thor1np…9ax9”，这些节点在6秒内先后投票；Cointelegraph另行将该钱包与Barraford关联。19个支持重启的节点中有2个不属于上述3组，其中一个注册于钱包“thor1drm88…m62d”，投下打破18比18平局的决定性一票。",
+          "在Bybit黑客事件前几天，THORChain移除了Admin Mimir，这一密钥可让管理员更改网络设置。节点仍可投票暂停交换，另有一个紧急控制允许单个节点暂停交易约一小时。2月11日，THORChain投票将每日区块奖励从约25，000 RUNE削减至2 RUNE，使交换费成为节点运营者的主要奖励来源。因此，ETH交换暂停期间，THORChain没有从该市场的新交易中收取费用；重启则重新将费用用于支付节点运营者。",
+          "2026年10月29日，黑客从Binance窃取63亿美元；几天后，数亿美元被盗资金再次流经THORChain。FBI再次将Binance漏洞归咎于朝鲜，并敦促THORnode运营者“阻止交易”来自被用于洗钱的已识别地址。朝鲜此后否认参与。路透社11月26日报道，Chainalysis和Elliptic随后估计，超过6亿美元被盗加密货币经过THORChain；但Elliptic表示，该总额可能对某些资金重复计算。"
+        ],
+        "source_name": "Cointelegraph",
+        "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
+        "published_at": "2026-12-02T23:00:00+08:00",
+        "region": "全球",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "莫斯科交易所首日加密交易略超50笔USDT因22%增值税未录得交易",
+        "source_title": "Moscow Exchange Records Just Over 50 Crypto Trades in…",
+        "event_date": "2026-12-01",
+        "key_points": [
+          "莫斯科交易所（Moscow Exchange，MOEX）在2026年12月1日首场主要交易时段记录略超50笔加密货币交易，SPB交易所（SPB Exchange）成交额为1025万卢布（12.3万美元），两所均未记录USDT稳定币交易。",
+          "俄罗斯立法将Tether的USDT归类为外国数字工具；MOEX国家清算中心称12月对适用USDT交易适用22%增值税（value-added tax，VAT），待立法修正或税务机关澄清。",
+          "T-Investments、BCS和Sovcombank在推出前表示不会立即提供交易所加密交易访问；Sberbank开始将加密货币功能引入手机银行应用并逐步激活客户访问。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "莫斯科交易所（Moscow Exchange，MOEX）在2026年12月1日首场主要交易时段记录略超50笔加密货币（cryptocurrency）交易，竞争对手SPB交易所（SPB Exchange）成交额为1025万卢布（12.3万美元）。两所在所报告的时段均未记录涉及泰达币（Tether）的USDT稳定币交易，未决的22%增值税（value-added tax，VAT）复杂化了其推出。有限的交易活动显示俄罗斯新监管加密货币市场面临的商业挑战。MOEX将开盘时段描述为试点操作，允许金融机构测试交易、清算和结算流程。原文称，即便对于起步市场，这些数字也很小。",
+          "此次上线紧随俄罗斯9月1日实施的全面数字货币立法，该立法建立了通过现有受监管金融机构进行加密货币交易的框架。MOEX此前确认12月1日上线时间表，初步通过匿名订单簿交易和协商交易提供比特币（Bitcoin）、以太币（Ether）和USDT。资产管理公司Alfa-Capital代表一名企业客户，通过个人信托管理策略执行了MOEX的首笔比特币交易。SPB交易所也记录了涉及SPB Bank客户的初始比特币和以太币交易。",
+          "不过，包括T-Investments、BCS和Sovcombank在内的多家俄罗斯知名券商在推出前表示，不会立即提供基于交易所的加密货币交易访问。Sberbank则开始将加密货币功能引入其手机银行应用，客户访问正逐步激活。原文称，交易所已准备好，但其分销网络很大一部分尚未完全准备好。因此，首日交易量只能部分反映潜在客户需求。",
+          "USDT没有交易反映另一项监管复杂化。俄罗斯立法将Tether的稳定币归类为外国数字工具，而非数字货币，使其适用与比特币和以太币不同的税收条款。MOEX的国家清算中心通知参与者，12月将对适用的USDT交易应用标准22% VAT，包括购买、出售和互换，等待立法修正或税务机关澄清。对于旨在维持价值接近1美元的稳定币，该问题尤其显著。如此幅度的交易税使常规购买和流动性管理在经济上不具吸引力。对于美元挂钩工具，22%在商业上尤其难以绕开。",
+          "俄罗斯央行第一副行长Vladimir Chistyukhin在11月30日表示，财政部正在准备修正案以解决这一不一致。拟议变化还可能具有追溯效力，涵盖自9月1日以来进行的交易。不过，这些修正案尚未确认颁布。数家券商因此推迟提供USDT，直到其税收处理变得更清晰。",
+          "Chebeskov在9月估计，俄罗斯公民在加密货币和部分加密货币相关金融产品中投资约3.7万亿卢布。该数字表明现有敞口可观，但不代表可立即迁移至国内交易所的资金。俄罗斯监管框架还施加限制，使国内平台不同于国际加密货币交易所。非合格投资者（non-qualified investors）在每个金融中介面临30万卢布的年度购买上限，并且只能访问获批加密货币。投资者在交易前还必须通过强制性知识评估（knowledge assessments）。",
+          "MOEX通过其现有证券基础设施提供当日和次日结算、互换交易和集中清算（centralized clearing）。数字托管机构（digital depositories）处理托管，消除了投资者维护自己加密货币钱包的需求。原文称，这种安排有优势，也有局限。有经验的加密货币交易者可能继续偏好提供更深流动性、更广资产选择和连续交易的平台。国内交易所仍可能吸引通过现有经纪账户寻求加密货币敞口的投资者，尤其是不愿管理独立钱包或海外交易对手方的人。",
+          "MOEX在12月2日扩展其加密货币交易时间表，引入更长的工作日时段和周末交易。该交易所还打算随时间增加可用数字资产的数量。如果俄罗斯央行推进拟议规则，允许某些投资基金从2027年直接持有加密货币，可能产生额外的机构需求。原文称，就目前而言，收入机会主要仍是纸面上的机会。",
+          "两所均未披露足够的推出后交易数据，以确定可持续成交量或加密货币服务的财务贡献。原文称，更有意义的商业指标将是经常性交易活动、券商参与、买卖价差、托管余额以及USDT税收问题的解决。俄罗斯已建立受监管加密货币交易的基础设施，但产生持续流动性仍是下一项挑战。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/moscow-exchange-records-just-over-50-crypto-trades-in-market-debut-as-usdt-tax-deters-buyers/",
+        "published_at": "2026-12-02T23:34:50+08:00",
+        "region": "俄罗斯",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "市场动态",
+        "title_cn": "CoinbaseDerivatives拟推15分钟比特币合约结算或与Kalshi不同",
+        "source_title": "Coinbase’s planned 15-minute Bitcoin bets could settle differently from Kalshi’s",
+        "event_date": "2026-12-02",
+        "key_points": [
+          "Coinbase Derivatives的替换文件将12月10日启动的做市商计划安排至2027年6月30日，覆盖BTC、ETH、SOL、XRP、DOGE、BNB、HYPE、NEAR和ZEC。",
+          "Coinbase Derivatives与Kalshi的15分钟比特币合约规则都将持平判给Yes，但两者使用不同价格指数，同一交易窗口可能产生不同结果。",
+          "Coinbase应用目前使用Kalshi；文件未给出Coinbase Derivatives新订单簿的零售准入、客户费用和订单路由安排。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "Coinbase Derivatives提交替换文件，计划在12月10日启动一项覆盖九种加密资产的做市商计划（market-maker program），相关合约在15分钟窗口结算。文件没有给出在Coinbase应用中交易Coinbase Derivatives合约的日期。Coinbase目前通过Coinbase Financial Markets提供预测市场（prediction markets），Coinbase称Kalshi运营这些市场并决定其结果。",
+          "替换文件将做市商计划安排至2027年6月30日，覆盖九种加密资产，包括BTC、ETH、SOL、XRP、DOGE、BNB、HYPE、NEAR和ZEC。12月10日的日期适用于流动性计划。文件还称，Coinbase Derivatives可在其选择的时间上市单个合约。",
+          "在另一批11月24日产品文件中，Coinbase Derivatives列出比特币条款和以太坊条款，允许15分钟合约与其他时间间隔并存。这些产品文件与做市商计划文件分开。文件称，Coinbase Derivatives可决定单个合约的上市时间。",
+          "美国商品期货交易委员会（Commodity Futures Trading Commission）截至12月2日将11月25日提交的文件列入10天审查。该机构记录显示，早先的12月9日提案于11月25日撤回。替换文件安排了做市商计划。",
+          "在该计划的15分钟规则下，Coinbase Derivatives使用窗口开始前60秒的参考指数平均值设定开仓阈值（strike）。它将该平均值与窗口最后60秒的平均值比较。若收盘平均值达到或超过strike，包括持平，Yes结算为1美元；低于strike，Yes结算为零。No是同一合约的空头一侧。",
+          "Kalshi在其15分钟价格变动市场中也比较同样两个60秒平均值。其12月1日东部时间下午4：45至5点的比特币合约规则同样将持平判给Yes，并使用CF Benchmarks的Bitcoin Real-Time Index进行比较。两套规则都使用一分钟平均值并将持平判给Yes，但使用不同价格指数。",
+          "Coinbase Derivatives产品文件列出BTC的Coinbase结算指数（Coinbase Settlement Index）及以太坊对应指数。Coinbase的指数取多个交易所的价格，以及Coin Metrics和Pyth的输入。当变动接近时，指数可能最重要。如果Coinbase的比特币收盘平均值高于其开盘平均值，而Kalshi的低于其自身开盘平均值，则Yes在一家交易所支付，在另一家毫无价值。两套合约可以共享同一时钟和持平规则，却仍承载不同敞口。",
+          "第二个订单簿（order book）也改变交易可在何处成交。Coinbase Derivatives旨在为其自身订单簿增加流动性，但公开文件隐去了做市商的报价要求。文件没有给出最低报价规模或最大价差（maximum spread），即买方出价与卖方要价之间的差距。Kalshi列出两家指定提供商（designated providers），为15分钟加密市场服务至12月31日。",
+          "Coinbase称其当前订单确认会在客户交易前显示费用明细。文件未说明新订单簿的客户费用。目前使用Coinbase Prediction Markets的客户与Kalshi的订单簿交易。若Coinbase同时提供两者，购买多份合约的客户会关心整笔订单可得价格、成交费用，以及Coinbase是否让客户选择场所或自行路由订单。",
+          "在Coinbase 10月29日财报电话会（earnings call）上，CEO Brian Armstrong表示，上市自己的预测市场合约将改善公司经济性。他的言论发生在做市商文件之前。Coinbase向客户提供的条款将决定交易所的收益是否转化为更好的交易。"
+        ],
+        "source_name": "CryptoSlate",
+        "url": "https://cryptoslate.com/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis/",
+        "published_at": "2026-12-02T21:00:15+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "AMC首席执行官敦促SEC阻止未经授权的代币化股票",
+        "source_title": "AMC CEO Pushes SEC To Block Unauthorized Tokenized Stocks",
+        "event_date": "2026-12-01",
+        "key_points": [
+          "AMC Entertainment首席执行官（Chief Executive Officer，CEO）Adam Aron在12月1日致美国证券交易委员会（Securities and Exchange Commission，SEC）主席Paul Atkins的信中要求，交易平台在上市代币化股票（tokenized stocks）前获得上市公司书面许可。",
+          "Aron警告，现行选择退出（opt-out）模式下30天异议窗口可能因通知误发或进入垃圾邮件过滤器，而使高管不知异议计时已开始，并建议后备方案为至少90天且以平台证明公司收到通知为起点。",
+          "Aron还提议每个股票代币由隔离托管（segregated custody）中的对应股份支撑，并指出美国公司可能通过海外子公司为外国客户上市代币化股票以规避国内规则。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "AMC Entertainment首席执行官（Chief Executive Officer，CEO）Adam Aron已要求美国证券交易委员会（Securities and Exchange Commission，SEC）要求交易平台在上市其股票代币化（tokenized stocks）版本前，获得上市公司书面许可。Aron在12月1日致SEC主席Paul Atkins的信中提出该请求，称当前选择退出（opt-out）模式使公司暴露于与其股权挂钩的未经授权数字工具；文章以选择加入（opt-in）规则来描述该诉求。",
+          "在SEC的创新豁免（Innovation Exemption）下，该豁免向基于区块链的场所提供有条件救济至2031年9月，公司目前在收到代币化证券平台通知后有30天提出异议。Aron警告，通知可能被误发或落入垃圾邮件过滤器，使高管不知道异议计时已开始，据crypto.news。",
+          "若SEC保留选择退出框架，Aron请求作为后备方案，将异议窗口设为至少90天，并且只在平台证明公司收到通知后才开始计时，通知副本还要发送给公司的总法律顾问或公司秘书。该后备方案针对通知可能被误发或落入垃圾邮件过滤器、导致高管不知异议计时已开始的情形。",
+          "信中还指出离岸漏洞（offshore loophole），称美国公司可能通过海外子公司为外国客户上市代币化股票，从而规避国内规则。Aron提议将关联外国实体的交易计入国内交易量限制，并要求平台披露任何提供相同股票代币的海外场所。这两项提议均写在12月1日致SEC主席Paul Atkins的信中。",
+          "Aron在信中写道“沉默不是同意”，反对现有选择退出框架，该框架将阻止其可能永远不会得知的上市的责任放在公司身上，据crypto.news。该提议源于9月开始的公开争议，当时Aron批评Robinhood在公司未参与情况下提供代币化AMC股票。",
+          "Robinhood首席执行官Vlad Tenev为该做法辩护，称上市公司不应自动控制引用其股份的独立工具。Robinhood的欧洲股票代币作为债务证券（debt securities）运作，跟踪标的股票价格和股息，但不带投票权。",
+          "Aron希望每个股票代币由合格托管人（qualified custodian）持有的对应股份支撑，合格托管人包括银行、信托公司或注册经纪交易商（registered broker-dealer）。没有托管中对应股份而发行代币将被禁止，投资者可将代币转换为标的股份并转回。该机制将使代币价格与标的股权保持一致，并保护投票权、股息和其他公司行动。",
+          "SEC投资者咨询委员会（Investor Advisory Committee）将于12月3日东部时间上午10：00至11：30举行代币化小组讨论，前商品期货交易委员会（Commodity Futures Trading Commission，CFTC）主席Timothy Massad和Securitize总裁Brett Redfearn在小组嘉宾中。SEC尚未公开回应Aron的提议。"
+        ],
+        "source_name": "FinanceFeeds",
+        "url": "https://financefeeds.com/amc-ceo-pushes-sec-to-block-unauthorized-token/",
+        "published_at": "2026-12-02T22:04:47+08:00",
+        "region": "美国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      },
+      {
+        "section": "意见领袖",
+        "title_cn": "RUSI监管滞后的政府恐在加密犯罪中成为“威胁的一部分”",
+        "source_title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+        "event_date": "2026-11-30",
+        "key_points": [
+          "RUSI论文警告，加密货币正帮助犯罪分子、制裁规避者和敌对国家共享同一套资金转移基础设施，政府可能使问题更严重。",
+          "论文由Tom Keatinge、Kinga Redlowska和Arzu Abbasova撰写，依据RUSI“加密与国际安全任务组（Crypto and International Security Taskforce）”首次会议，任务组由Chainalysis资助。",
+          "论文称不能仅以非法交易金额衡量安全意义：2025年非法地址至少收到1540亿美元、占所有已归因加密交易不足1%，但小额支付可资助破坏或恐怖主义。"
+        ],
+        "lead_cn": "",
+        "body_paragraphs": [
+          "英国国防与安全智库RUSI在周一发布的论文中警告，加密货币正日益通过共享金融基础设施，把街头犯罪、网络犯罪和敌对国家行动连接起来，而政府可能使问题更严重。论文称，加密货币正帮助犯罪分子、制裁规避者和敌对国家共享同一套资金转移基础设施。论文还指出，小额加密支付可为破坏活动或恐怖主义提供资金，其后果远超所涉金额。",
+          "该论文由Tom Keatinge、Kinga Redlowska和Arzu Abbasova撰写，依据RUSI“加密与国际安全任务组（Crypto and International Security Taskforce）”首次会议。任务组汇集政府官员、监管机构、执法部门和私营部门专家。任务组由区块链分析公司（blockchain analytics firm）Chainalysis资助，论文引用了其数据。",
+          "作者认为，不能仅以非法交易金额衡量加密货币的安全意义。Chainalysis估计，2025年非法地址至少收到1540亿美元，占所有已归因加密交易不足1%。但论文称，小额转账可为破坏、隐蔽活动或恐怖主义提供资金，其后果远超金额本身。论文写道：“战略影响与交易规模并不成正比。”",
+          "论文的核心担忧是，同一批中介日益同时服务于有组织犯罪分子、网络犯罪分子、制裁规避者和与国家有关的行为体。一个将现金换成稳定币（stablecoins）的经纪商，或客户审查薄弱的离岸交易所，可同时服务多个非法市场，跨越当局用于调查的类别。",
+          "论文提到“Operation Destabilise”：英国国家犯罪局（National Crime Agency，NCA）发现，两个俄语洗钱网络将毒品和枪支贩运所得现金转换为加密货币，清洗网络犯罪收益，并服务逃避制裁的俄罗斯客户。NCA称，其中一个网络还被用于资助俄罗斯间谍活动。该机构另曾警告，洗钱者使用加密货币的手法日益创新。",
+          "论文还称，加密货币正在“民主化”犯罪，让相对缺乏经验的参与者可以购买洗钱、交易和支付服务，而不必自建网络。作者表示，若仅以美元衡量，针对加密持有者的物理“扳手攻击（wrench attacks）”、剥削贩运受害者的诈骗园区，以及向当地招募的代理人支付小额款项等危害会被低估。",
+          "论文指出，稳定币占Chainalysis确认的2025年非法交易量约84%，但作者提醒，这反映稳定币在加密市场中使用更广，而非其本身具有非法性。论文以卢布支持的A7A5代币为例，称Chainalysis将其与不到一年内933亿美元的交易联系起来，显示定制代币正成为受制裁行为体替代金融体系的一部分。美国财政部在10月将A7网络列为跨国犯罪组织（transnational criminal organization）。",
+          "作者还表示，稳定币冻结——例如Binance黑客事件后发生的冻结——在发行方合作时可能很有力，但警告说，针对容易被冻结资产的行动可能把非法行为者推向替代方案。金融行动特别工作组（Financial Action Task Force，FATF）已将抗冻结稳定币列为新兴风险。公共区块链创造调查机会，但论文警告，可见性并不保证归因、扣押或为受害者追回资金；跨境请求可能耗时数周或数月，而资金几乎即时转移，一些司法管辖区受过训练的调查人员很少。",
+          "作者还认为，政府可能通过监管倒退、立法延迟以及在没有相应监督投资的情况下招揽加密企业，助长其试图应对的威胁。论文称：“未能跟上技术变革不仅是应对中的弱点；它正在成为威胁的一部分。”论文呼吁政府针对服务多个非法行为者的中介，将加密专业知识视为国家安全能力，并以持续扰乱而非指定或资产冻结数量来评判努力。任务组下一次会议将审视这一使能基础设施在更容易识别的同时仍难以被扰乱的原因。RUSI此前曾警告，在英国接受FATF审查前，加密洗钱对英国是重大风险，并发现朝鲜现在依赖犯罪网络清洗被盗加密货币。"
+        ],
+        "source_name": "Decrypt",
+        "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+        "published_at": "2026-11-30T19:34:13+08:00",
+        "region": "英国",
+        "fact_check": "逐句对照原文核验，已删除未支撑内容。"
+      }
+    ],
+    "notes": [
+      "政策风向覆盖美国、香港、欧盟，满足至少一篇美国且地区分散。",
+      "行业前沿选取协议升级和跨链安全治理两类技术/基础设施进展。",
+      "市场动态避免纯价格预测，选取交易所首秀与交易产品/市场基础设施动态。",
+      "意见领袖均体现明确人物或机构观点，可写成“认为/警告/要求”。"
+    ]
+  },
+  "factcheck": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "政策风向 3 篇均来自同一地区：美国，建议加入美国或香港以外的正式监管动向",
+      "item 3 contains relative time wording; replace with exact date",
+      "item 4 contains question-style future/unknown wording; ensure the source explicitly raises it",
+      "item 4 contains relative time wording; replace with exact date"
+    ]
+  },
+  "outputs": {
+    "docx": "reports/2026/加密货币观察_20261203.docx",
+    "manifest": "reports/2026/_manifests/加密货币观察_20261203.json"
+  }
+}
